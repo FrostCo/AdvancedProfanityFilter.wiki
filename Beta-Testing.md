@@ -10,6 +10,6 @@ The beta extension can be found [here](https://chrome.google.com/webstore/detail
 
 ## Reporting
 
-If you discover an problem, please just open up an [Issue](https://github.com/richardfrost/AdvancedProfanityFilter/issues).
+If you discover an problem, please just open up an [Issue](https://github.com/richardfrost/AdvancedProfanityFilter/issues/new).
 
 If you have other feedback you would like to give, please provide it through this form. (TODO)
