@@ -1,0 +1,15 @@
+# Advanced Profanity Filter Beta Testing
+
+## Obtaining Access
+
+Thank you for your interest in helping to test a new version of the extension. I use it to test out new releases before publishing them for public use. You can install both the stable and beta version of the extension at the same time, but please make sure to disable the one you don't intend to use by going to "[chrome://extensions](chrome://extensions)" and removing the checkbox from "Enabled".
+
+The beta extension can be found [here](https://chrome.google.com/webstore/detail/advanced-profanity-filter/hhkgonbomeghgcmdgebohchpplagccah) once you have been granted access. If you don't have a response about being added to the "AdvancedProfanityFilter" Google Group after a couple days, please open an issue on github and I will make sure to grant it. Thanks for your interest!
+
+[Request Access](https://goo.gl/forms/Kah53F6RPv4Cigw52)
+
+## Reporting
+
+If you discover an problem, please just open up an [Issue](https://github.com/richardfrost/AdvancedProfanityFilter/issues).
+
+If you have other feedback you would like to give, please provide it through this form. (TODO)
