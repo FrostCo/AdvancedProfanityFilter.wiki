@@ -1,9 +1,16 @@
+# Warning
+Since this extension aims to remove profanity from pages, the following pages will most likely, at the least, explicit language. Another way to test this is to just add a common word (ex. the) to the list of words to watch for.
+
 ### Social
-[Facebook](https://www.facebook.com)  
-[Twitter](https://www.twitter.com)  
-[Pinterest](https://www.pinterest.com)  
+[Facebook](https://www.facebook.com/whttheffacts/)  
+[Twitter](https://twitter.com/whattheffacts?lang=en)  
+[Pinterest](https://www.pinterest.com/jayd1969/what-the-f-facts/)  
 [Reddit](https://www.reddit.com)  
 [Youtube](https://www.youtube.com)  
+
+### Gaming
+[Mixer]()
+[Twitch](https://www.twitch.tv)
 
 ### Misc
 [Commit Logs From Last Night](http://www.commitlogsfromlastnight.com/)  
