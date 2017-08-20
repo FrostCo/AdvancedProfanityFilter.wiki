@@ -1,6 +1,6 @@
 ### Linux
 ```
-7za u -tzip .\Extension.zip -aoa -ir!eventPage.js filter.js icons/* manifest.json options.* -xr!.git
+7za u -tzip ./extension.zip -aoa -ir!eventPage.js filter.js icons/* manifest.json options.* -xr!.git
 ```
 
 ### MacOS
@@ -11,5 +11,5 @@ zip -vr ./extension.zip ./ -i eventPage.js filter.js icons/\* manifest.json opti
 ### Windows
 ```shell
 set bin=%SyncHome%\Apps\File\7-Zip\7za.exe
-%bin% u -tzip .\Extension.zip -aoa -ir!eventPage.js filter.js icons/* manifest.json options.* -xr!.git
+%bin% u -tzip .\extension.zip -aoa -ir!eventPage.js filter.js icons/* manifest.json options.* -xr!.git
 ```
