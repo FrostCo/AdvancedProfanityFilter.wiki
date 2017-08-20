@@ -1,6 +1,6 @@
 ### Linux
 ```
-7za u -tzip ./extension.zip -aoa -ir!eventPage.js filter.js icons/* manifest.json options.* -xr!.git
+7za u -tzip ./extension.zip -aoa -ir\!eventPage.js filter.js icons/* manifest.json options.* -xr\!.git
 ```
 
 ### MacOS
