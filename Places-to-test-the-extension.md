@@ -9,7 +9,7 @@ Since this extension aims to remove profanity from pages, the following pages wi
 [Youtube](https://www.youtube.com)  
 
 ### Gaming
-[Mixer]()
+[Mixer](https://mixer.com/)
 [Twitch](https://www.twitch.tv)
 
 ### Misc
