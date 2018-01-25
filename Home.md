@@ -26,7 +26,27 @@ The matching method will dictate how the filter matches words from the word list
 * **Exact Match** - Requires a full match, which means it only matches words as defined in the word list.  
 * **Partial Match** - Will match part of a word, so if a word defined in the list is part of a word, it will be filtered.
 * **Whole Match** - Like the partial match, except this mode will apply to the entire word, not just the part of the word that matches.
+* **Per-Word Match** - This allows you to specify one of the above match methods for each word, which gives you a lot more power to customize the filter for your needs.
 
 ### General Settings
 These settings apply to both the **Censor** and **Substitution** filter modes:
 * **Show number of filtered words** - Show a counter on the extension button with the number of filtered words.
+
+# Words
+The words tabs allow you to perform several actions (Some options are unavailable based on other settings):
+
+* Add new words/phrases
+* Remove existing words/phrases
+* Set the match method for an existing word (Only when `Per-Word Match` is selected)
+* Add a new substitution for a word (Only when filter in `Substitution` mode)
+* Remove an existing substitution for a word (Only when filter in `Substitution` mode)
+
+# Domains
+This tab allows you to control domains that the filter will be disabled (whitelisted) on.
+
+# Config
+This tab allows you to control your configuration for the filter.
+
+* **Export** - Export your current settings as a JSON object. Useful if you want to backup your settings or share them with others.
+* **Import** - Import settings as a JSON object. **WARNING** There are almost no protections in place when you import a bad config, so before importing I recommend taking a backup (Export) just in case.
+* **Restore Defaults** - This restores all settings back to their defaults. (_NOTE: This will export your current config before restoring defaults_)
