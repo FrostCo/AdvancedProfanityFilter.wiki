@@ -40,9 +40,12 @@ The words tabs allow you to perform several actions (Some options are unavailabl
 * Set the match method for an existing word (Only when `Per-Word Match` is selected)
 * Add a new substitution for a word (Only when filter in `Substitution` mode)
 * Remove an existing substitution for a word (Only when filter in `Substitution` mode)
+* Words/phrases can also be added by selecting them on a web page and then choosing the `Add selection to filter` option from the context (right-click) menu.
 
 # Domains
-This tab allows you to control domains that the filter will be disabled (whitelisted) on.
+This tab allows you to control domains that the filter will be disabled (whitelisted) on. To whitelist Google.com and all its sub-domains, simply add `google.com`. If you want to just whitelist Gmail, you can add `mail.google.com`.
+
+When browsing a web page, you can also disable the filter for the current domain from the context (right-click) menu.
 
 # Config
 This tab allows you to control your configuration for the filter.
