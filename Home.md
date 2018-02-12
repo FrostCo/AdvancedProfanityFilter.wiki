@@ -47,6 +47,8 @@ This tab allows you to control domains that the filter will be disabled (whiteli
 
 When browsing a web page, you can also disable the filter for the current domain from the context (right-click) menu.
 
+_Note: Do not include the protocol (ex. `http://`), or anything after the domain name._
+
 # Config
 This tab allows you to control your configuration for the filter.
 
