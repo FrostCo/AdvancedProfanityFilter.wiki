@@ -14,3 +14,5 @@ Since this extension aims to remove profanity from pages, the following pages wi
 
 ### Misc
 [Commit Logs From Last Night](http://www.commitlogsfromlastnight.com/)  
+
+[List of some words](https://en.wiktionary.org/wiki/Category:English_swear_words)
