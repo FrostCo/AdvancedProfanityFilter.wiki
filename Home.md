@@ -27,7 +27,7 @@ The matching method will dictate how the filter matches words from the word list
 * **Partial Match** - Will match part of a word, so if a word defined in the list is part of a word, it will be filtered.
 * **Whole Match** - Like the partial match, except this mode will apply to the entire word, not just the part of the word that matches.
 * **Per-Word Match** - This allows you to specify one of the above match methods for each word, which gives you a lot more power to customize the filter for your needs.
-* **Regular Expression Match** - This is an advanced method that only can be applied per word. It is a blank slate for creating a regular expression and will not be auto-escaped like the other methods. Here are examples of how to re-create a the exact and partial match methods for the word `word`:
+* **Regular Expression Match** - This is an advanced method that only can be applied per word. It is a blank slate for creating a regular expression and will not be auto-escaped like the other methods. All entries will be `gi` still. Here are examples of how to re-create a the exact and partial match methods for the word `word`:
   * Exact: `\b(w)ord\b`
   * Partial: `(w)ord`
 
