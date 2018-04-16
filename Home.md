@@ -58,3 +58,10 @@ This tab allows you to control your configuration for the filter.
 * **Export** - Export your current settings as a JSON object. Useful if you want to backup your settings or share them with others.
 * **Import** - Import settings as a JSON object. **WARNING** There are almost no protections in place when you import a bad config, so before importing I recommend taking a backup (Export) just in case.
 * **Restore Defaults** - This restores all settings back to their defaults. (_NOTE: This will export your current config before restoring defaults_)
+
+### Password
+At the bottom of the page there is a prompt for you to set a password to protect the Options and Pop-up pages. This may be useful to keep others from modifying your settings for the extension. This does not prevent a user from disabling or removing the extension. This is not a secure mechanism. Your password is stored in plain-text, so do not reuse an established password.
+
+* To set a password: Enter the desired password in the box and click `Set`. You will now be prompted for the password when opening the Options page.
+* To remove a password: Leave the password box blank and click `Set`.
+* If you forget your password, please contact me for information on how to recover it.
