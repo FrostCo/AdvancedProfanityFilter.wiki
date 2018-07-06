@@ -28,3 +28,30 @@ chrome.storage.sync.getBytesInUse('words', function(storageUsage) {
   console.log(storageUsage);
 });
 ```
+
+```
+// Random
+window.___r.comments.models.ASDF.bodyMD
+window.___r.comments.models.ASDF.media.richtextContent.document[0].c[0].t
+window.___r.comments.models.ASDF.body
+
+data = window.___r.comments.models
+Object.keys(data, function(index, value) {
+  let orig = data[index].body;
+  let clean = filter.replaceText(orig);
+  console.log(orig, clean);
+})
+
+console.log(window.___r);
+let data = node.data.window.___r.comments.models
+Object.keys(data).map(function(key) {
+  let orig = data[key].body;
+  let clean = filter.replaceText(orig);
+  console.log(orig, clean);
+});
+// return false;
+return true;
+
+// console.log(filter.counter);
+// console.log("in here", node.data);
+```
