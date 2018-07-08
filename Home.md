@@ -11,11 +11,15 @@ There are three modes for the filter to operate in, each with different sub-sett
 In Censor mode, actions are taken to hide offensive words through masking them in some fashion. Here is a run down of options and an explanation of each.
 
 * **Preserve First Letter** - This option will preserve the first letter of a word/phrase, but mask the other letters with a chosen placeholder (Default: `*`).
+* **Preserve Last Letter** - Like the previous option, except this will preserve the last letter of a word/phrase.
 * **Censor Character** - Set the character to mask letters with. (Default: `*`).
 * **Fixed Length** - Set a fixed length for words masked by the filter. If No fixed length is selected, the word will be the original length. This may help to make it difficult to guess what the word was. (Default: `No fixed length`)
 
 #### Substitution Mode
 In Substitution mode, offensive words are replaced by a less offensive synonym. In this mode most of the settings you do will be in the "Words" tab, where you can fine-tune your list of words/phrases and what you would like to replace them with.
+
+* **Preserve case** - Preserve the original case of the filtered word. (Default: `Enabled`)
+* **Mark substituted words** - Marks substituted words by surrounding them with `[` and `]`.
 
 #### Remove Mode
 When selected, the offensive word will simply be removed completely from the page, with no indicator that it was ever there. Note that this can sometimes lead to strange sentences.
