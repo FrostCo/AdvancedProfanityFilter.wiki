@@ -50,7 +50,16 @@ The words tabs allow you to perform several actions (Some options are unavailabl
 * Words/phrases can also be added by selecting them on a web page and then choosing the `Add selection to filter` option from the context (right-click) menu.
 
 # Domains
-This tab allows you to control domains that the filter will be disabled (whitelisted) on. To whitelist Google.com and all its sub-domains, simply add `google.com`. If you want to just whitelist Gmail, you can add `mail.google.com`.
+This tab allows you to control domains that the filter will be disabled (whitelisted) on, or which domains to use the Advanced mode on.
+
+### Advanced Mode:
+Advanced mode for domains that are particularly hard to filter.
+  - To add a domain to the list, go the Advanced Domains on the "Domains" tab on the options page.
+  - **WARNING**: This mode can break webpages and result in lower performance. Use only when the filter isn't working on a page.
+
+### Disabled (Whitelist):
+
+Control which domains the filter should not run on. To whitelist Google.com and all its sub-domains, simply add `google.com`. If you want to just whitelist Gmail, you can add `mail.google.com`.
 
 When browsing a web page, you can also disable the filter for the current domain from the context (right-click) menu.
 
