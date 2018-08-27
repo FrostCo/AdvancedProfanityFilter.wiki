@@ -45,6 +45,7 @@ The words tabs allow you to perform several actions (Some options are unavailabl
 * Add new words/phrases
 * Remove existing words/phrases
 * Set the match method for an existing word (Only when `Per-Word Match` is selected)
+* Match repeated characters in words
 * Add a new substitution for a word (Only when filter in `Substitution` mode)
 * Remove an existing substitution for a word (Only when filter in `Substitution` mode)
 * Words/phrases can also be added by selecting them on a web page and then choosing the `Add selection to filter` option from the context (right-click) menu.
