@@ -1,4 +1,4 @@
-```
+```js
 ////
 // Benchmarking
 // http://jsben.ch/
