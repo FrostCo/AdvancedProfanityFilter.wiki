@@ -1,4 +1,5 @@
-```/////////////////////////////////////////////
+```js
+/////////////////////////////////////////////
 // NOTES
 //
 npm install -g bookmarklet
@@ -29,7 +30,7 @@ chrome.storage.sync.getBytesInUse('words', function(storageUsage) {
 });
 ```
 
-```
+```js
 // Random
 window.___r.comments.models.ASDF.bodyMD
 window.___r.comments.models.ASDF.media.richtextContent.document[0].c[0].t
