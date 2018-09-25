@@ -28,6 +28,10 @@ chrome.storage.sync.get(defaults, function(storage){
 chrome.storage.sync.getBytesInUse('words', function(storageUsage) {
   console.log(storageUsage);
 });
+
+// Load config from console
+var config = { _words0: {} };
+chrome.storage.sync.set(config, function(storage) {} );
 ```
 
 ```js
