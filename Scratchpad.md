@@ -31,7 +31,8 @@ chrome.storage.sync.getBytesInUse('words', function(storageUsage) {
 
 // Load config from console
 var config = { _words0: {} };
-chrome.storage.sync.set(config, function(storage) {} );
+chrome.storage.sync.set(config, () => console.log('Settings saved'));
+chrome.storage.sync.get(key, items => {}));
 ```
 
 ```js
