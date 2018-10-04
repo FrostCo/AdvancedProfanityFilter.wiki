@@ -1,6 +1,6 @@
 # Getting Started
 
-Welcome to AdvancedProfanityFilter, a profanity filter built for Chrome and Firefox.
+Welcome to AdvancedProfanityFilter, a profanity filter built for Chrome, Firefox, and Opera.
 
 # Settings
 
