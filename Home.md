@@ -1,6 +1,4 @@
-# Getting Started
-
-Welcome to AdvancedProfanityFilter, a profanity filter built for Chrome, Firefox, and Opera.
+Welcome to AdvancedProfanityFilter, a profanity filter built for [Chrome](https://chrome.google.com/webstore/detail/advanced-profanity-filter/piajkpdbaniagacofgklljacgjhefjeh), [Firefox](https://addons.mozilla.org/firefox/addon/advanced_profanity_filter), and [Opera](https://addons.opera.com/en/extensions/details/advanced-profanity-filter/).
 
 # Settings
 
@@ -16,10 +14,11 @@ In Censor mode, actions are taken to hide offensive words through masking them i
 * **Fixed Length** - Set a fixed length for words masked by the filter. If No fixed length is selected, the word will be the original length. This may help to make it difficult to guess what the word was. (Default: `No fixed length`)
 
 #### Substitution Mode
-In Substitution mode, offensive words are replaced by a less offensive synonym. In this mode most of the settings you do will be in the "Words" tab, where you can fine-tune your list of words/phrases and what you would like to replace them with.
+In Substitution mode, offensive words are replaced by a less offensive synonym. In this mode most of the configuration you do will be in the "Words" tab, where you can fine-tune your list of words/phrases and what you would like to replace them with.
 
-* **Preserve case** - Preserve the original case of the filtered word. (Default: `Enabled`)
+* **Preserve case** - Preserve the original case of the filtered word. (Default: `Enabled`).
 * **Mark substituted words** - Marks substituted words by surrounding them with `[` and `]`.
+* **Default Substitution** - This will be used as the substitution for words that don't have a set substitution.
 
 #### Remove Mode
 When selected, the offensive word will simply be removed completely from the page, with no indicator that it was ever there. Note that this can sometimes lead to strange sentences.
@@ -32,37 +31,40 @@ The matching method will dictate how the filter matches words from the word list
 * **Whole Match** - Like the partial match, except this mode will apply to the entire word, not just the part of the word that matches.
 * **Per-Word Match** - This allows you to specify one of the above match methods for each word, which gives you a lot more power to customize the filter for your needs.
 * **Regular Expression Match** - This is an advanced method that only can be applied per word. It is a blank slate for creating a regular expression and will not be auto-escaped like the other methods. All entries will be `gi`. Here are examples of how to re-create a the exact and partial match methods for the word `word`:
-  * Exact: `\b(w)ord\b`
-  * Partial: `(w)ord`
+  * Exact: `\bword\b`
+  * Partial: `word`
 
 ### General Settings
 These settings apply to both the **Censor** and **Substitution** filter modes:
 * **Show number of filtered words** - Show a counter on the extension button with the number of filtered words.
+* **Filter word list in Options** - This option will filter the word list in the options page.
+
+### Default Settings (for new word/phrases)
+* **Match repeated characters** - This option will match repeated characters in words. They must still appear in the same order. This should be managed per-word to help avoid false-positives.
+* **Match Method** - When new words are added they will automatically be assigned this match method.
 
 # Words
 The words tabs allow you to perform several actions (Some options are unavailable based on other settings):
 
-* Add new words/phrases
-* Remove existing words/phrases
-* Set the match method for an existing word (Only when `Per-Word Match` is selected)
-* Match repeated characters in words
-* Add a new substitution for a word (Only when filter in `Substitution` mode)
-* Remove an existing substitution for a word (Only when filter in `Substitution` mode)
-* Words/phrases can also be added by selecting them on a web page and then choosing the `Add selection to filter` option from the context (right-click) menu.
+* Add new words/phrases.
+* Modify existing words/phrases.
+* Remove existing words/phrases.
+* Configure `match repeated characters` in words.
+* Set the substitution (replacement) for a word/phrase (Only when filter in `Substitution` mode).
+* Words/phrases can also be added by selecting them on a web page and then choosing the `Add selection to filter` option from the context (right-click) menu. New words will use the settings found in the "Default Settings (for new word/phrases)" section.
 
 # Domains
-This tab allows you to control domains that the filter will be disabled (whitelisted) on, or which domains to use the Advanced mode on.
+This tab allows you to control domains that the filter will be whitelisted (disabled) on, or which domains to use the Advanced mode on.
 
 ### Advanced Mode:
 Advanced mode for domains that are particularly hard to filter.
   - To add a domain to the list, go the Advanced Domains on the "Domains" tab on the options page.
   - **WARNING**: This mode can break webpages and result in lower performance. Use only when the filter isn't working on a page.
 
-### Disabled (Whitelist):
-
+### Whitelist (Disabled):
 Control which domains the filter should not run on. To whitelist Google.com and all its sub-domains, simply add `google.com`. If you want to just whitelist Gmail, you can add `mail.google.com`.
 
-When browsing a web page, you can also disable the filter for the current domain from the context (right-click) menu.
+When browsing a web page, you can also disable the filter for the current domain from the context (right-click) menu, or using the extensions Popup menu.
 
 _Note: Do not include the protocol (ex. `http://`), or anything after the domain name._
 
@@ -70,12 +72,35 @@ _Note: Do not include the protocol (ex. `http://`), or anything after the domain
 This tab allows you to control your configuration for the filter.
 
 * **Export** - Export your current settings as a JSON object. Useful if you want to backup your settings or share them with others.
-* **Import** - Import settings as a JSON object. **WARNING** There are almost no protections in place when you import a bad config, so before importing I recommend taking a backup (Export) just in case.
-* **Restore Defaults** - This restores all settings back to their defaults. (_NOTE: This will export your current config before restoring defaults_)
+* **Import** - Import settings as a JSON object. This is a full replace of your config, so I **strongly** recommend taking a backup (Export) before doing this. 
+* **Restore Defaults** - This restores all settings back to their defaults.
+
+_NOTE: Importing or Restoring defaults will export your current config, just in case you forgot to. You will need to copy and save it elsewhere if you want it._
 
 ### Password
 At the bottom of the page there is a prompt for you to set a password to protect the Options and Pop-up pages. This may be useful to keep others from modifying your settings for the extension. This does not prevent a user from disabling or removing the extension. This is not a secure mechanism. Your password is stored in plain-text, so do not reuse an established password.
 
 * To set a password: Enter the desired password in the box and click `Set`. You will now be prompted for the password when opening the Options page.
-* To remove a password: Leave the password box blank and click `Set`.
+* To remove a password: Leave the password box blank and click `Remove`.
 * If you forget your password, please contact me for information on how to recover it.
+
+# Test
+Here you can write/paste text into the test area and see the filtered output in real time. This provides a way to test new changes without having to leave settings.
+
+# Popup
+The popup provides access to some quick settings:
+
+* **Domain Toggle** - Switch to turn the filter on/off for the current domain.
+* **Advanced Mode** - Switch Advanced Mode on/off for the current domain.
+* **Filter** - Change the filter mode. This is a global setting and affects all pages.
+* **Summary** - A summary will appear when words have been filtered on the current page detailing what was filtered. The words are censored, but the original word can be seen by hovering over a word.
+
+In addition to the above, there are links to the Options page and support pages.
+
+# Context Menu
+The context-menu (right-click) menu also provides access to some quick settings:
+
+* **Add selection to filter** - Adds the current selection to the filter and refreshes the page. This is useful when you come across a word you would like to add to the filter. _(Only available when text is selected)_
+* **Toggle filter for domain** - Turn the filter on/off for the current domain.
+* **Toggle advanced mode for domain** - Switch the Advanced Mode on/off for the current domain.
+* **Options** - Open the options page.
