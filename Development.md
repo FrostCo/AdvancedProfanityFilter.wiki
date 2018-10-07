@@ -1,3 +1,7 @@
+## Requirements
+* Download the latest [node.js](https://nodejs.org/en/)
+* Clone the [repo](https://github.com/richardfrost/AdvancedProfanityFilter) (or your fork)
+
 ## Development Environment
 ```shell
 # Getting started
