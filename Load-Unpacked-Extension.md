@@ -1,4 +1,4 @@
-# Installing Old Releases (Temporary/Debug/Test)
+# Loading Extension (Previous Version/Unsupported Browser)
 
 **WARNING:** This is not recommended or supported. You will miss possible new features and bug fixes. Before trying this, please create an [issue](https://github.com/richardfrost/AdvancedProfanityFilter/issues) if you are having trouble. Old releases are available [here on github](https://github.com/richardfrost/AdvancedProfanityFilter/releases). They are unsigned and are meant to be loaded as unpacked extensions.
 
@@ -7,7 +7,14 @@
 2. Download an older release for Chrome [here](https://github.com/richardfrost/AdvancedProfanityFilter/releases)
 3. [Load unpacked extension](https://developer.chrome.com/extensions/getstarted)
 
-NOTE: You may be prompted often about the use of an unpacked extension.
+_NOTE: You may be prompted often about the use of an unpacked extension._
+
+# Edge
+
+1. Download a package [here on github](https://github.com/richardfrost/AdvancedProfanityFilter/releases)
+2. Extract the package to a folder and follow the steps [here](https://docs.microsoft.com/en-us/microsoft-edge/extensions/guides/adding-and-removing-extensions)
+
+_NOTE: You may be prompted often about the use of an unpacked extension._
 
 # Firefox
 
