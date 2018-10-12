@@ -353,6 +353,16 @@ return true;
 ```
 
 # Other Notes
+```js
+backupData(name) {
+  // Array of backup names?
+  let backup = {};
+  backup['name'] = this.cfg;
+
+  chrome.storage.local.set(backup, () => {});
+}
+```
+
 ```
 ------------------------------------
 consolidate.ts
