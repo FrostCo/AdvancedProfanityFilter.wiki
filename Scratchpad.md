@@ -357,27 +357,8 @@ return true;
 ------------------------------------
 consolidate.ts
 
-// import Word from './word';
-
-// TODO:
-// Advanced Mode (Add to popup and context menu)
-
-// MAYBE:
-// Convert from match method numbers to easy names (maybe a hash with values of index?)
-// Remove magic numbers for matching methods
-
-// DONE:
-// Clean existing words (strip, downcase) - sanitizeWords
-// Advanced icon colors
-// Remove regexp grouping for first letter
-// Repeated - make it per word, or exclude from exact? (Good) - change number of words
-// Configurable defaults
-
-
-// Object.keys(b).length
-// 2621
-
-////////////////////////////////////////////////////////////////////////////////////////////////////////////////// var words = ['fuklier','fukliest','fukly','fukn','fuks','fuky','fukz','fuuck','fuuuck','fuuuuck','fuuuuuck','fux','fvck','fvcked','fvckin','fvcking','fvcks','fvckz','fw','fwm','fwu'];
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+var words = ['fuklier','fukliest','fukly','fukn','fuks','fuky','fukz','fuuck','fuuuck','fuuuuck','fuuuuuck','fux','fvck','fvcked','fvckin','fvcking','fvcks','fvckz','fw','fwm','fwu'];
 // Sort largest (most specific) first?
 // plural?
 // Step through each word
