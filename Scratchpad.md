@@ -35,6 +35,296 @@ chrome.storage.sync.set(config, () => console.log('Settings saved'));
 chrome.storage.sync.get(key, items => {}));
 ```
 
+# Config
+```js
+var config = {
+  "advancedDomains": [],
+  "censorCharacter": "*",
+  "censorFixedLength": 0,
+  "defaultSubstitutions": [
+    "censored",
+    "expletive",
+    "filtered"
+  ],
+  "disabledDomains": [],
+  "filterMethod": 0,
+  "globalMatchMethod": 3,
+  "password": null,
+  "preserveCase": true,
+  "preserveFirst": false,
+  "preserveLast": false,
+  "showCounter": true,
+  "substitutionMark": true,
+  "_words0": {
+    "ass": {
+      "matchMethod": 0,
+      "words": [
+        "butt",
+        "tail"
+      ]
+    },
+    "asses": {
+      "matchMethod": 0,
+      "words": [
+        "butts"
+      ]
+    },
+    "asshole": {
+      "matchMethod": 1,
+      "words": [
+        "butthole",
+        "jerk"
+      ]
+    },
+    "bastard": {
+      "matchMethod": 1,
+      "words": [
+        "imperfect",
+        "impure"
+      ]
+    },
+    "bitch": {
+      "matchMethod": 1,
+      "words": [
+        "jerk"
+      ]
+    },
+    "cunt": {
+      "matchMethod": 1,
+      "words": [
+        "explative"
+      ]
+    },
+    "dammit": {
+      "matchMethod": 1,
+      "words": [
+        "dangit"
+      ]
+    },
+    "damn": {
+      "matchMethod": 1,
+      "words": [
+        "dang",
+        "darn"
+      ]
+    },
+    "fuck": {
+      "matchMethod": 1,
+      "words": [
+        "freak",
+        "fudge"
+      ]
+    },
+    "piss": {
+      "matchMethod": 1,
+      "words": [
+        "pee"
+      ]
+    },
+    "pissed": {
+      "matchMethod": 0,
+      "words": [
+        "ticked"
+      ]
+    },
+    "shit": {
+      "matchMethod": 1,
+      "words": [
+        "crap",
+        "crud",
+        "poop"
+      ]
+    },
+    "slut": {
+      "matchMethod": 1,
+      "words": [
+        "imperfect",
+        "impure"
+      ]
+    },
+    "tits": {
+      "matchMethod": 1,
+      "words": [
+        "explative"
+      ]
+    },
+    "whore": {
+      "matchMethod": 1,
+      "words": [
+        "harlot",
+        "tramp"
+      ]
+    },
+    "blasted": {
+      "matchMethod": 1,
+      "words": [
+        "woof"
+      ]
+    },
+  }
+};
+
+chrome.storage.sync.set(config, () => console.log('Settings saved'));
+chrome.storage.sync.get(null, items => {console.log(items)});
+```
+```js
+let config = {
+  "advancedDomains": [],
+  "censorCharacter": "*",
+  "censorFixedLength": 0,
+  "defaultSubstitutions": [
+    "censored",
+    "expletive",
+    "filtered"
+  ],
+  "defaultWordMatchMethod": 0,
+  "defaultWordRepeat": false,
+  "disabledDomains": [],
+  "filterMethod": 0,
+  "globalMatchMethod": 3,
+  "password": null,
+  "preserveCase": true,
+  "preserveFirst": true,
+  "preserveLast": false,
+  "showCounter": true,
+  "substitutionMark": true,
+  "_words0": {
+    "ass": {
+      "matchMethod": 0,
+      "repeat": true,
+      "words": [
+        "butt",
+        "tail"
+      ]
+    },
+    "asses": {
+      "matchMethod": 0,
+      "repeat": false,
+      "words": [
+        "butts"
+      ]
+    },
+    "asshole": {
+      "matchMethod": 1,
+      "repeat": true,
+      "words": [
+        "butthole",
+        "jerk"
+      ]
+    },
+    "bastard": {
+      "matchMethod": 1,
+      "repeat": true,
+      "words": [
+        "imperfect",
+        "impure"
+      ]
+    },
+    "bitch": {
+      "matchMethod": 1,
+      "repeat": true,
+      "words": [
+        "jerk"
+      ]
+    },
+    "cunt": {
+      "matchMethod": 1,
+      "repeat": true,
+      "words": [
+        "explative"
+      ]
+    },
+    "dammit": {
+      "matchMethod": 1,
+      "repeat": true,
+      "words": [
+        "dangit"
+      ]
+    },
+    "damn": {
+      "matchMethod": 1,
+      "repeat": true,
+      "words": [
+        "dang",
+        "darn"
+      ]
+    },
+    "dumbass": {
+      "matchMethod": 0,
+      "repeat": true,
+      "words": [
+        "idiot"
+      ]
+    },
+    "fuck": {
+      "matchMethod": 1,
+      "repeat": true,
+      "words": [
+        "freak",
+        "fudge"
+      ]
+    },
+    "hell": {
+      "matchMethod": 0,
+      "repeat": true,
+      "words": [
+        "heck"
+      ]
+    },
+    "piss": {
+      "matchMethod": 1,
+      "repeat": true,
+      "words": [
+        "pee"
+      ]
+    },
+    "pissed": {
+      "matchMethod": 0,
+      "repeat": true,
+      "words": [
+        "ticked"
+      ]
+    },
+    "slut": {
+      "matchMethod": 1,
+      "repeat": true,
+      "words": [
+        "imperfect",
+        "impure"
+      ]
+    },
+    "shit": {
+      "matchMethod": 1,
+      "repeat": true,
+      "words": [
+        "crap",
+        "crud",
+        "poop"
+      ]
+    },
+    "tits": {
+      "matchMethod": 1,
+      "repeat": true,
+      "words": [
+        "explative"
+      ]
+    },
+    "whore": {
+      "matchMethod": 1,
+      "repeat": true,
+      "words": [
+        "harlot",
+        "tramp"
+      ]
+    }
+  }
+}
+
+chrome.storage.sync.set(config, () => console.log('Settings saved'));
+chrome.storage.sync.get(null, items => {console.log(items)});
+```
+
+
 ```js
 // Random
 window.___r.comments.models.ASDF.bodyMD
