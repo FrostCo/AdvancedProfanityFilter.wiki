@@ -417,41 +417,4 @@ function doConsolidate(words) {
 }
 
 // var result = doConsolidate(testCfg.words);
-
-----------------------------------------------------------------------------------
-
-
-# Typescript mocha
-
-----------------------------------------------------------------------------------
-# .nycrc.json
-{
-  "all": true,
-  "branches": 40,
-  "cache": false,
-  "check-coverage": false,
-  "eager": false,
-  "exclude": [],
-  "extension": [],
-  "functions": 40,
-  "include": [
-    "dist/**/*.js"
-  ],
-  "instrument": true,
-  "lines": 40,
-  "per-file": true,
-  "report-dir": "coverage",
-  "reporter": [
-    "lcov",
-    "text"
-  ],
-  "require": [],
-  "statements": 40,
-  "watermarks": {
-    "lines": [40, 80],
-    "functions": [40, 80],
-    "branches": [40, 80],
-    "statements": [40, 80]
-  }
-}
 ```
