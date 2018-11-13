@@ -37,6 +37,7 @@ The matching method will dictate how the filter matches words from the word list
 ### General Settings
 These settings apply to both the **Censor** and **Substitution** filter modes:
 * **Show number of filtered words** - Show a counter on the extension button with the number of filtered words.
+* **Show summary of filtered words** - Show a summary of the words filtered on the current page.
 * **Filter word list in Options** - This option will filter the word list in the options page.
 
 ### Default Settings (for new word/phrases)
