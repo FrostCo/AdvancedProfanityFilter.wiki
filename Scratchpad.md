@@ -56,46 +56,46 @@ var config = {
   "showCounter": true,
   "substitutionMark": true,
   "_words0": {
-    "ass": {
+    "[ash]": {
       "matchMethod": 0,
       "words": [
         "butt",
         "tail"
       ]
     },
-    "asses": {
+    "[ashes]": {
       "matchMethod": 0,
       "words": [
         "butts"
       ]
     },
-    "asshole": {
+    "[ashhole]": {
       "matchMethod": 1,
       "words": [
         "butthole",
         "jerk"
       ]
     },
-    "bastard": {
+    "[explative]": {
       "matchMethod": 1,
       "words": [
         "imperfect",
         "impure"
       ]
     },
-    "bitch": {
+    "[bench]": {
       "matchMethod": 1,
       "words": [
         "jerk"
       ]
     },
-    "cunt": {
+    "[explative]": {
       "matchMethod": 1,
       "words": [
         "explative"
       ]
     },
-    "dammit": {
+    "[dangit]": {
       "matchMethod": 1,
       "words": [
         "dangit"
@@ -414,7 +414,7 @@ function doConsolidate(words) {
 
 ### Example nodes
 ```html
-/* Amazon */
+<!-- Amazon -->
 <p style="width: 100%; margin: 0px;">
   <span class="timedTextWindow" style="display: inline-block; background-color: rgba(0, 0, 0, 0); color: rgb(255, 255, 255); padding: 5px;">
     <span class="timedTextBackground" style="display: inline-block; vertical-align: text-bottom; background-color: rgba(0, 0, 0, 0.5); padding: 5px;">
@@ -423,7 +423,7 @@ function doConsolidate(words) {
   </span>
 </p>
 
-/* Netflix */
+<!-- Netflix -->
 <div class="player-timedtext-text-container" style="display: block; white-space: nowrap; text-align: left; position: absolute; left: 38%; bottom: 14%;">
   <span style="font-size:24px;line-height:normal;font-weight:normal;color:#ffffff;text-shadow:#000000 0px 0px 7px;font-family:Netflix Sans,Helvetica Nueue,Helvetica,Arial,sans-serif;font-weight:bolder">
     -I think this is yours, Rose!
@@ -433,7 +433,7 @@ function doConsolidate(words) {
   </span>
 </div>
 
-/* Plex */
+<!-- Plex -->
 <div data-dialogue-id="22-285" style="margin: 32.569px 24.948px; min-width: 908.104px;">
   <span style="display: inline-block;">
     <span style="font: 45.314px/52.111px Arial, Arial, Helvetica, sans-serif, &quot;Segoe UI Symbol&quot;; letter-spacing: 0px; opacity: 1; color: rgb(255, 255, 255); text-shadow: rgb(0, 0, 0) 0px 0px 0px, rgb(0, 0, 0) 0px 1px 0px, rgb(0, 0, 0) 0px -1px 0px, rgb(0, 0, 0) 0px 2px 0px, rgb(0, 0, 0) 0px -2px 0px, rgb(0, 0, 0) 0px 3px 0px, rgb(0, 0, 0) 0px -3px 0px, rgb(0, 0, 0) 1px 0px 0px, rgb(0, 0, 0) -1px 0px 0px, rgb(0, 0, 0) 1px 1px 0px, rgb(0, 0, 0) -1px 1px 0px, rgb(0, 0, 0) 1px -1px 0px, rgb(0, 0, 0) -1px -1px 0px, rgb(0, 0, 0) 1px 2px 0px, rgb(0, 0, 0) -1px 2px 0px, rgb(0, 0, 0) 1px -2px 0px, rgb(0, 0, 0) -1px -2px 0px, rgb(0, 0, 0) 2px 0px 0px, rgb(0, 0, 0) -2px 0px 0px, rgb(0, 0, 0) 2px 1px 0px, rgb(0, 0, 0) -2px 1px 0px, rgb(0, 0, 0) 2px -1px 0px, rgb(0, 0, 0) -2px -1px 0px;">
@@ -448,15 +448,29 @@ function doConsolidate(words) {
   </span>
 </div>
 
-/* Vudu */
-/* Parent: div#subtitleContainer */
+<-- Or -->
+
+<div class="layer layer0">
+  <div class="an an2">
+    <div data-dialogue-id="10-6471" style="margin: 29.097px 50px; min-width: 1820px;">
+      <span style="display: inline-block;">
+        <span style="font: 40.483px/46.556px Arial, Arial, Helvetica, sans-serif, &quot;Segoe UI Symbol&quot;; letter-spacing: 0px; opacity: 1; color: rgb(255, 255, 255); text-shadow: rgb(0, 0, 0) 0px 0px 0px, rgb(0, 0, 0) 0px 1px 0px, rgb(0, 0, 0) 0px -1px 0px, rgb(0, 0, 0) 0px 2px 0px, rgb(0, 0, 0) 0px -2px 0px, rgb(0, 0, 0) 1px 0px 0px, rgb(0, 0, 0) -1px 0px 0px, rgb(0, 0, 0) 1px 1px 0px, rgb(0, 0, 0) -1px 1px 0px, rgb(0, 0, 0) 1px -1px 0px, rgb(0, 0, 0) -1px -1px 0px, rgb(0, 0, 0) 1px 2px 0px, rgb(0, 0, 0) -1px 2px 0px, rgb(0, 0, 0) 1px -2px 0px, rgb(0, 0, 0) -1px -2px 0px, rgb(0, 0, 0) 2px 0px 0px, rgb(0, 0, 0) -2px 0px 0px, rgb(0, 0, 0) 2px 1px 0px, rgb(0, 0, 0) -2px 1px 0px, rgb(0, 0, 0) 2px -1px 0px, rgb(0, 0, 0) -2px -1px 0px, rgb(0, 0, 0) 2px 2px 0px, rgb(0, 0, 0) -2px 2px 0px, rgb(0, 0, 0) 2px -2px 0px, rgb(0, 0, 0) -2px -2px 0px, rgb(0, 0, 0) 3px 0px 0px, rgb(0, 0, 0) -3px 0px 0px, rgb(0, 0, 0) 3px 1px 0px, rgb(0, 0, 0) -3px 1px 0px, rgb(0, 0, 0) 3px -1px 0px, rgb(0, 0, 0) -3px -1px 0px, rgb(0, 0, 0) 3px 2px 0px, rgb(0, 0, 0) -3px 2px 0px, rgb(0, 0, 0) 3px -2px 0px, rgb(0, 0, 0) -3px -2px 0px, rgb(0, 0, 0) 4px 0px 0px, rgb(0, 0, 0) -4px 0px 0px, rgb(0, 0, 0) 4px 1px 0px, rgb(0, 0, 0) -4px 1px 0px, rgb(0, 0, 0) 4px -1px 0px, rgb(0, 0, 0) -4px -1px 0px, rgb(0, 0, 0) 5px 0px 0px, rgb(0, 0, 0) -5px 0px 0px;">
+          Oh, my God! Oh, my God!‌
+        </span>
+      </span>
+    </div>
+  </div>
+</div>
+
+<!-- Vudu -->
+<!-- Parent: div#subtitleContainer -->
 <div style="position: absolute; white-space: pre; top: 83%; left: 10%; width: 90%; text-align: left;">
   <span class="subtitles" style="padding: 0.3vh; display: inline-block;">
     Isn't that... isn't that odd, now?
   </span>
 </div>
 
-/* Youtube */
+<!-- Youtube -->
 <div class="caption-window ytp-caption-window-bottom" id="caption-window-_315" dir="ltr" tabindex="0" aria-live="assertive" lang="en" draggable="true" data-layer="4" style="touch-action: none; text-align: left; left: 50%; width: 276px; margin-left: -138px; bottom: 2%;">
   <span class="captions-text">
     <span style="background: rgba(8, 8, 8, 0.75); -webkit-box-decoration-break: clone; border-radius: 2.78889px; font-size: 22.3111px; color: rgb(255, 255, 255); fill: rgb(255, 255, 255); font-family: &quot;YouTube Noto&quot;, Roboto, &quot;Arial Unicode Ms&quot;, Arial, Helvetica, Verdana, &quot;PT Sans Caption&quot;, sans-serif;">
