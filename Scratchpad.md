@@ -448,7 +448,7 @@ function doConsolidate(words) {
   </span>
 </div>
 
-<-- Or -->
+<!-- Or -->
 
 <div class="layer layer0">
   <div class="an an2">
