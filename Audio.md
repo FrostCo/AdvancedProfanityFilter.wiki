@@ -1,0 +1,33 @@
+# Audio
+
+**Experimental** - This feature aims to incorporate audio muting for supported video streaming websites. This feature is **only** as good as the subtitles associated with the videos, and requires them to be turned on. I encourage you to test it on a per-video basis before relying on it. It may work well on one video, and fail completely on another, even on the same site. Word misspelling, omitted words, and timing issues are all quite common with subtitles, and can cause the filter to fail to mute at the appropriate time. When the filter works, its pretty awesome, if I do say so myself, but when it fails it can be frustrating. In my personal testing, I have found it to be very helpful overall, and hopefullly you will too!
+
+An quick way to do an initial test of a video is to identify an easy-to-find section/subtitle, temporarily add a word from it to the filter, and then refresh the page. That will ensure that the filter can work on the video, and will probably help confirm the overall timing between the subtitles and the audio will work.
+
+Subtitles will be shown filtered, so even though a section of dialogue will be removed, you should still be able to get the main message without having to deal with the profanity.
+
+# How to use:
+1. Enable
+2. Go to a supported site
+3. Turn on subtitles/closed captions
+
+### Supported Sites
+- [Amazon Video](https://www.amazon.com/gp/video/library)
+- [Netflix](https://www.netflix.com)
+- [Plex](https://app.plex.tv)
+- [Vudu](https://www.vudu.com/)
+- [Youtube](https://www.youtube.com)
+
+### Configuration
+For now, I don't plan on splitting this out into a different extension, but that may change in the future. If you do want to have a different configuration for when you are browsing the internet and watching videos, for now the best way would probably be to use a different browser for watching videos. If you are a chrome user, you could look into [Chrome Canary](https://www.google.com/chrome/canary/), or if you are a Firefox user take a look at [Firefox Quantum: Developer Edition](https://www.mozilla.org/en-US/firefox/developer/).
+
+### Site Requests
+I know that there are countless sites out there that offer video-streaming, but unfortunately I am not able to support them all. I want to provide as many as possible for people, so I will be opening up a way for you to vote on sites here.
+
+I am currently not interested in subscribing to another video streaming service, and as such will probably not address those services right now.
+
+### Donations
+This extension takes quite a bit of time to maintain, and adding new features like this audio muting is no exception. If you have found this extension helpful, or are interested in supporting it, I'd really appreciate any donations. When leaving a donation, feel free to leave me a note as to why you are donating.
+
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=2WN84GEDKHAJ2&source=url)
+
