@@ -15,7 +15,7 @@ A quick way to do an initial test of a video is to identify an easy-to-find sect
 - [Netflix](https://www.netflix.com)
 - [Plex](https://app.plex.tv)
 - [Vudu](https://www.vudu.com/)
-- [Youtube](https://www.youtube.com)
+- [YouTube](https://www.youtube.com)
 
 ### Configuration
 ##### Subtitles
