@@ -1,13 +1,14 @@
-**Experimental** - This feature aims to incorporate audio muting for supported video streaming websites. This feature is **only** as good as the subtitles associated with the videos, and requires them to be turned on. I encourage you to test it on a per-video basis before relying on it. It may work well on one video, and fail completely on another, even on the same site. Word misspelling, omitted words, and timing issues are all quite common with subtitles, and can cause the filter to fail to mute at the appropriate time. When the filter works, its pretty awesome, if I do say so myself, but when it fails it can be frustrating. In my personal testing, I have found it to be very helpful overall, and hopefullly you will too!
+## Introduction
+**Experimental** - This feature aims to incorporate audio muting for supported video streaming websites. This feature is **only** as good as the subtitles associated with the videos, and requires them to be turned on. I encourage you to test it on a per-video basis before relying on it. It may work well on one video, and fail completely on another, even on the same site. Word misspelling, omitted words, and timing issues are all quite common with subtitles, and can cause the filter to fail to mute at the appropriate time. When the filter works, its pretty awesome, if I do say so myself, but when it fails it can be frustrating. In my personal testing, I have found it to be very helpful overall, and hopefully you will too!
 
-An quick way to do an initial test of a video is to identify an easy-to-find section/subtitle, temporarily add a word from it to the filter, and then refresh the page. That will ensure that the filter can work on the video, and will probably help confirm the overall timing between the subtitles and the audio will work.
+A quick way to do an initial test of a video is to identify an easy-to-find section/subtitle, temporarily add a word from it to the filter, and then refresh the page. That will ensure that the filter can work on the video, and will probably help confirm the overall timing between the subtitles and the audio will work.
 
-Subtitles will be shown filtered, so even though a section of dialogue will be removed, you should still be able to get the main message without having to deal with the profanity.
-
-# How to use:
-1. Enable
-2. Go to a supported site
+## How to use
+1. Enable the feature
+2. Go to a supported site (see below)
 3. Turn on subtitles/closed captions
+4. Test subtitle timing (see Introduction)
+5. Enjoy!
 
 ### Supported Sites
 - [Amazon Video](https://www.amazon.com/gp/video/library)
@@ -17,6 +18,14 @@ Subtitles will be shown filtered, so even though a section of dialogue will be r
 - [Youtube](https://www.youtube.com)
 
 ### Configuration
+##### Subtitles
+You can adjust when the subtitles will be hidden/shown, but its recommended that you at least show the filtered subtitles so when a section of dialogue is muted you will still be able to understand the dialogue without having to deal with the profanity.
+- Show all subtitles (_default_)
+- Show only filtered subtitles (_recommended_)
+- Show only unfiltered subtitles
+- Hide all subtitles
+
+##### Words to Filter
 For now, I don't plan on splitting this out into a different extension, but that may change in the future. If you do want to have a different configuration for when you are browsing the internet and watching videos, for now the best way would probably be to use a different browser for watching videos. If you are a chrome user, you could look into [Chrome Canary](https://www.google.com/chrome/canary/), or if you are a Firefox user take a look at [Firefox Quantum: Developer Edition](https://www.mozilla.org/en-US/firefox/developer/).
 
 ### Site Requests
