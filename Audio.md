@@ -33,8 +33,8 @@ I know that there are countless sites out there that offer video-streaming, but 
 
 I am currently not interested in subscribing to another video streaming service, and as such will probably not address those services right now.
 
-### Donations
+### Donations [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=2WN84GEDKHAJ2&source=url)
 This extension takes quite a bit of time to maintain, and adding new features like this audio muting is no exception. If you have found this extension helpful, or are interested in supporting it, I'd really appreciate any donations. When leaving a donation, feel free to leave me a note as to why you are donating.
 
-[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=2WN84GEDKHAJ2&source=url)
+
 
