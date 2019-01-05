@@ -69,6 +69,16 @@ When browsing a web page, you can also disable the filter for the current domain
 
 _Note: Do not include the protocol (ex. `http://`), or anything after the domain name._
 
+# Audio (Experimental)
+This feature mutes the audio when a filtered word is detected in the subtitles/captions on a supported website. This is very experimental at this point, and its effectiveness is completely dependent on the quality of the subtitles accompanying the video. For more information, please see the [Audio wiki](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Audio).
+
+* **Mute tab audio on supported video sites** - Enables the feature. Without this on audio filtering will occur.
+* **Subtitles** - Controls which subtitles will be visible.
+  - Show all subtitles (_default_)
+  - Show only filtered subtitles - Least distracting
+  - Show only unfiltered subtitles
+  - Hide all subtitles - This may make it difficult to know what is happening when the audio is muted
+
 # Config
 This tab allows you to control your configuration for the filter.
 
