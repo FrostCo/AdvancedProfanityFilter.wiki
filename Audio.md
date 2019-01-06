@@ -17,6 +17,9 @@ A quick way to do an initial test of a video is to identify an easy-to-find sect
 - [Vudu](https://www.vudu.com/)
 - [YouTube](https://www.youtube.com)
 
+### Watch on TV
+The only way to use this on a TV is to connect a device with the extension installed in a supported browser, and have the video play in the browser. Casting is not supported.
+
 ### Configuration
 ##### Subtitles
 You can adjust when the subtitles will be hidden/shown, but its recommended that you at least show the filtered subtitles so when a section of dialogue is muted you will still be able to understand the dialogue without having to deal with the profanity.
@@ -27,6 +30,10 @@ You can adjust when the subtitles will be hidden/shown, but its recommended that
 
 ##### Words to Filter
 For now, I don't plan on splitting this out into a different extension, but that may change in the future. If you do want to have a different configuration for when you are browsing the internet and watching videos, for now the best way would probably be to use a different browser for watching videos. If you are a chrome user, you could look into [Chrome Canary](https://www.google.com/chrome/canary/), or if you are a Firefox user take a look at [Firefox Quantum: Developer Edition](https://www.mozilla.org/en-US/firefox/developer/).
+
+### Miscellaneous Tips
+- Some websites, such as YouTube, don't load the subtitles if the tab is not active/visible. If you want to play it in the background, you can drag the tab into its own window, and make sure not to minimize it.
+- Some websites, such as Plex.tv, resize their subtitles when moving the mouse in their tab to make room for their controls. This can interfere with the filter, and is even more likely to happen when some subtitles are being hidden (see Configuration section above).
 
 ### Site Requests
 I know that there are countless sites out there that offer video-streaming, but unfortunately I am not able to support them all. I want to provide as many as possible for people, so I will be opening up a way for you to vote on sites here.
