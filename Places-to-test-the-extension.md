@@ -19,5 +19,5 @@ Since this extension aims to remove profanity from pages, the following pages wi
 
 # Audio
 ### YouTube
-[Marshmello ft. Bastille - Happier (Official Music Video) - YouTube](https://www.youtube.com/watch?v=m7Bc3pLyij0)
+[Marshmello ft. Bastille - Happier (Official Music Video) - YouTube](https://www.youtube.com/watch?v=m7Bc3pLyij0)  
 [YouTube Music with CC](https://www.youtube.com/results?sp=EgIoAQ%253D%253D&search_query=music+video)
