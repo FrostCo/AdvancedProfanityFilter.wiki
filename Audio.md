@@ -36,7 +36,7 @@ For now, I don't plan on splitting this out into a different extension, but that
 - Some websites, such as Plex.tv, resize their subtitles when moving the mouse in their tab to make room for their controls. This can interfere with the filter, and is even more likely to happen when some subtitles are being hidden (see Configuration section above).
 
 ### Site Requests
-I know that there are countless sites out there that offer video-streaming, but unfortunately I am not able to support them all. I will do what I can, so feel free to requesta new site [here](https://docs.google.com/forms/d/e/1FAIpQLSe05dDukQZWF91UkR5sbrEr4XP_zWuBuzgxBn1MlWc4I1fE3g/viewform?usp=sf_link), but please remember that I'm just doing this in my spare time.
+I know that there are countless sites out there that offer video-streaming, but unfortunately I am not able to support them all. I will do what I can, so feel free to request a new site [here](https://docs.google.com/forms/d/e/1FAIpQLSe05dDukQZWF91UkR5sbrEr4XP_zWuBuzgxBn1MlWc4I1fE3g/viewform?usp=sf_link), but please remember that I'm just doing this in my spare time.
 
 ### Donations [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=2WN84GEDKHAJ2&source=url)
 This extension takes quite a bit of time to maintain, and adding new features like this audio muting is no exception. If you have found this extension helpful, or are interested in supporting it, I'd really appreciate any donations. When leaving a donation, feel free to leave me a note as to why you are donating.
