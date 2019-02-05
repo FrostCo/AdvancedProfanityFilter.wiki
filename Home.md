@@ -72,7 +72,10 @@ _Note: Do not include the protocol (ex. `http://`), or anything after the domain
 # Audio (Experimental)
 This feature mutes the audio when a filtered word is detected in the subtitles/captions on a supported website. This is very experimental at this point, and its effectiveness is completely dependent on the quality of the subtitles accompanying the video. For more information, please see the [Audio wiki](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Audio).
 
-* **Mute tab audio on supported video sites** - Enables the feature. Without this on audio filtering will occur.
+* **Mute audio on supported video sites** - Enables the feature. Without this no audio filtering will occur.
+* **Mute Method** - Controls which method to use for muting audio
+  - Browser Tab - Disables all audio from the current browser tab
+  - Video Volume - Changes the video's volume to 0 when necessary
 * **Subtitles** - Controls which subtitles will be visible.
   - Show all subtitles (_default_)
   - Show only filtered subtitles - Least distracting
