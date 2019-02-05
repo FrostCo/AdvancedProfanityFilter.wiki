@@ -21,6 +21,11 @@ A quick way to do an initial test of a video is to identify an easy-to-find sect
 The only way to use this on a TV is to connect a device with the extension installed in a supported browser, and have the video play in the browser. Casting is not supported.
 
 ### Configuration
+#### Mute Method
+Here you can choose the mute method that works best for you and your browser. Most browsers support muting of a tab, but some, like Firefox Mobile, don't support it right now. To work around that, you can choose to mute the video volume instead of the tab:
+- Browser Tab: Mute/Unmute the browser's tab when necessary
+- Video Volume: When muting, sets the video's volume to 0, and then back to the previous volume when unmuting
+
 ##### Subtitles
 You can adjust when the subtitles will be hidden/shown, but its recommended that you at least show the filtered subtitles so when a section of dialogue is muted you will still be able to understand the dialogue without having to deal with the profanity.
 - Show all subtitles (_default_)
