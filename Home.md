@@ -75,7 +75,7 @@ This feature mutes the audio when a filtered word is detected in the subtitles/c
 * **Mute audio on supported video sites** - Enables the feature. Without this no audio filtering will occur.
 * **Mute Method** - Controls which method to use for muting audio
   - Browser Tab - Disables all audio from the current browser tab
-  - Video Volume - Changes the video's volume to 0 when necessary
+  - Video Volume - Changes the video volume to 0 when necessary
 * **Subtitles** - Controls which subtitles will be visible.
   - Show all subtitles (_default_)
   - Show only filtered subtitles - Least distracting
