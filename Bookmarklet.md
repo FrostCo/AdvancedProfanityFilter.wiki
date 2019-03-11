@@ -36,12 +36,12 @@ _Requires a GitHub Account_
 
 1. Create a new [Gist](https://gist.github.com/)
 2. Drag the file from step 1 in the Setup section above into the window
-    * Alternatively copy the contents of that file into the Gist and provide a filename, such as `apf.js`
+    * Alternatively copy the contents of that file into the Gist and provide a filename, such as `apfBookmarklet.js`
 3. Click the **Create secret gist** button (or choose public you would like)
 4. After being redirected to the gist, copy the id from the address bar
     * The ID is everything after `https://gist.github.com/USERNAME/`
-5. The public URL for your file will be `https://gist.githubusercontent.com/`, and then your USERNAME, followed by a `/` and then your ID from step 4, and finally end with `/raw/apf.js`
-    * Example: `https://gist.githubusercontent.com/<USERNAME>/<ID>/raw/apf.js`
+5. The public URL for your file will be `https://gist.githubusercontent.com/`, and then your USERNAME, followed by a `/` and then your ID from step 4, and finally end with `/raw/apfBookmarklet.js`
+    * Example: `https://gist.githubusercontent.com/<USERNAME>/<ID>/raw/apfBookmarklet.js`
 
 #### Google Drive
 _Requires a Google Account_
