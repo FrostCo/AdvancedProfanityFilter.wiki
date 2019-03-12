@@ -23,7 +23,7 @@ A few steps are required to get the APF Bookmarklet filter ready for use. You wi
 
 ## Usage
 #### Google Chrome Mobile
-To activate the APF Bookmarklet filter you will need to browse to the desired page and then from the Omnibox (address bar) start typing your bookmark's name (example: `APF`) and then click on it. Using the bookmark manager on Chrome Mobile doesn't allow bookmarklets to run.
+To activate the APF Bookmarklet filter you will need to browse to the desired page and then from the Omnibox (address bar) start typing your bookmark's name (example: `APF`) and then select it. Using the bookmark manager on Chrome Mobile doesn't allow bookmarklets to run.
 
 #### iOS Safari (iPod/iPhone/iPad)
 To activate the APF Bookmarklet filter, browse to the desired page, open your Bookmarks and then tap on the bookmarklet.
