@@ -29,7 +29,7 @@ To activate the APF Bookmarklet filter you will need to browse to the desired pa
 To activate the APF Bookmarklet filter, browse to the desired page, open your Bookmarks and then tap on the bookmarklet.
 
 ## Examples For Hosting Your Bookmarklet
-Your Bookmarklet code can be hosted anywhere where it is publicly accessible. Below are a couple examples, but there are countless other services that you could use. Regardless of which service you use, you can test the URL by opening it in an Incognito/Private browser window and make sure its accessible.
+Your Bookmarklet code can be hosted anywhere where it is publicly accessible, but it will need to be a download link, not a link to view the file. Below are a couple examples, but there are countless other services that you could use. Regardless of which service you use, you can test the URL by opening it in an Incognito/Private browser window and make sure its accessible.
 
 #### Github Gist Example
 _Requires a GitHub Account_
