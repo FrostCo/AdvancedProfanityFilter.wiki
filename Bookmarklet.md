@@ -13,7 +13,6 @@ When you can't install the extension but would still like to filter a webpage, y
 - No auto-updating
 
 ## Setup
-A few steps are required to get the APF Bookmarklet filter ready for use. You will need to:
 1. Navigate to the Advanced Profanity Filter Option page.
 2. Download the **APF Bookmarklet File** (Click the button in the **Bookmarklet** tab).
 3. Host the file publicly somewhere.
@@ -31,7 +30,7 @@ To activate the APF Bookmarklet filter you will need to browse to the desired pa
 To activate the APF Bookmarklet filter, browse to the desired page, open your Bookmarks and then tap on the bookmarklet.
 
 ## Updates
-To update your settings or the version of the filter, you will need to repeat setup steps 1-3. If you update the file from step 2 as just an update/new version you won't need to complete the steps 4-5. The APF Bookmarklet uses the same codebase as the extension, so when a new version of the extension is released it is recommended that you update your APF bookmarklet file. If you modify your settings (example: add a new word to filter) you will also need to update the bookmarklet file.
+To update your settings or the version of the filter, you will need to repeat [Setup](#setup) steps 1-3. If you update the file from step 2 as just an update/new version you won't need to complete the steps 4-5. The APF Bookmarklet uses the same codebase as the extension, so when a new version of the extension is released it is recommended that you update your APF bookmarklet file. If you modify your settings (example: add a new word to filter) you will also need to update the bookmarklet file.
 
 ## Examples For Hosting Your Bookmarklet
 Your Bookmarklet code can be hosted anywhere where it is publicly accessible, but you will need to supply a download link, not a link to view the file. Below are a couple examples, but there are countless other services that you could use. Regardless of which service you use, you can test the URL by opening it in an Incognito/Private browser window and make sure its accessible and either plain text or a file download.
