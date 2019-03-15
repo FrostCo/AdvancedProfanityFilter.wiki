@@ -1,7 +1,6 @@
 # Advanced Profanity Filter (APF) Bookmarklet
 When you can't install the extension but would still like to filter a webpage, your best option is to use the Advanced Profanity Filter (APF) Bookmarklet. To create a personal bookmarklet with your configuration, navigate to the extension's **Options** page and open the **Bookmarklet** tab.
 
-#### Differences Between Extension
 **Pros:**
 - Runs on most browsers, including mobile Google Chrome and iOS Safari
 - Only runs when you want it (must manually activate the bookmarklet)
