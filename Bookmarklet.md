@@ -18,7 +18,7 @@ When you can't install the extension but would still like to filter a webpage, y
    * [Google Drive](#google-drive)
    * [Dropbox](#dropbox)
    * [GitHub Gist](#github-gist)
-4. Supply the URL to the hosted file from step 3 on the Bookmarklet's option tab (below the button from step 2).
+4. Paste the link to the hosted file (from step 3) into the **Hosted File URL** box in the Bookmarklet's option tab.
 5. Save the APF Bookmarklet to your browser (Found at the bottom of the Bookmarklet's option tab, named **APF**). This can be done by dragging it to your browser's Bookmark bar or by right-clicking and copying the link destination and saving that to a bookmark.
     * If you have browser bookmark syncing enabled this may copy to your desired device/browser automatically.
     * Alternatively, you can copy the bookmarklet link and add it to your desired device/browser as a bookmark. If you don't know how to do that check the documentation for your browser.
