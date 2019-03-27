@@ -24,7 +24,7 @@ When you can't install the extension but would still like to filter a webpage, y
     * Alternatively, you can copy the bookmarklet link and add it to your desired device/browser as a bookmark. If you don't know how to do that check the documentation for your browser.
 
 ## Usage
-#### Google Chrome Mobile
+#### Android Google Chrome Mobile
 To activate the APF Bookmarklet filter you will need to browse to the desired page and then from the Omnibox (address bar) start typing your bookmark's name (example: `APF`) and then select it. Using the bookmark manager on Chrome Mobile doesn't allow bookmarklets to run.
 
 #### iOS Safari (iPod/iPhone/iPad)
