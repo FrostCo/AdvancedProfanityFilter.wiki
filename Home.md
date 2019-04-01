@@ -39,6 +39,7 @@ These settings apply to both the **Censor** and **Substitution** filter modes:
 * **Show number of filtered words** - Show a counter on the extension button with the number of filtered words.
 * **Show summary of filtered words** - Show a summary of the words filtered on the current page.
 * **Filter word list in Options** - This option will filter the word list in the options page.
+* **Show update notification** - Show a notification when the extension gets updated.
 
 ### Default Settings (for new word/phrases)
 * **Match repeated characters** - This option will match repeated characters in words. They must still appear in the same order. This should be managed per-word to help avoid false-positives.
@@ -81,6 +82,9 @@ This feature mutes the audio when a filtered word is detected in the subtitles/c
   - Show only filtered subtitles - Least distracting
   - Show only unfiltered subtitles
   - Hide all subtitles - This may make it difficult to know what is happening when the audio is muted
+
+# Bookmarklet
+The bookmarklet allows you to run a minimal version of the filter on devices that can't install the full version. It is an advanced tool, and requires several steps to set it up. Learn more [here](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Bookmarklet).
 
 # Config
 This tab allows you to control your configuration for the filter.
