@@ -34,7 +34,7 @@ You can adjust when the subtitles will be hidden/shown, but its recommended that
 - Hide all subtitles
 
 ##### Other
-**YouTube Minimum Muting:** Set a minimum amount of time (in seconds) that the filter will mute matched words in a YouTube video using auto-generated subtitles. The default is 0.
+**YouTube Minimum Muting:** Set a minimum amount of time (in seconds) that the filter will mute matched words in a YouTube video using auto-generated subtitles. (_The default is 0_)
 
 ##### Words to Filter
 For now, I don't plan on splitting this out into a different extension, but that may change in the future. If you do want to have a different configuration for when you are browsing the internet and watching videos, for now the best way would probably be to use a different browser for watching videos. If you are a chrome user, you could look into [Chrome Canary](https://www.google.com/chrome/canary/), or if you are a Firefox user take a look at [Firefox Quantum: Developer Edition](https://www.mozilla.org/en-US/firefox/developer/).
