@@ -78,11 +78,11 @@ This feature mutes the audio when a filtered word is detected in the subtitles/c
   - Browser Tab - Disables all audio from the current browser tab
   - Video Volume - Changes the video volume to 0 when necessary
 * **Subtitles** - Controls which subtitles will be visible.
-  - Show all subtitles (_default_)
+  - Show all subtitles _(default)_
   - Show only filtered subtitles - Least distracting
   - Show only unfiltered subtitles
   - Hide all subtitles - This may make it difficult to know what is happening when the audio is muted
-* **YouTube Minimum Muting** - Set a minimum amount of time (in seconds) that the filter will mute matched words in a YouTube video using auto-generated subtitles. (_The default is 0_)
+* **YouTube Minimum Muting** - Set a minimum amount of time (in seconds) that the filter will mute matched words in a YouTube video using auto-generated subtitles. _(The default is 0)_
 
 # Bookmarklet
 The bookmarklet allows you to run a minimal version of the filter on devices that can't install the full version. It is an advanced tool, and requires several steps to set it up. Learn more [here](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Bookmarklet).
