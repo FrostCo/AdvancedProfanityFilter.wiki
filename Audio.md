@@ -12,10 +12,11 @@ A quick way to do an initial test of a video is to identify an easy-to-find sect
 
 ### Supported Sites
 - [Amazon Video](https://www.amazon.com/gp/video/library)
+- [Hulu](https://www.hulu.com)
 - [Netflix](https://www.netflix.com)
 - [Plex](https://app.plex.tv)
 - [Vudu](https://www.vudu.com/)
-- [YouTube](https://www.youtube.com)
+- [YouTube](https://www.youtube.com) (Provided & Auto-generated subtitles)
 
 ### Watch on TV
 The only way to use this on a TV is to connect a device with the extension installed in a supported browser, and have the video play in the browser. Casting is not supported.
