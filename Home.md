@@ -36,7 +36,10 @@ The matching method will dictate how the filter matches words from the word list
 
 ### General Settings
 These settings apply to both the **Censor** and **Substitution** filter modes:
-* **Show number of filtered words** - Show a counter on the extension button with the number of filtered words.
+* **Show number of filtered words** - Show a counter on the extension button with the number of filtered words on the current page.
+  * **Blue**: Normal mode
+  * **Red**: Advanced mode
+  * **Green**: Audio Muting mode (Shows even when no words have been filtered)
 * **Show summary of filtered words** - Show a summary of the words filtered on the current page.
 * **Filter word list in Options** - This option will filter the word list in the options page.
 * **Show update notification** - Show a notification when the extension gets updated.
