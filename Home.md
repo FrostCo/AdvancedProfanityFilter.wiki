@@ -76,7 +76,7 @@ _Note: Do not include the protocol (ex. `http://`), or anything after the domain
 # Audio (Experimental)
 This feature mutes the audio when a filtered word is detected in the subtitles/captions on a supported website. This is very experimental at this point, and its effectiveness is completely dependent on the quality of the subtitles accompanying the video. For more information, please see the [Audio wiki](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Audio).
 
- _Note: If the extension counter is enabled, the badge will be green when audio muting is enabled on a supported site._
+_Note: If the extension counter is enabled, the badge will be green when audio muting is enabled on a supported site._
 
 * **Mute audio on supported video sites** - Enables the feature. Without this no audio filtering will occur.
 * **Mute Method** - Controls which method to use for muting audio
