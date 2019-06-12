@@ -49,7 +49,7 @@ These settings apply to both the **Censor** and **Substitution** filter modes:
 * **Match Method** - When new words are added they will automatically be assigned this match method.
 
 # Words
-The words tabs allow you to perform several actions (Some options are unavailable based on other settings):
+The words tab allow you to perform several actions (Some options are unavailable based on other settings):
 
 * Add new words/phrases.
 * Modify existing words/phrases.
