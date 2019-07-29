@@ -33,8 +33,6 @@ That should be all the data that we need to add support for the video site. Feel
 # Adding to the Filter
 _Example: [Adding Hulu Support](https://github.com/richardfrost/AdvancedProfanityFilter/commit/dd80feb15f5f627de48c778345abff5301994933)_
 
-File: [webAudio.ts](https://github.com/richardfrost/AdvancedProfanityFilter/blob/master/src/script/webAudio.ts)
-
 ### Subtitle Selectors:
 This object is constructed of supported domains in the key (example: www.youtube.com), and a value of the child element that holds the actual subtitle text to filter.
 ```js
@@ -42,7 +40,7 @@ This object is constructed of supported domains in the key (example: www.youtube
     'www.youtube.com': 'span.ytp-caption-segment'
   }
 ```
-_See the webAudio.ts file for more examples._
+_See [webAudio.ts](https://github.com/richardfrost/AdvancedProfanityFilter/blob/master/src/script/webAudio.ts) for more examples._
 
 ### Supported Node:
 Check to see if the current node is a supported subtitle/caption node. This should be specific enough to not cause false-positives, but not check everything under the sun for performance reasons. In this example, we check the following:
@@ -57,4 +55,4 @@ static supportedNode(hostname: string, node: any): boolean {
       return !!(node.tagName == 'DIV' && node.className.includes('caption-window') && node.querySelectorAll('span.captions-text span.ytp-caption-segment').length > 0);
   }
 ```
-_See the webAudio.ts file for more examples._
+_See [webAudio.ts](https://github.com/richardfrost/AdvancedProfanityFilter/blob/master/src/script/webAudio.ts) for more examples._
