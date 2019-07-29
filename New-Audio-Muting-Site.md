@@ -1,4 +1,4 @@
-# Add New Audio Muting Site
+# New Audio Muting Site
 _These instructions were tested with Google Chrome. You may need to slightly alter these steps if you are using a different browser._
 
 # Gathering the Required Data
