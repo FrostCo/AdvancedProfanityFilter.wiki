@@ -5,6 +5,7 @@ _These instructions were tested with Google Chrome. You may need to slightly alt
 2. Look for a word in an easy-to-find place in the subtitles (at the beginning, 10:00 minutes, etc) and add it to your filter list temporarily (to avoid hearing an offensive word). Refresh the video page if you added a word.
 3. Open the browser's DevTools (F12, CTRL+SHIFT+I, or Right-click on the page and choose "Inspect").
 4. Click on the "Sources" tab. On the left panel click on "Content scripts" (You might have to click on the ">>" menu to see it), then expand "Advanced Profanity Filter" and then click on `webFilter.js`.
+![DevTools - Content Script Sources](https://user-images.githubusercontent.com/1507205/62095992-6218ff80-b23f-11e9-8f4e-ea3bd743b7da.PNG)
 5. Search for this function defintion `checkMutationForProfanity`, or specifically this line `checkMutationForProfanity(mutation) {`.
 6. Right click on the line number (left side) immediately below the check for forbidden nodes
 (```if (!_page.default.isForbiddenNode(node)) {```) and select `Add conditional breakpoint`.
@@ -12,7 +13,11 @@ _These instructions were tested with Google Chrome. You may need to slightly alt
   - ```js
     node.textContent.toLowerCase().includes('word');
     ```
+![DevTools - Conditional Breakpoint](https://user-images.githubusercontent.com/1507205/62095994-65ac8680-b23f-11e9-9582-8a7af69ff7d1.PNG)
+
 8. When you hit the breakpoint, type `node` and press enter in the JavaScript console, and then right click on the element and select "Copy element" (or expand it and take a screenshot).
+![DevTools - Element Output](https://user-images.githubusercontent.com/1507205/62096035-8d035380-b23f-11e9-8343-782e9f94d857.PNG)
+
 9. That should be all the data that we need, so continue onto the next section to record the data.
 
 That should be all the data that we need to add support for the video site. Feel free to send that in an [issue](https://github.com/richardfrost/AdvancedProfanityFilter/issues/new) as formatted in the Required Info section, or continue on if you'd like to add a Pull Request yourself.
@@ -32,6 +37,8 @@ That should be all the data that we need to add support for the video site. Feel
 
 # Adding to the Filter
 _Example: [Adding Hulu Support](https://github.com/richardfrost/AdvancedProfanityFilter/commit/dd80feb15f5f627de48c778345abff5301994933)_
+
+![DevTools - Data Highlight](https://user-images.githubusercontent.com/1507205/62096044-92609e00-b23f-11e9-8b96-570de560ddee.PNG)
 
 ### Subtitle Selectors:
 This object is constructed of supported domains in the key (example: www.youtube.com), and a value of the child element that holds the actual subtitle text to filter.
