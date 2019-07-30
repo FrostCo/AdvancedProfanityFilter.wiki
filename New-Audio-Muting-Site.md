@@ -21,7 +21,7 @@ _These instructions were tested with Google Chrome. You may need to slightly alt
 
 9. That should be all the data that we need, so continue onto the next section to record the data.
 
-That should be all the data that we need to add support for the video site. Feel free to send that in an [issue](https://github.com/richardfrost/AdvancedProfanityFilter/issues/new) as formatted in the Required Info section, or continue on if you'd like to add a Pull Request yourself.
+That should be all the data that we need to add support for the video site. Feel free to send that in an [issue](https://github.com/richardfrost/AdvancedProfanityFilter/issues/new?assignees=&labels=Enhancement&template=muting_request.md&title=) as formatted in the Required Info section, or continue on if you'd like to add a Pull Request yourself.
 
 ## Required Info (Gathered above):
 - Domain (Ex www.youtube.com): `www.youtube.com`
