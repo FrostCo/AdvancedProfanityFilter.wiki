@@ -6,6 +6,7 @@ _These instructions were tested with Google Chrome. You may need to slightly alt
 3. Open the browser's DevTools (F12, CTRL+SHIFT+I, or Right-click on the page and choose "Inspect").
 4. Click on the "Sources" tab. On the left panel click on "Content scripts" (You might have to click on the ">>" menu to see it), then expand "Advanced Profanity Filter" and then click on `webFilter.js`.
 ![DevTools - Content Script Sources](https://user-images.githubusercontent.com/1507205/62095992-6218ff80-b23f-11e9-8f4e-ea3bd743b7da.PNG)
+
 5. Search for this function defintion `checkMutationForProfanity`, or specifically this line `checkMutationForProfanity(mutation) {`.
 6. Right click on the line number (left side) immediately below the check for forbidden nodes
 (```if (!_page.default.isForbiddenNode(node)) {```) and select `Add conditional breakpoint`.
