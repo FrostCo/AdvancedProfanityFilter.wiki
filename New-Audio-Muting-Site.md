@@ -5,6 +5,7 @@ _These instructions were tested with Google Chrome. You may need to slightly alt
 2. Look for a word in an easy-to-find place in the subtitles (at the beginning, 10:00 minutes, etc) and add it to your filter list temporarily (to avoid hearing an offensive word). Refresh the video page if you added a word.
 3. Open the browser's DevTools (F12, CTRL+SHIFT+I, or Right-click on the page and choose "Inspect").
 4. Click on the "Sources" tab. On the left panel click on "Content scripts" (You might have to click on the ">>" menu to see it), then expand "Advanced Profanity Filter" and then click on `webFilter.js`.
+
 ![DevTools - Content Script Sources](https://user-images.githubusercontent.com/1507205/62095992-6218ff80-b23f-11e9-8f4e-ea3bd743b7da.PNG)
 
 5. Search for this function defintion `checkMutationForProfanity`, or specifically this line `checkMutationForProfanity(mutation) {`.
