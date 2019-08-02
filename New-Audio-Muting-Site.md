@@ -65,3 +65,6 @@ static supportedNode(hostname: string, node: any): boolean {
   }
 ```
 _See [webAudio.ts](https://github.com/richardfrost/AdvancedProfanityFilter/blob/master/src/script/webAudio.ts) for more examples._
+
+# Firefox
+Although the Developer Tools in Firefox are different than Google Chrome, you should still be able to use it for this method. To find `webFilter.js`, open the Developer Tools, navigate to the "Debugger" tab. In the "Sources" tab on the left-hand side, right-click in that pane and click on "Expand all". It will be under a `moz-extension://`. Learn more about [Debugging Content Scripts](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Debugging#Debugging_content_scripts) in Firefox.
