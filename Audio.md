@@ -18,6 +18,9 @@ A quick way to do an initial test of a video is to identify an easy-to-find sect
 - [Vudu](https://www.vudu.com/)
 - [YouTube](https://www.youtube.com) (Provided & Auto-generated subtitles)
 
+### Custom Audio Sites (Advanced)
+Add support for other sites! Learn more [here](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Custom-Audio-Muting-Site#custom-audio-site-structure).
+
 ### Watch on TV
 The only way to use this on a TV is to connect a device with the extension installed in a supported browser, and have the video play in the browser. Casting is not supported.
 
