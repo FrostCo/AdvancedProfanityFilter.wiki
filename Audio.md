@@ -22,6 +22,9 @@ A quick way to do an initial test of a video is to identify an easy-to-find sect
 The only way to use this on a TV is to connect a device with the extension installed in a supported browser, and have the video play in the browser. Casting is not supported.
 
 ### Configuration
+#### Only mute audio
+This mode will disable the text filter everywhere, and only mute audio (and filter subtitles) on supported sites.
+
 #### Mute Method
 Here you can choose the mute method that works best for you and your browser. Most browsers support muting of a tab, but some, like Firefox Mobile, don't support it right now. To work around that, you can choose to mute the video volume instead of the tab:
 - Browser Tab: Mute/Unmute the browser's tab when necessary
