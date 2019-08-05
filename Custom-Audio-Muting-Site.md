@@ -1,8 +1,8 @@
-_These instructions were tested with Google Chrome. You may need to slightly alter these steps if you are using a different browser._
+_These instructions were tested with Google Chrome. You may need to alter these steps if you are using a different browser._
 
 # Gathering the Required Data
 1. Find a video that has subtitles, and turn them on.
-2. Look for a word in an easy-to-find place in the subtitles (at the beginning, 10:00 minutes, etc) and add it to your filter list temporarily (to avoid hearing an offensive word). Refresh the video page if you added a word.
+2. Look for a word in an easy-to-find place in the subtitles to test with (at the beginning, 10:00 minutes, etc). If you prefer not to test with a profane word, temporarily and a clean word to your filter list. Refresh the video page if you added a word.
 3. Open the browser's DevTools (F12, CTRL+SHIFT+I, or Right-click on the page and choose "Inspect").
 4. Click on the "Sources" tab. On the left panel click on "Content scripts" (You might have to click on the ">>" menu to see it), then expand "Advanced Profanity Filter" and then click on `webFilter.js`.
 
@@ -20,12 +20,13 @@ _These instructions were tested with Google Chrome. You may need to slightly alt
 8. When you hit the breakpoint, type `node` and press enter in the JavaScript console, and then right click on the element and select "Copy element" (or expand it and take a screenshot).
 ![DevTools - Element Output](https://user-images.githubusercontent.com/1507205/62096035-8d035380-b23f-11e9-8343-782e9f94d857.PNG)
 
-9. That should be all the data that we need, so continue onto the next section to record the data.
+9. That should be all the data that we need, so continue onto the next section to use the data.
 
-That should be all the data that we need to add support for the video site. Feel free to send that in an [issue](https://github.com/richardfrost/AdvancedProfanityFilter/issues/new?assignees=&labels=Enhancement&template=muting_request.md&title=) as formatted in the Required Info section, or continue on if you'd like to add a Pull Request yourself.
+# Adding a Custom Audio Site
+Feel free to send that in an [issue](https://github.com/richardfrost/AdvancedProfanityFilter/issues/new?assignees=&labels=Enhancement&template=muting_request.md&title=) as formatted in the Required Info section.
 
 ## Required Info (Gathered above):
-- Domain (Ex www.youtube.com): `www.youtube.com`
+- Domain: `www.youtube.com` (Be specific - this must match exactly)
 - Subtitle Element:
 ```html
 <div class="caption-window ytp-caption-window-bottom" id="caption-window-_0" dir="ltr" tabindex="0" aria-live="assertive" lang="en" draggable="true" data-layer="4" style="touch-action: none; text-align: center; left: 50%; width: 525px; margin-left: -262.5px; bottom: 2%;">
@@ -37,6 +38,47 @@ That should be all the data that we need to add support for the video site. Feel
 </div>
 ```
 
+### Custom Audio Site Structure
+| Name                      | Example        | Description                         |
+|---------------------------|----------------|-------------------------------------|
+| `tagName` *               | `'DIV'`        | node.tagName                        |
+| `subtitleSelector` **     | `'span > sub'` |  node.querySelectorAll().length > 0 |
+| `className`               | `'myClass'`    | node.className.includes()           |
+| `dataPropPresent`         | `'myData'`     | node.dataset.hasOwnProperty()       |
+| `hasChildrenElements`     | `true`         | node.childElementCount > 0          |
+| `querySelectorAllPresent` | `'subs'`       | node.querySelectorAll().length > 0  |
+
+`*` Required  
+`**` Used for Filtering
+
+Example:
+```json
+{
+  "www.youtube.com": {
+    "className": "caption-window",
+    "subtitleSelector": "span.ytp-caption-segment",
+    "tagName": "DIV"
+  }
+}
+```
+
+When a change (mutation) happens on the page, the filter will:
+1. Check to see if the current element is a subtitle, and will proceed if all are true.
+    - Check if the tagName is `DIV`
+    - Check if the node has the `caption-window` class
+    - Check if the node contains a child matching `span.ytp-caption-segment`
+2. If all above are true, then the filter will check the text inside the subtitleSelector if present, otherwise it will look at the text inside the node itself.
+3. If a blocked word is found, the subtitle will be filtered and the audio will be muted. If its already muted and a blocked word wasn't found, then it will be unmuted.
+
+Once you have you have a Custom Site Config, you can put it to use by visiting the Audio tab in Advanced Profanity Filter's options page. If it doesn't work quite right, feel free to adjust it as necessary, or open an issue.
+
+You can also override the built-in Audio Sites. To see all the built-in Audio Sites, search for `static readonly sites` in [webAudio.ts](https://github.com/richardfrost/AdvancedProfanityFilter/blob/master/src/script/webAudio.ts).
+
+# Firefox
+Although the Developer Tools in Firefox are different than Google Chrome, you should still be able to use it for this method. To find `webFilter.js`, open the Developer Tools, navigate to the "Debugger" tab. In the "Sources" tab on the left-hand side, right-click in that pane and click on "Expand all". It will be under a `moz-extension://`. Learn more about [Debugging Content Scripts](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Debugging#Debugging_content_scripts) in Firefox.
+
+# Old Info
+_This information may still be useful, but is old_
 # Adding to the Filter
 _Example: [Adding Hulu Support](https://github.com/richardfrost/AdvancedProfanityFilter/commit/dd80feb15f5f627de48c778345abff5301994933)_
 
@@ -65,6 +107,3 @@ static supportedNode(hostname: string, node: any): boolean {
   }
 ```
 _See [webAudio.ts](https://github.com/richardfrost/AdvancedProfanityFilter/blob/master/src/script/webAudio.ts) for more examples._
-
-# Firefox
-Although the Developer Tools in Firefox are different than Google Chrome, you should still be able to use it for this method. To find `webFilter.js`, open the Developer Tools, navigate to the "Debugger" tab. In the "Sources" tab on the left-hand side, right-click in that pane and click on "Expand all". It will be under a `moz-extension://`. Learn more about [Debugging Content Scripts](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Debugging#Debugging_content_scripts) in Firefox.
