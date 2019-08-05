@@ -79,6 +79,8 @@ This feature mutes the audio when a filtered word is detected in the subtitles/c
 _Note: If the "Show number of filtered words" option is enabled, the badge will be green when audio muting is enabled on a supported site._
 
 * **Mute audio on supported video sites** - Enables the feature. Without this no audio filtering will occur.
+* **Only mute audio** - This will disable the text filter, and only perform filtering/muting on supported video sites.
+This mode will disable the text filter everywhere, and only mute audio (and filter subtitles) on supported sites.
 * **Mute Method** - Controls which method to use for muting audio
   - Browser Tab - Disables all audio from the current browser tab
   - Video Volume - Changes the video volume to 0 when necessary
@@ -88,6 +90,7 @@ _Note: If the "Show number of filtered words" option is enabled, the badge will 
   - Show only unfiltered subtitles
   - Hide all subtitles - This may make it difficult to know what is happening when the audio is muted
 * **YouTube Minimum Muting** - Set a minimum amount of time (in seconds) that the filter will mute matched words in a YouTube video using auto-generated subtitles. _(The default is 0)_
+* **Custom Sites** - Add support for [Custom Audio Muting Sites](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Audio#custom-audio-sites-advanced).
 
 # Bookmarklet
 The bookmarklet allows you to run a minimal version of the filter on devices that can't install the full version. It is an advanced tool, and requires several steps to set it up. Learn more [here](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Bookmarklet).
