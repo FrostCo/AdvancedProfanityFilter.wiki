@@ -8,11 +8,13 @@ _These instructions were tested with Google Chrome. You may need to alter these 
 
 ![DevTools - Content Script Sources](https://user-images.githubusercontent.com/1507205/62095992-6218ff80-b23f-11e9-8f4e-ea3bd743b7da.PNG)
 
-5. Search for this function defintion `checkMutationForProfanity`, or specifically this line `checkMutationForProfanity(mutation) {`.
-6. Right click on the line number (left side) immediately below the check for forbidden nodes
-(```if (!_page.default.isForbiddenNode(node)) {```) and select `Add conditional breakpoint`.
-7. Use the following condition but replace 'word' with the word from above, (keep the single quotes!):
-  - ```js
+5. Search (CTRL+F) for this function defintion `checkMutationForProfanity`, or specifically this line:
+    * ```checkMutationForProfanity(mutation) {```
+6. **Right click** on the line number (left side of the pane) and select `Add conditional breakpoint` immediately below the check for forbidden nodes :
+    * ```if (!_page.default.isForbiddenNode(node)) {```
+    * _Note: If you left click it will instantly add the breakpoint. You can then right-click it and select edit to add the condition._
+7. Use the following condition but replace `'word'` with the word you chose from step 2 (keep the single quotes!):
+  * ```js
     node.textContent.toLowerCase().includes('word');
     ```
 ![DevTools - Conditional Breakpoint](https://user-images.githubusercontent.com/1507205/62095994-65ac8680-b23f-11e9-9582-8a7af69ff7d1.PNG)
