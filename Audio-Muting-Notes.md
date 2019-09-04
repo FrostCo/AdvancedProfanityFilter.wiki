@@ -1,0 +1,289 @@
+### ABC (GO)
+[abc.go.com](abc.go.com)
+##### Example
+```html
+<div class="akamai-caption-text" style="left: 39%; top: 306.222px; text-align: left; position: absolute; bottom: auto; display: inline; padding: 6px; width: auto; min-height: 0px;">
+  <p style="margin: 0px; display: block; line-height: normal;">I got to get dressed<br>and go into work.</p>
+</div>
+```
+##### Config
+```json
+{
+  "abc.go.com": {
+    "className": "akamai-caption-text",
+    "tagName": "DIV"
+  }
+}
+```
+
+### Amazon Video
+[www.amazon.com](www.amazon.com)
+##### Example
+```html
+<p style="width: 100%; margin: 0px;">
+  <span class="timedTextWindow" style="display: inline-block; background-color: rgba(0, 0, 0, 0); color: rgb(255, 255, 255); padding: 5px;">
+    <span class="timedTextBackground" style="display: inline-block; vertical-align: text-bottom; background-color: rgba(0, 0, 0, 0.5); padding: 5px;">
+      You don't get off my deck,<br>I'm censored crack your skull.
+    </span>
+  </span>
+</p>
+```
+##### Config
+```json
+{
+  "www.amazon.com": {
+    "subtitleSelector": "span.timedTextBackground",
+    "tagName": "P"
+  }
+}
+```
+
+### Dish Anywhere
+[www.dishanywhere.com](www.dishanywhere.com)
+##### Example
+```html
+<span id="bmpui-id-286" class="bmpui-ui-subtitle-label" style="left: 0%; top: 93.3333%; font-size: 28.2667px; letter-spacing: 4.29px;">
+  AND YOU HUG YOURSELF
+</span>
+```
+##### Config
+```json
+{
+  "www.dishanywhere.com": {
+    "className": "bmpui-ui-subtitle-label",
+    "tagName": "SPAN"
+  }
+}
+```
+
+### FOX
+[www.fox.com](www.fox.com)
+##### Example
+```html
+<div class="jw-text-track-container jw-reset" style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; margin: 1.5%;">
+  <div class="jw-text-track-display jw-reset" style="text-align: center; white-space: pre-line; position: absolute; direction: ltr; writing-mode: horizontal-tb; unicode-bidi: plaintext; left: 0px; width: 484px; top: 208px; bottom: 35.6563px; height: auto;">
+    <div class="jw-text-track-cue jw-reset" style="position: relative; padding-left: 0px; padding-right: 0px; left: 0px; top: 0px; bottom: 0px; display: inline; writing-mode: horizontal-tb; unicode-bidi: plaintext;">who wanted to make the world</div>
+  </div>
+  <div class="jw-text-track-display jw-reset" style="text-align: center; white-space: pre-line; position: absolute; direction: ltr; writing-mode: horizontal-tb; unicode-bidi: plaintext; left: 0px; width: 484px; top: 230px; bottom: 13.6563px; height: auto;">
+    <div class="jw-text-track-cue jw-reset" style="position: relative; padding-left: 0px; padding-right: 0px; left: 0px; top: 0px; bottom: 0px; display: inline; writing-mode: horizontal-tb; unicode-bidi: plaintext;">a better place.</div>
+  </div>
+</div>
+```
+##### Config
+```json
+{
+  "www.fox.com": {
+    "className": "jw-text-track-container",
+    "subtitleSelector": "div.jw-text-track-cue",
+    "tagName": "DIV"
+  }
+}
+```
+
+### Hulu
+[www.hulu.com](www.hulu.com)
+##### Example
+```html
+<div class="caption-text-box" style="color: rgb(255, 255, 255); font-family: Arial; font-size: 28px; text-shadow: rgba(0, 0, 0, 0.75) 2px 2px 3px; background-color: rgba(0, 0, 0, 0.5); overflow: visible;">
+  <p>Hey, Ed, nice to meet you.<br>I'm Justin.<br>How are you?</p>
+</div>
+```
+##### Config
+```json
+{
+  "www.hulu.com": {
+    "className": "caption-text-box",
+    "hasChildrenElements": true,
+    "subtitleSelector": "p",
+    "tagName": "DIV"
+  }
+}
+```
+
+### NBC
+[www.nbc.com](www.nbc.com)
+##### Example
+```html
+<div class="ttr-line">
+  <span class="ttr-cue ttr-left" style="line-height: 1.25em; display: inline-block; padding-left: 0.1em; padding-right: 0.1em;bottom:2.5em;" tabindex="0" aria-live="polite">It was the first deer</span>
+  <span class="ttr-cue ttr-left" style="line-height: 1.25em; display: inline-block; padding-left: 0.1em; padding-right: 0.1em;bottom:1.25em;" tabindex="0" aria-live="polite">I've seen in a year.</span>
+  <span class="ttr-cue ttr-left" style="line-height: 1.25em; display: inline-block; padding-left: 0.1em; padding-right: 0.1em;bottom:0em;" tabindex="0" aria-live="polite">Now I have nothing.</span>
+</div>
+```
+##### Config
+```json
+{
+  "www.nbc.com": {
+    "className": "ttr-line",
+    "subtitleSelector": "span.ttr-cue",
+    "tagName": "DIV"
+  }
+}
+```
+
+### Netflix
+[www.netflix.com](www.netflix.com)
+##### Example
+```html
+<div class="player-timedtext-text-container" style="display: block; white-space: nowrap; text-align: left; position: absolute; left: 38%; bottom: 14%;">
+  <span style="font-size:24px;line-height:normal;font-weight:normal;color:#ffffff;text-shadow:#000000 0px 0px 7px;font-family:Netflix Sans,Helvetica Nueue,Helvetica,Arial,sans-serif;font-weight:bolder">
+    -I think this is yours, Rose!
+  </span>
+  <span style="font-size:24px;line-height:normal;font-weight:normal;color:#ffffff;text-shadow:#000000 0px 0px 7px;font-family:Netflix Sans,Helvetica Nueue,Helvetica,Arial,sans-serif;font-weight:bolder">
+    <br>-Thanks, Marinette!
+  </span>
+</div>
+```
+##### Config
+```json
+{
+  "www.netflix.com": {
+    "className": "player-timedtext-text-container",
+    "hasChildrenElements": true,
+    "subtitleSelector": "span",
+    "tagName": "DIV"
+  }
+}
+```
+
+### Plex
+[app.plex.tv](app.plex.tv)
+##### Example
+```html
+<div data-dialogue-id="22-285" style="margin: 32.569px 24.948px; min-width: 908.104px;">
+  <span style="display: inline-block;">
+    <span style="font: 45.314px/52.111px Arial, Arial, Helvetica, sans-serif, &quot;Segoe UI Symbol&quot;; letter-spacing: 0px; opacity: 1; color: rgb(255, 255, 255); text-shadow: rgb(0, 0, 0) 0px 0px 0px, rgb(0, 0, 0) 0px 1px 0px, rgb(0, 0, 0) 0px -1px 0px, rgb(0, 0, 0) 0px 2px 0px, rgb(0, 0, 0) 0px -2px 0px, rgb(0, 0, 0) 0px 3px 0px, rgb(0, 0, 0) 0px -3px 0px, rgb(0, 0, 0) 1px 0px 0px, rgb(0, 0, 0) -1px 0px 0px, rgb(0, 0, 0) 1px 1px 0px, rgb(0, 0, 0) -1px 1px 0px, rgb(0, 0, 0) 1px -1px 0px, rgb(0, 0, 0) -1px -1px 0px, rgb(0, 0, 0) 1px 2px 0px, rgb(0, 0, 0) -1px 2px 0px, rgb(0, 0, 0) 1px -2px 0px, rgb(0, 0, 0) -1px -2px 0px, rgb(0, 0, 0) 2px 0px 0px, rgb(0, 0, 0) -2px 0px 0px, rgb(0, 0, 0) 2px 1px 0px, rgb(0, 0, 0) -2px 1px 0px, rgb(0, 0, 0) 2px -1px 0px, rgb(0, 0, 0) -2px -1px 0px;">
+      You have one hour.‌
+    </span>
+  </span>
+  <br>
+  <span style="display: inline-block;">
+    <span style="font: 45.314px/52.111px Arial, Arial, Helvetica, sans-serif, &quot;Segoe UI Symbol&quot;; letter-spacing: 0px; opacity: 1; color: rgb(255, 255, 255); text-shadow: rgb(0, 0, 0) 0px 0px 0px, rgb(0, 0, 0) 0px 1px 0px, rgb(0, 0, 0) 0px -1px 0px, rgb(0, 0, 0) 0px 2px 0px, rgb(0, 0, 0) 0px -2px 0px, rgb(0, 0, 0) 0px 3px 0px, rgb(0, 0, 0) 0px -3px 0px, rgb(0, 0, 0) 1px 0px 0px, rgb(0, 0, 0) -1px 0px 0px, rgb(0, 0, 0) 1px 1px 0px, rgb(0, 0, 0) -1px 1px 0px, rgb(0, 0, 0) 1px -1px 0px, rgb(0, 0, 0) -1px -1px 0px, rgb(0, 0, 0) 1px 2px 0px, rgb(0, 0, 0) -1px 2px 0px, rgb(0, 0, 0) 1px -2px 0px, rgb(0, 0, 0) -1px -2px 0px, rgb(0, 0, 0) 2px 0px 0px, rgb(0, 0, 0) -2px 0px 0px, rgb(0, 0, 0) 2px 1px 0px, rgb(0, 0, 0) -2px 1px 0px, rgb(0, 0, 0) 2px -1px 0px, rgb(0, 0, 0) -2px -1px 0px;">
+      I can't delay it any longer.‌
+    </span>
+  </span>
+</div>
+
+<!-- Or -->
+
+<div class="layer layer0">
+  <div class="an an2">
+    <div data-dialogue-id="10-6471" style="margin: 29.097px 50px; min-width: 1820px;">
+      <span style="display: inline-block;">
+        <span style="font: 40.483px/46.556px Arial, Arial, Helvetica, sans-serif, &quot;Segoe UI Symbol&quot;; letter-spacing: 0px; opacity: 1; color: rgb(255, 255, 255); text-shadow: rgb(0, 0, 0) 0px 0px 0px, rgb(0, 0, 0) 0px 1px 0px, rgb(0, 0, 0) 0px -1px 0px, rgb(0, 0, 0) 0px 2px 0px, rgb(0, 0, 0) 0px -2px 0px, rgb(0, 0, 0) 1px 0px 0px, rgb(0, 0, 0) -1px 0px 0px, rgb(0, 0, 0) 1px 1px 0px, rgb(0, 0, 0) -1px 1px 0px, rgb(0, 0, 0) 1px -1px 0px, rgb(0, 0, 0) -1px -1px 0px, rgb(0, 0, 0) 1px 2px 0px, rgb(0, 0, 0) -1px 2px 0px, rgb(0, 0, 0) 1px -2px 0px, rgb(0, 0, 0) -1px -2px 0px, rgb(0, 0, 0) 2px 0px 0px, rgb(0, 0, 0) -2px 0px 0px, rgb(0, 0, 0) 2px 1px 0px, rgb(0, 0, 0) -2px 1px 0px, rgb(0, 0, 0) 2px -1px 0px, rgb(0, 0, 0) -2px -1px 0px, rgb(0, 0, 0) 2px 2px 0px, rgb(0, 0, 0) -2px 2px 0px, rgb(0, 0, 0) 2px -2px 0px, rgb(0, 0, 0) -2px -2px 0px, rgb(0, 0, 0) 3px 0px 0px, rgb(0, 0, 0) -3px 0px 0px, rgb(0, 0, 0) 3px 1px 0px, rgb(0, 0, 0) -3px 1px 0px, rgb(0, 0, 0) 3px -1px 0px, rgb(0, 0, 0) -3px -1px 0px, rgb(0, 0, 0) 3px 2px 0px, rgb(0, 0, 0) -3px 2px 0px, rgb(0, 0, 0) 3px -2px 0px, rgb(0, 0, 0) -3px -2px 0px, rgb(0, 0, 0) 4px 0px 0px, rgb(0, 0, 0) -4px 0px 0px, rgb(0, 0, 0) 4px 1px 0px, rgb(0, 0, 0) -4px 1px 0px, rgb(0, 0, 0) 4px -1px 0px, rgb(0, 0, 0) -4px -1px 0px, rgb(0, 0, 0) 5px 0px 0px, rgb(0, 0, 0) -5px 0px 0px;">
+          Oh, my Gosh! Oh, my Gosh!‌
+        </span>
+      </span>
+    </div>
+  </div>
+</div>
+```
+##### Config
+```json
+{
+  "app.plex.tv": {
+    "dataPropPresent": "dialogueId",
+    "subtitleSelector": "span > span",
+    "tagName": "DIV"
+  }
+}
+```
+
+### SyFy
+[www.syfy.com](www.syfy.com)
+##### Example
+```html
+<div class="ttr-line">
+  <span class="ttr-cue ttr-left" style="line-height: 1.25em; display: inline-block; padding-left: 0.1em; padding-right: 0.1em;bottom:0em;" tabindex="0" aria-live="polite">And one minute to mark.</span>
+</div>
+```
+##### Config
+```json
+{
+   "www.syfy.com": {
+    "className": "ttr-line",
+    "subtitleSelector": "span.ttr-cue",
+    "tagName": "DIV"
+  }
+}
+```
+
+### USA Network (Same as NBC)
+[www.usanetwork.com](www.usanetwork.com)
+##### Config
+```json
+{
+  "www.usanetwork.com": {
+    "className": "ttr-line",
+    "subtitleSelector": "span.ttr-cue",
+    "tagName": "DIV"
+  }
+}
+```
+
+### Vudu
+[www.vudu.com](www.vudu.com)
+##### Example
+```html
+<!-- Parent: div#subtitleContainer -->
+<div style="position: absolute; white-space: pre; top: 83%; left: 10%; width: 90%; text-align: left;">
+  <span class="subtitles" style="padding: 0.3vh; display: inline-block;">
+    Isn't that... isn't that odd, now?
+  </span>
+</div>
+```
+##### Config
+```json
+{
+  "www.vudu.com": {
+    "subtitleSelector": "span.subtitles",
+    "tagName": "DIV"
+  }
+}
+```
+
+### YouTube
+[www.youtube.com](www.youtube.com)
+##### Example
+```html
+<div class="caption-window ytp-caption-window-bottom" id="caption-window-_315" dir="ltr" tabindex="0" aria-live="assertive" lang="en" draggable="true" data-layer="4" style="touch-action: none; text-align: left; left: 50%; width: 276px; margin-left: -138px; bottom: 2%;">
+  <span class="captions-text">
+    <span style="background: rgba(8, 8, 8, 0.75); -webkit-box-decoration-break: clone; border-radius: 2.78889px; font-size: 22.3111px; color: rgb(255, 255, 255); fill: rgb(255, 255, 255); font-family: &quot;YouTube Noto&quot;, Roboto, &quot;Arial Unicode Ms&quot;, Arial, Helvetica, Verdana, &quot;PT Sans Caption&quot;, sans-serif;">
+      &nbsp;
+      <span class="caption-visual-line">I don't feel like parting with</span>
+      &nbsp;<br>&nbsp;
+      <span class="caption-visual-line">it.</span>
+      &nbsp;
+    </span>
+  </span>
+</div>
+```
+##### Config
+```json
+{
+  "www.youtube.com": {
+    "className": "caption-window",
+    "subtitleSelector": "span.ytp-caption-segment",
+    "tagName": "DIV"
+  }
+}
+```
+
+### Universal Kids
+[www.universalkids.com](www.universalkids.com)
+##### Example
+```html
+<div style="position: absolute; overflow: hidden; font-style: normal; font-weight: normal; font-family: Calibri, Helvetica, Arial; color: white; font-size: 17.589px; opacity: 1; text-align: left; width: 279px; height: 22px; left: 0px; top: 0px;">
+  <div style="width: 100%; height: 100%; background-color: transparent; color: transparent;"></div>
+  <div class="gwt-HTML" style="width: 279px; position: absolute; text-decoration: none; overflow-wrap: break-word; left: 0px; top: 0px; height: 22px; opacity: 1;"> this course.</div>
+</div>
+```
+##### Config
+```json
+{
+  "www.universalkids.com": {
+    "subtitleSelector": "div.gwt-HTML",
+    "tagName": "DIV"
+  }
+}
+```
