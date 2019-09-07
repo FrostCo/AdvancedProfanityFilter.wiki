@@ -41,14 +41,15 @@ Feel free to send that in an [issue](https://github.com/richardfrost/AdvancedPro
 ```
 
 ### Custom Audio Site Structure
-| Name                      | Example        | Description                         |
-|---------------------------|----------------|-------------------------------------|
-| `tagName` *               | `'DIV'`        | node.tagName                        |
-| `subtitleSelector` **     | `'span > sub'` |  node.querySelectorAll().length > 0 |
-| `className`               | `'myClass'`    | node.className.includes()           |
-| `dataPropPresent`         | `'myData'`     | node.dataset.hasOwnProperty()       |
-| `hasChildrenElements`     | `true`         | node.childElementCount > 0          |
-| `querySelectorAllPresent` | `'subs'`       | node.querySelectorAll().length > 0  |
+| Name                  | Example        | Description                           | Method                          | 
+|-----------------------|----------------|---------------------------------------|---------------------------------|
+| `tagName` *           | `"DIV"`        | The subtitle node element tag         | `node.tagName`                  |
+| `subtitleSelector` ** | `"span > sub"` | Selector for the subtitle text        | `node.querySelector()`          |
+| `className`           | `"myClass"`    | Class name found on the subtitle node | `node.className.includes()`     |
+| `dataPropPresent`     | `"myData"`     | Check for a data property to be there | `node.dataset.hasOwnProperty()` |
+| `hasChildrenElements` | `true`         | Has children elements (Uncommon)      | `node.childElementCount > 0`    |
+| `containsSelector`    | `"subs"`       | Has matching children (Uncommon)      | `node.querySelector()`          |
+| `textParentSelector`  | `"div.subs"`   | Text Mode: Check if node in parent    | `parent.contains(node)`         |
 
 `*` Required  
 `**` Used for Filtering
