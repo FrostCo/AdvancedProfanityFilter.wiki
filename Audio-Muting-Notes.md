@@ -1,5 +1,5 @@
 ### ABC (GO)
-[abc.go.com](abc.go.com)
+[abc.go.com](https://abc.go.com)
 ##### Example
 ```html
 <div class="akamai-caption-text" style="left: 39%; top: 306.222px; text-align: left; position: absolute; bottom: auto; display: inline; padding: 6px; width: auto; min-height: 0px;">
@@ -17,7 +17,7 @@
 ```
 
 ### Amazon Video
-[www.amazon.com](www.amazon.com)
+[www.amazon.com](https://www.amazon.com)
 ##### Example
 ```html
 <p style="width: 100%; margin: 0px;">
@@ -39,7 +39,7 @@
 ```
 
 ### Dish Anywhere
-[www.dishanywhere.com](www.dishanywhere.com)
+[www.dishanywhere.com](https://www.dishanywhere.com)
 ##### Example
 ```html
 <span id="bmpui-id-286" class="bmpui-ui-subtitle-label" style="left: 0%; top: 93.3333%; font-size: 28.2667px; letter-spacing: 4.29px;">
@@ -57,7 +57,7 @@
 ```
 
 ### FOX
-[www.fox.com](www.fox.com)
+[www.fox.com](https://www.fox.com)
 ##### Example
 ```html
 <div class="jw-text-track-container jw-reset" style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; margin: 1.5%;">
@@ -81,7 +81,7 @@
 ```
 
 ### Hulu
-[www.hulu.com](www.hulu.com)
+[www.hulu.com](https://www.hulu.com)
 ##### Example
 ```html
 <div class="caption-text-box" style="color: rgb(255, 255, 255); font-family: Arial; font-size: 28px; text-shadow: rgba(0, 0, 0, 0.75) 2px 2px 3px; background-color: rgba(0, 0, 0, 0.5); overflow: visible;">
@@ -101,7 +101,7 @@
 ```
 
 ### NBC
-[www.nbc.com](www.nbc.com)
+[www.nbc.com](https://www.nbc.com)
 ##### Example
 ```html
 <div class="ttr-line">
@@ -122,7 +122,7 @@
 ```
 
 ### Netflix
-[www.netflix.com](www.netflix.com)
+[www.netflix.com](https://www.netflix.com)
 ##### Example
 ```html
 <div class="player-timedtext-text-container" style="display: block; white-space: nowrap; text-align: left; position: absolute; left: 38%; bottom: 14%;">
@@ -147,7 +147,7 @@
 ```
 
 ### Plex
-[app.plex.tv](app.plex.tv)
+[app.plex.tv](https://app.plex.tv)
 ##### Example
 ```html
 <div data-dialogue-id="22-285" style="margin: 32.569px 24.948px; min-width: 908.104px;">
@@ -190,7 +190,7 @@
 ```
 
 ### SyFy
-[www.syfy.com](www.syfy.com)
+[www.syfy.com](https://www.syfy.com)
 ##### Example
 ```html
 <div class="ttr-line">
@@ -209,7 +209,7 @@
 ```
 
 ### USA Network (Same as NBC)
-[www.usanetwork.com](www.usanetwork.com)
+[www.usanetwork.com](https://www.usanetwork.com)
 ##### Config
 ```json
 {
@@ -222,7 +222,7 @@
 ```
 
 ### Vudu
-[www.vudu.com](www.vudu.com)
+[www.vudu.com](https://www.vudu.com)
 ##### Example
 ```html
 <!-- Parent: div#subtitleContainer -->
@@ -243,7 +243,7 @@
 ```
 
 ### YouTube
-[www.youtube.com](www.youtube.com)
+[www.youtube.com](https://www.youtube.com)
 ##### Example
 ```html
 <div class="caption-window ytp-caption-window-bottom" id="caption-window-_315" dir="ltr" tabindex="0" aria-live="assertive" lang="en" draggable="true" data-layer="4" style="touch-action: none; text-align: left; left: 50%; width: 276px; margin-left: -138px; bottom: 2%;">
@@ -270,7 +270,7 @@
 ```
 
 ### Universal Kids
-[www.universalkids.com](www.universalkids.com)
+[www.universalkids.com](https://www.universalkids.com)
 ##### Example
 ```html
 <div style="position: absolute; overflow: hidden; font-style: normal; font-weight: normal; font-family: Calibri, Helvetica, Arial; color: white; font-size: 17.589px; opacity: 1; text-align: left; width: 279px; height: 22px; left: 0px; top: 0px;">
