@@ -206,6 +206,25 @@
 }
 ```
 
+### Universal Kids
+[www.universalkids.com](https://www.universalkids.com)
+##### Example
+```html
+<div style="position: absolute; overflow: hidden; font-style: normal; font-weight: normal; font-family: Calibri, Helvetica, Arial; color: white; font-size: 17.589px; opacity: 1; text-align: left; width: 279px; height: 22px; left: 0px; top: 0px;">
+  <div style="width: 100%; height: 100%; background-color: transparent; color: transparent;"></div>
+  <div class="gwt-HTML" style="width: 279px; position: absolute; text-decoration: none; overflow-wrap: break-word; left: 0px; top: 0px; height: 22px; opacity: 1;"> this course.</div>
+</div>
+```
+##### Config
+```json
+{
+  "www.universalkids.com": {
+    "subtitleSelector": "div.gwt-HTML",
+    "tagName": "DIV"
+  }
+}
+```
+
 ### USA Network (Same as NBC)
 [www.usanetwork.com](https://www.usanetwork.com)
 ##### Config
@@ -262,25 +281,6 @@
   "www.youtube.com": {
     "className": "caption-window",
     "subtitleSelector": "span.ytp-caption-segment",
-    "tagName": "DIV"
-  }
-}
-```
-
-### Universal Kids
-[www.universalkids.com](https://www.universalkids.com)
-##### Example
-```html
-<div style="position: absolute; overflow: hidden; font-style: normal; font-weight: normal; font-family: Calibri, Helvetica, Arial; color: white; font-size: 17.589px; opacity: 1; text-align: left; width: 279px; height: 22px; left: 0px; top: 0px;">
-  <div style="width: 100%; height: 100%; background-color: transparent; color: transparent;"></div>
-  <div class="gwt-HTML" style="width: 279px; position: absolute; text-decoration: none; overflow-wrap: break-word; left: 0px; top: 0px; height: 22px; opacity: 1;"> this course.</div>
-</div>
-```
-##### Config
-```json
-{
-  "www.universalkids.com": {
-    "subtitleSelector": "div.gwt-HTML",
     "tagName": "DIV"
   }
 }
