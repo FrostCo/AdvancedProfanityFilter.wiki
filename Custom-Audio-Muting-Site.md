@@ -1,6 +1,67 @@
-_These instructions were tested with Google Chrome. You may need to alter these steps if you are using a different browser._
+## Custom Audio Site Structure
+### Element Mode (Default)
+| Name                  | Example        | Description                           | Method                          | 
+|-----------------------|----------------|---------------------------------------|---------------------------------|
+| `tagName` *           | `"DIV"`        | The subtitle node element tag         | `node.tagName`                  |
+| `subtitleSelector` ** | `"span > sub"` | Selector for the subtitle text        | `node.querySelector()`          |
+| `className`           | `"myClass"`    | Class name found on the subtitle node | `node.className.includes()`     |
+| `dataPropPresent`     | `"myData"`     | Check for a data property to be there | `node.dataset.hasOwnProperty()` |
+| `hasChildrenElements` | `true`         | Has children elements (Uncommon)      | `node.childElementCount > 0`    |
+| `containsSelector`    | `"subs"`       | Has matching children (Uncommon)      | `node.querySelector()`          |
+
+`*` Required  
+`**` Used for Filtering
+
+Example:
+```json
+{
+  "www.youtube.com": {
+    "className": "caption-window",
+    "subtitleSelector": "span.ytp-caption-segment",
+    "tagName": "DIV"
+  }
+}
+```
+
+### Video Text Track Cues Mode
+| Name               | Example         | Description                           | Method                            | 
+|--------------------|-----------------|---------------------------------------|-----------------------------------|
+| `videoCueMode`     | `true`          | Enable the mode                       |                                   |
+| `videoCueLanguage` | `"en"`          | Text Track language                   | `textTrack.language`              |
+| `videoCueSync`     | `1.5`           | [Beta] Adjust Sync +/- (in seconds)   | `cue.startTime + videoCueSync`    |
+| `videoSelector`    | `"video.class"` | Selector used to find desired video   | `document.querySelector('video')` |
+
+`*` Required
+
+Example:
+```
+{
+  "www.tntdrama.com": {
+    "videoCueMode": true,
+    "videoSelector": "video.top-media-element"
+  }
+}
+```
+
+### Text-only Mode
+| Name                   | Example        | Description                           | Method                          | 
+|------------------------|----------------|---------------------------------------|---------------------------------|
+| `textParentSelector` * | `"div.subs"`   | Text Mode: Check if node in parent    | `parent.contains(node)`         |
+
+`*` Required
+
+Example:
+```
+{
+  "www.sonycrackle.com": {
+    "textParentSelector": "div.clpp-subtitles-container"
+  }
+}
+```
 
 # Gathering the Required Data
+_These instructions were tested with Google Chrome. You may need to alter these steps if you are using a different browser._
+
 1. Find a video that has subtitles, and turn them on.
 2. Look for a word in an easy-to-find place in the subtitles to test with (at the beginning, 10:00 minutes, etc). If you prefer not to test with a profane word, temporarily and a clean word to your filter list. Refresh the video page if you added a word.
 3. Open the browser's DevTools (F12, CTRL+SHIFT+I, or Right-click on the page and choose "Inspect").
@@ -40,31 +101,7 @@ Feel free to send that in an [issue](https://github.com/richardfrost/AdvancedPro
 </div>
 ```
 
-### Custom Audio Site Structure
-| Name                  | Example        | Description                           | Method                          | 
-|-----------------------|----------------|---------------------------------------|---------------------------------|
-| `tagName` *           | `"DIV"`        | The subtitle node element tag         | `node.tagName`                  |
-| `subtitleSelector` ** | `"span > sub"` | Selector for the subtitle text        | `node.querySelector()`          |
-| `className`           | `"myClass"`    | Class name found on the subtitle node | `node.className.includes()`     |
-| `dataPropPresent`     | `"myData"`     | Check for a data property to be there | `node.dataset.hasOwnProperty()` |
-| `hasChildrenElements` | `true`         | Has children elements (Uncommon)      | `node.childElementCount > 0`    |
-| `containsSelector`    | `"subs"`       | Has matching children (Uncommon)      | `node.querySelector()`          |
-| `textParentSelector`  | `"div.subs"`   | Text Mode: Check if node in parent    | `parent.contains(node)`         |
-
-`*` Required  
-`**` Used for Filtering
-
-Example:
-```json
-{
-  "www.youtube.com": {
-    "className": "caption-window",
-    "subtitleSelector": "span.ytp-caption-segment",
-    "tagName": "DIV"
-  }
-}
-```
-
+### Element Mode Process Walkthrough
 When a change (mutation) happens on the page, the filter will:
 1. Check to see if the current element is a subtitle, and will proceed if all are true.
     - Check if the tagName is `DIV`
