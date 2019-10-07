@@ -26,7 +26,7 @@ Example:
 ### Video Text Track Cues Mode
 | Name               | Example         | Description                           | Method                            | 
 |--------------------|-----------------|---------------------------------------|-----------------------------------|
-| `videoCueMode`     | `true`          | Enable the mode                       |                                   |
+| `videoCueMode` *   | `true`          | Enable the mode                       |                                   |
 | `videoCueLanguage` | `"en"`          | Text Track language                   | `textTrack.language`              |
 | `videoCueSync`     | `1.5`           | [Beta] Adjust Sync +/- (in seconds)   | `cue.startTime + videoCueSync`    |
 | `videoSelector`    | `"video.class"` | Selector used to find desired video   | `document.querySelector('video')` |
@@ -44,11 +44,9 @@ Example:
 ```
 
 ### Text-only Mode
-| Name                   | Example        | Description                           | Method                          | 
-|------------------------|----------------|---------------------------------------|---------------------------------|
-| `textParentSelector` * | `"div.subs"`   | Text Mode: Check if node in parent    | `parent.contains(node)`         |
-
-`*` Required
+| Name                 | Example        | Description                           | Method                          | 
+|----------------------|----------------|---------------------------------------|---------------------------------|
+| `textParentSelector` | `"div.subs"`   | Text Mode: Check if node in parent    | `parent.contains(node)`         |
 
 Example:
 ```
