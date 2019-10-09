@@ -62,9 +62,16 @@ The words tab allows you to perform several actions (Some options are unavailabl
 This tab allows you to control domains that the filter will be whitelisted (disabled) on, or which domains to use the Advanced mode on.
 
 ### Advanced Mode:
-Advanced mode for domains that are particularly hard to filter.
-  - To add a domain to the list, go the Advanced Domains on the "Domains" tab on the options page.
-  - **WARNING**: This mode can break webpages and result in lower performance. Use only when the filter isn't working on a page.
+_**WARNING**: This mode will result in lower performance._
+
+Handle matching text that is split between multiple elements on the page. This is not usually necessary.
+
+_Example:_
+```html
+<span>some text to fil</span><span>ter</span>
+```
+
+On the page, this would look like: "some text to filter", but the extension (without advanced mode) would see `some text to fil`, and `ter`. If you were trying to filter the word `text`, it would work as expected (because "text" isn't split across elements). If you were trying to filter the word `filter`, it would fail without Advanced mode being turned on, because it doesn't match on `some text to fil`, or `ter`. This is not a common practice, and is only needed in a very small number of websites.
 
 ### Whitelist (Disabled):
 Control which domains the filter should not run on. To whitelist Google.com and all its sub-domains, simply add `google.com`. If you want to just whitelist Gmail, you can add `mail.google.com`.
