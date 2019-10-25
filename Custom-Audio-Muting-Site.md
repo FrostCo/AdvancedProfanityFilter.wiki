@@ -4,7 +4,10 @@ Adding support for audio muting requires being able to identify the subtitle tex
 * **Text Only:** Subtitle text is contained in a plain #text element on the page
 * **Video TextTrack Cues:** Subtitle text is stored inside the HTML video element
 
-To add support for a new site, the first step is identifying which mode is appropriate, and then include enough detail to precisely identify the subtitle text.
+To add support for a new site, the first step is identifying which mode is appropriate, and then include enough detail to 
+precisely identify the subtitle text.
+
+Here are some [examples](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Audio-Muting-Notes) that might provide some insight into the process.
 
 _You can override the built-in Audio Sites with this method as well. To see all the built-in Audio Sites, search for `static readonly sites` in [webAudio.ts](https://github.com/richardfrost/AdvancedProfanityFilter/blob/master/src/script/webAudio.ts)._
 
