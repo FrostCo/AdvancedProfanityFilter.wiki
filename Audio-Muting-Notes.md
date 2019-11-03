@@ -209,6 +209,24 @@
 }
 ```
 
+### Spectrum (On demand)
+[watch.spectrum.net](https://watch.spectrum.net/ondemand/play/)
+##### Example
+```html
+<span id="bmpui-id-68" class="bmpui-ui-subtitle-label" style="left: 15.625%; top: 86.6667%; letter-spacing: normal;">store all the new inventory</span>
+```
+##### Config
+```json
+{
+  "watch.spectrum.net": {
+    "description": "Only for on demand: /ondemand/play/",
+    "mode": "element",
+    "tagName": "span",
+    "className": "bmpui-ui-subtitle-label"
+  }
+}
+```
+
 ### SyFy
 [www.syfy.com](https://www.syfy.com)
 ##### Example
