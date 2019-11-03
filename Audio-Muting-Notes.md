@@ -10,6 +10,7 @@
 ```json
 {
   "abc.go.com": {
+    "mode": "element",
     "className": "akamai-caption-text",
     "tagName": "DIV"
   }
@@ -45,14 +46,30 @@
 <span id="bmpui-id-286" class="bmpui-ui-subtitle-label" style="left: 0%; top: 93.3333%; font-size: 28.2667px; letter-spacing: 4.29px;">
   AND YOU HUG YOURSELF
 </span>
+
+<div id="bmpui-id-286" class="bmpui-subtitle-position-default bmpui-subtitle-region-container">
+  <div class="bmpui-container-wrapper">
+    <span id="bmpui-id-285" class="bmpui-ui-subtitle-label" style="left: 21.875%; top: 80%; font-size: 34.2667px; letter-spacing: 15.5338px;">This is incredible.</span>
+    <span id="bmpui-id-287" class="bmpui-ui-subtitle-label" style="left: 0%; top: 93.3333%; font-size: 34.2667px; letter-spacing: 15.5338px;">Where'd your atrium go?</span>
+  </div>
+</div>
 ```
 ##### Config
 ```json
 {
-  "www.dishanywhere.com": {
-    "className": "bmpui-ui-subtitle-label",
-    "tagName": "SPAN"
-  }
+  "www.dishanywhere.com": [
+    {
+      "mode": "element",
+      "className": "bmpui-ui-subtitle-label",
+      "tagName": "SPAN"
+    },
+    {
+      "mode": "element",
+      "tagName": "div",
+      "className": "bmpui-subtitle-region-container",
+      "subtitleSelector": "div.bmpui-container-wrapper > span.bmpui-ui-subtitle-label"
+    }
+  ]
 }
 ```
 
@@ -73,6 +90,7 @@
 ```json
 {
   "www.fox.com": {
+    "mode": "element",
     "className": "jw-text-track-container",
     "subtitleSelector": "div.jw-text-track-cue",
     "tagName": "DIV"
@@ -92,6 +110,7 @@
 ```json
 {
   "www.hulu.com": {
+    "mode": "element",
     "className": "caption-text-box",
     "subtitleSelector": "p",
     "tagName": "DIV"
@@ -113,6 +132,7 @@
 ```json
 {
   "www.nbc.com": {
+    "mode": "element",
     "className": "ttr-line",
     "subtitleSelector": "span.ttr-cue",
     "tagName": "DIV"
@@ -137,6 +157,7 @@
 ```json
 {
   "www.netflix.com": {
+    "mode": "element",
     "className": "player-timedtext-text-container",
     "subtitleSelector": "span",
     "tagName": "DIV"
@@ -180,6 +201,7 @@
 ```json
 {
   "app.plex.tv": {
+    "mode": "element",
     "dataPropPresent": "dialogueId",
     "subtitleSelector": "span > span",
     "tagName": "DIV"
@@ -199,6 +221,7 @@
 ```json
 {
    "www.syfy.com": {
+    "mode": "element",
     "className": "ttr-line",
     "subtitleSelector": "span.ttr-cue",
     "tagName": "DIV"
@@ -219,6 +242,7 @@
 ```json
 {
   "www.universalkids.com": {
+    "mode": "element",
     "subtitleSelector": "div.gwt-HTML",
     "tagName": "DIV"
   }
@@ -231,6 +255,7 @@
 ```json
 {
   "www.usanetwork.com": {
+    "mode": "element",
     "className": "ttr-line",
     "subtitleSelector": "span.ttr-cue",
     "tagName": "DIV"
@@ -253,6 +278,7 @@
 ```json
 {
   "www.vudu.com": {
+    "mode": "element",
     "subtitleSelector": "span.subtitles",
     "tagName": "DIV"
   }
@@ -279,6 +305,7 @@
 ```json
 {
   "www.youtube.com": {
+    "mode": "element",
     "className": "caption-window",
     "subtitleSelector": "span.ytp-caption-segment",
     "tagName": "DIV"
