@@ -1,7 +1,7 @@
 Adding support for audio muting requires being able to identify the subtitle text, as opposed to all other text on the page. Once text has been identified as a subtitle, it can be checked for any words that should be filtered, and then ultimately muted. There are currently 3 types of subtitle text that are supported:
 
 * **Element (Default):** Subtitle text is contained in HTML elements on the page
-* **Text Only:** Subtitle text is contained in a plain #text element on the page
+* **Text Only:** Subtitle text is contained in a plain `#text` element on the page
 * **Video TextTrack Cues:** Subtitle text is stored inside the HTML video element
 
 To add support for a new site, the first step is identifying which mode is appropriate, and then include enough detail to 
@@ -93,6 +93,7 @@ TODO: Options -> Audio -> Custom Audio Site box
 ### Element Mode (Default)
 | Name                  | Example        | Description                           | Method                          | 
 |-----------------------|----------------|---------------------------------------|---------------------------------|
+| `mode` *              | `"element"`    | Enable the element mode               |                                 |
 | `tagName` *           | `"DIV"`        | The subtitle node element tag         | `node.tagName`                  |
 | `subtitleSelector` ** | `"span > sub"` | Selector for the subtitle text        | `node.querySelector()`          |
 | `className`           | `"myClass"`    | Class name found on the subtitle node | `node.className.includes()`     |
@@ -107,6 +108,7 @@ Example:
 ```json
 {
   "www.youtube.com": {
+    "mode": "element",
     "className": "caption-window",
     "subtitleSelector": "span.ytp-caption-segment",
     "tagName": "DIV"
@@ -117,12 +119,14 @@ Example:
 ### Text-only Mode
 | Name                 | Example        | Description                           | Method                          | 
 |----------------------|----------------|---------------------------------------|---------------------------------|
+| `mode` *             | `"text"`       | Enable the Text mode                  |                                 |
 | `textParentSelector` | `"div.subs"`   | Text Mode: Check if node in parent    | `parent.contains(node)`         |
 
 Example:
 ```
 {
   "www.sonycrackle.com": {
+    "mode": "text",
     "textParentSelector": "div.clpp-subtitles-container"
   }
 }
@@ -131,7 +135,7 @@ Example:
 ### Video Text Track Cues Mode
 | Name               | Example         | Description                           | Method                            | 
 |--------------------|-----------------|---------------------------------------|-----------------------------------|
-| `videoCueMode` *   | `true`          | Enable the mode                       |                                   |
+| `mode` *           | `"cue"`         | Enable video text track mode          |                                   |
 | `videoCueLanguage` | `"en"`          | Text Track language                   | `textTrack.language`              |
 | `videoCueSync`     | `1.5`           | [Beta] Adjust Sync +/- (in seconds)   | `cue.startTime + videoCueSync`    |
 | `videoSelector`    | `"video.class"` | Selector used to find desired video   | `document.querySelector('video')` |
@@ -142,7 +146,7 @@ Example:
 ```
 {
   "www.tntdrama.com": {
-    "videoCueMode": true,
+    "mode": "cue",
     "videoSelector": "video.top-media-element"
   }
 }
