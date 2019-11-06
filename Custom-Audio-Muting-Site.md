@@ -68,7 +68,7 @@ if (video) {
         found = true;
         data = {};
         data[window.location.host] = {
-          videoCueMode: true,
+          mode: 'cue',
           language: track.language
         };
         console.log(`[APF] Found Video TextTrack match: "${activeCue.text}"`, track);
