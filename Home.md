@@ -59,7 +59,18 @@ The words tab allows you to perform several actions (Some options are unavailabl
 * Words/phrases can also be added by selecting them on a web page and then choosing the `Add selection to filter` option from the context (right-click) menu. New words will use the settings found in the "Default Settings (for new word/phrases)" section.
 
 # Domains
-This tab allows you to control domains that the filter will be whitelisted (disabled) on, or which domains to use the Advanced mode on.
+This tab allows you to control which domains will be filtered, or which domains to use the Advanced mode on.
+
+### Domain Mode:
+- **Whitelist: _(default)_** - Filter all pages unless they are specifically added to the whitelist. 
+- **Blacklist:** - Only filter pages that are specifically added to the blacklist.
+
+### Domains:
+Adjust the domain list for the currently selected mode. To match Google.com and all its sub-domains, simply add `google.com`. If you want to just match Gmail, you can add `mail.google.com`.
+
+When browsing a web page, you can also toggle the filter for the current domain from the context (right-click) menu, or using the extension's Popup menu.
+
+_Note: Do not include the protocol (ex. `http://`), or anything after the domain name._
 
 ### Advanced Mode:
 _**WARNING**: This mode will result in lower performance._
@@ -72,13 +83,6 @@ _Example:_
 ```
 
 On the page, this would look like: "some text to filter", but the extension (without advanced mode) would see `some text to fil`, and `ter`. If you were trying to filter the word `text`, it would work as expected (because "text" isn't split across elements). If you were trying to filter the word `filter`, it would fail without Advanced mode being turned on, because it doesn't match on `some text to fil`, or `ter`. This is not a common practice, and is only needed in a very small number of websites.
-
-### Whitelist (Disabled):
-Control which domains the filter should not run on. To whitelist Google.com and all its sub-domains, simply add `google.com`. If you want to just whitelist Gmail, you can add `mail.google.com`.
-
-When browsing a web page, you can also disable the filter for the current domain from the context (right-click) menu, or using the extensions Popup menu.
-
-_Note: Do not include the protocol (ex. `http://`), or anything after the domain name._
 
 # Audio (Experimental)
 This feature mutes the audio when a filtered word is detected in the subtitles/captions on a supported website. This is very experimental at this point, and its effectiveness is completely dependent on the quality of the subtitles accompanying the video. For more information, please see the [Audio wiki](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Audio).
