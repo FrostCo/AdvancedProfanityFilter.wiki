@@ -85,7 +85,7 @@ _Example:_
 On the page, this would look like: "some text to filter", but the extension (without advanced mode) would see `some text to fil`, and `ter`. If you were trying to filter the word `text`, it would work as expected (because "text" isn't split across elements). If you were trying to filter the word `filter`, it would fail without Advanced mode being turned on, because it doesn't match on `some text to fil`, or `ter`. This is not a common practice, and is only needed in a very small number of websites.
 
 # Audio
-This feature mutes the audio when a filtered word is detected in the subtitles/captions on a supported website. The effectiveness of this feature is completely dependent on the quality of the subtitles accompanying the video. For more information, please see the [Audio wiki](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Audio).
+This feature mutes the audio when a filtered word is detected in the subtitles/captions on a supported website. The effectiveness of this feature is completely dependent on the quality and timing of the subtitles accompanying the video. For more information, please see the [Audio wiki](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Audio).
 
 _Note: If the "Show number of filtered words" option is enabled, the badge will be green when audio muting is enabled on a supported site._
 
