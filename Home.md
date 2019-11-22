@@ -84,14 +84,12 @@ _Example:_
 
 On the page, this would look like: "some text to filter", but the extension (without advanced mode) would see `some text to fil`, and `ter`. If you were trying to filter the word `text`, it would work as expected (because "text" isn't split across elements). If you were trying to filter the word `filter`, it would fail without Advanced mode being turned on, because it doesn't match on `some text to fil`, or `ter`. This is not a common practice, and is only needed in a very small number of websites.
 
-# Audio (Experimental)
-This feature mutes the audio when a filtered word is detected in the subtitles/captions on a supported website. This is very experimental at this point, and its effectiveness is completely dependent on the quality of the subtitles accompanying the video. For more information, please see the [Audio wiki](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Audio).
+# Audio
+This feature mutes the audio when a filtered word is detected in the subtitles/captions on a supported website. The effectiveness of this feature is completely dependent on the quality of the subtitles accompanying the video. For more information, please see the [Audio wiki](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Audio).
 
 _Note: If the "Show number of filtered words" option is enabled, the badge will be green when audio muting is enabled on a supported site._
 
 * **Mute audio on supported video sites** - Enables the feature. Without this no audio filtering will occur.
-* **Only mute audio** - This will disable the text filter, and only perform filtering/muting on supported video sites.
-This mode will disable the text filter everywhere, and only mute audio (and filter subtitles) on supported sites.
 * **Mute Method** - Controls which method to use for muting audio
   - Browser Tab - Disables all audio from the current browser tab
   - Video Volume - Changes the video volume to 0 when necessary
@@ -100,6 +98,9 @@ This mode will disable the text filter everywhere, and only mute audio (and filt
   - Show only filtered subtitles - Least distracting
   - Show only unfiltered subtitles
   - Hide all subtitles - This may make it difficult to know what is happening when the audio is muted
+* **Only mute audio** - This will disable the text filter, and only perform filtering/muting on supported video sites.
+This mode will disable the text filter everywhere, and only mute audio (and filter subtitles) on supported sites.
+* **Require subtitles to be showing** - This setting is only for sites using the "cue" mode, and will only filter when subtitles are set to "showing" for the current video. If enabled, this typically means there is a manual step involved in turning on the subtitles (varies by site) to enable audio muting through the filter.
 * **YouTube Minimum Muting** - Set a minimum amount of time (in seconds) that the filter will mute matched words in a YouTube video using auto-generated subtitles. _(The default is 0)_
 * **Custom Sites** - Add support for [Custom Audio Muting Sites](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Audio#custom-audio-sites-advanced).
 
