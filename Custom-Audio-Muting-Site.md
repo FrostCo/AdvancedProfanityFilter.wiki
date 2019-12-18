@@ -50,7 +50,7 @@ _These instructions were tested with Google Chrome. You may need to alter these 
 }
 ```
 
-7. If node is not a plain text `#text` element, then use the available options in the [Custom Audio Site Structure](#custom-audio-site-structure) to help the filter know what text should be considered a subtitle. If you are unsure what to do, or need help, please create an [issue](https://github.com/richardfrost/AdvancedProfanityFilter/issues/new?assignees=&labels=Enhancement&template=muting_request.md&title=) that includes the site and the node (from step 5).
+7. If node is not a plain text `#text` element, then use the available options in the [Custom Audio Site Config Structure](#custom-audio-site-config-structure) to help the filter know what text should be considered a subtitle. If you are unsure what to do, or need help, please create an [issue](https://github.com/richardfrost/AdvancedProfanityFilter/issues/new?assignees=&labels=Enhancement&template=muting_request.md&title=) that includes the site and the node (from step 5).
 
 # 2. Video TextTrack Mode
 While on the desired site, follow the first 2 steps here [Identify Mode](#1-identify-mode) and then paste the following code in the Developer Tools console, but replace `words to find` on the first line with 2-3 words (make sure they are on the same line) in the currently visible subtitles.
@@ -89,7 +89,7 @@ You should see some output from the command, and if a match was found, you will 
 # Adding a Custom Audio Site
 TODO: Options -> Audio -> Custom Audio Site box
 
-# Custom Audio Site Structure
+# Custom Audio Site Config Structure
 ### Element Mode (Default)
 | Name                  | Example        | Description                           | Method                          | 
 |-----------------------|----------------|---------------------------------------|---------------------------------|
