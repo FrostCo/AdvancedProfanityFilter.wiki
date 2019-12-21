@@ -7,10 +7,6 @@ Adding support for audio muting requires being able to identify the subtitle tex
 To add support for a new site, the first step is identifying which mode is appropriate, and then include enough detail to 
 precisely identify the subtitle text.
 
-Here are some [examples](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Audio-Muting-Notes) that might provide some insight into the process.
-
-_You can override the built-in Audio Sites with this method as well. To see all the built-in Audio Sites, and their config: Open the extension's options page, click on the "Audio" tab, and then select the "View Supported Sites" button._
-
 _These instructions were tested with Google Chrome. You may need to alter these steps if you are using a different browser._
 
 # 1. Identify Mode
@@ -87,7 +83,11 @@ if (video) {
 You should see some output from the command, and if a match was found, you will also be presented with a possible configuration. You can take that config and put it in the Custom Audio Sites box found in the Audio tab of the extension's options page. If you see "No match found in the Video Text Track", that means that this mode probably won't work for the current video.
 
 # Adding a Custom Audio Site
-TODO: Options -> Audio -> Custom Audio Site box
+You can add your custom audio sites by putting them in the Custom Audio Site box found in the Option's Audio page. They must be formatted as JSON.
+
+_You can override the built-in Audio Sites by adding your own entry for the desired site. To see all the built-in Audio Sites and their config: Open the extension's options page, click on the "Audio" tab, and then select the "View Supported Sites" button._
+
+Here are some [examples](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Audio-Muting-Notes) from the supported sites for reference.
 
 # Custom Audio Site Config Structure
 ### Element Mode (Default)
