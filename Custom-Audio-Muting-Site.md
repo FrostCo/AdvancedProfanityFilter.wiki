@@ -9,7 +9,7 @@ precisely identify the subtitle text.
 
 Here are some [examples](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Audio-Muting-Notes) that might provide some insight into the process.
 
-_You can override the built-in Audio Sites with this method as well. To see all the built-in Audio Sites, search for `static readonly sites` in [webAudio.ts](https://github.com/richardfrost/AdvancedProfanityFilter/blob/master/src/script/webAudio.ts)._
+_You can override the built-in Audio Sites with this method as well. To see all the built-in Audio Sites, and their config: Open the extension's options page, click on the "Audio" tab, and then select the "View Supported Sites" button._
 
 _These instructions were tested with Google Chrome. You may need to alter these steps if you are using a different browser._
 
