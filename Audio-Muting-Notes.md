@@ -247,6 +247,33 @@
 }
 ```
 
+### Tornado Movies
+[www4.tornadomovies.co](https://www4.tornadomovies.co)
+##### Example
+```html
+<div class="jw-text-track-container jw-reset" style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; margin: 1.5%;">
+  <div class="jw-text-track-display jw-reset" style="text-align: center; white-space: pre-line; position: absolute; direction: ltr; writing-mode: horizontal-tb; unicode-bidi: plaintext; left: 0px; width: 729px; top: 244.5px; bottom: 33px; height: auto;">
+    <div class="jw-text-track-cue jw-reset" style="position: relative; padding-left: 0px; padding-right: 0px; left: 0px; top: 0px; bottom: 0px; display: inline; writing-mode: horizontal-tb; unicode-bidi: plaintext;">And now you dare intrude in my kingdom.</div>
+  </div>
+</div>
+```
+##### Config
+```json
+{
+  "www4.tornadomovies.co": [
+    {
+      "mode": "element",
+      "className": "jw-text-track-container",
+      "tagName": "DIV",
+      "subtitleSelector": "div.jw-text-track-cue"
+    }
+  ]
+}
+```
+
+
+
+
 ### Universal Kids
 [www.universalkids.com](https://www.universalkids.com)
 ##### Example
