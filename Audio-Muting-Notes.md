@@ -227,6 +227,26 @@
 }
 ```
 
+### Stan
+[play.stan.com.au](https://play.stan.com.au)
+##### Example
+```html
+<div class="clpp-subtitles-inner" style="display: flex; justify-content: flex-end; padding-right: 23%;">
+  <div class="clpp-subtitles" style="overflow-wrap: break-word; text-align: right;">
+    COUGAR: <i>Mustang. Mustang,</i><br><i>this is Ghost Rider, 203.</i>
+  </div>
+</div>
+```
+##### Config
+```json
+{
+  "play.stan.com.au": {
+    "mode": "element",
+    "parentSelector": "div.clpp-subtitles"
+  }
+}
+```
+
 ### SyFy
 [www.syfy.com](https://www.syfy.com)
 ##### Example
@@ -270,9 +290,6 @@
   ]
 }
 ```
-
-
-
 
 ### Universal Kids
 [www.universalkids.com](https://www.universalkids.com)
