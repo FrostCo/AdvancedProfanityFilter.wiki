@@ -54,7 +54,6 @@ The words tab allows you to perform several actions (Some options are unavailabl
 * Add new words/phrases.
 * Modify existing words/phrases.
 * Remove existing words/phrases.
-* Specify if a word should be matched if it is capitalized (Example: filter "dog", but not "Dog").
 * Configure `match repeated characters` in words.
 * Set the substitution (replacement) for a word/phrase (Only when filter in `Substitution` mode).
 * Words/phrases can also be added by selecting them on a web page and then choosing the `Add selection to filter` option from the context (right-click) menu. New words will use the settings found in the "Default Settings (for new word/phrases)" section.
