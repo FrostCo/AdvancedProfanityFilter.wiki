@@ -19,7 +19,6 @@ In Substitution mode, offensive words are replaced by a less offensive synonym. 
 * **Preserve case** - Preserve the original case of the filtered word. (Default: `Enabled`).
 * **Mark substituted words** - Marks substituted words by surrounding them with `[` and `]`.
 * **Default Substitution** - This will be used as the substitution for words that don't have a set substitution.
-* ****
 
 #### Remove Mode
 When selected, the offensive word will simply be removed completely from the page, with no indicator that it was ever there. Note that this can sometimes lead to strange sentences.
