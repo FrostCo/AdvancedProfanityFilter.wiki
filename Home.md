@@ -19,6 +19,7 @@ In Substitution mode, offensive words are replaced by a less offensive synonym. 
 * **Preserve case** - Preserve the original case of the filtered word. (Default: `Enabled`).
 * **Mark substituted words** - Marks substituted words by surrounding them with `[` and `]`.
 * **Default Substitution** - This will be used as the substitution for words that don't have a set substitution.
+* ****
 
 #### Remove Mode
 When selected, the offensive word will simply be removed completely from the page, with no indicator that it was ever there. Note that this can sometimes lead to strange sentences.
@@ -46,6 +47,7 @@ These settings apply to both the **Censor** and **Substitution** filter modes:
 
 ### Default Settings (for new word/phrases)
 * **Match repeated characters** - This option will match repeated characters in words. They must still appear in the same order. This should be managed per-word to help avoid false-positives.
+* **Match separators** - Control the default setting used with new words for matching separators (`'-', '_' & ' '`). When enabled, words/phrases that contain those characters inside them will still be filtered. This should be managed per-word to help avoid false-positives.
 * **Match Method** - When new words are added they will automatically be assigned this match method.
 
 # Words
@@ -57,6 +59,11 @@ The words tab allows you to perform several actions (Some options are unavailabl
 * Configure `match repeated characters` in words.
 * Set the substitution (replacement) for a word/phrase (Only when filter in `Substitution` mode).
 * Words/phrases can also be added by selecting them on a web page and then choosing the `Add selection to filter` option from the context (right-click) menu. New words will use the settings found in the "Default Settings (for new word/phrases)" section.
+* Match repeated characters - Match words with repeated characters (must still be in same order).
+* Match separators - Words/phrases that contain (`'-', '_' & ' '`) inside them will be filtered.
+
+### Whitelist
+The Word Whitelist provides a mechanism to list words/phrases that should NOT be filtered. Whitelist entries can be case sensitive (case matters). For example, if you added the word "dog" to the filter, but don't want "Dog" (capitalized) to be filtered, you could add "Dog" as a case-sensitive whitelisted word and it will no longer be filtered.
 
 # Domains
 This tab allows you to control which domains will be filtered, or which domains to use the Advanced mode on.
