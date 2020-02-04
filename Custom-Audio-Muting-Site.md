@@ -90,6 +90,15 @@ _You can override the built-in Audio Sites by adding your own entry for the desi
 Here are some [examples](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Audio-Muting-Notes) from the supported sites for reference.
 
 # Custom Audio Site Config Structure
+
+### All modes
+| Name              | Default     | Description                                                   | 
+|-------------------|-------------|---------------------------------------------------------------|
+| `filterSubtitles` | `true`      | Filter/update text (Note: can causes issues on some sites)    |
+| `iframe`          | `undefined` | true: only IFRAMES, false: no IFRAMES, undefined: all         |
+| `muteMethod`      | `0`/user    | Override global muteMthod (0: tab, 1: video)                  |
+| `showSubtitles`   | `0`/user    | Show subtitles (0: All, 1: Filtered, 2: Unfiltered, 3: None)  |
+
 ### Element Mode (Default)
 | Name                  | Example        | Description                           | Method                          | 
 |-----------------------|----------------|---------------------------------------|---------------------------------|
@@ -117,17 +126,17 @@ Example:
 ```
 
 ### Text-only Mode
-| Name                 | Example        | Description                           | Method                          | 
-|----------------------|----------------|---------------------------------------|---------------------------------|
-| `mode` *             | `"text"`       | Enable the Text mode                  |                                 |
-| `textParentSelector` | `"div.subs"`   | Text Mode: Check if node in parent    | `parent.contains(node)`         |
+| Name             | Example        | Description                           | Method                          | 
+|------------------|----------------|---------------------------------------|---------------------------------|
+| `mode` *         | `"text"`       | Enable the Text mode                  |                                 |
+| `parentSelector` | `"div.subs"`   | Check if node is a child of parent    | `parent.contains(node)`         |
 
 Example:
 ```
 {
   "www.sonycrackle.com": {
     "mode": "text",
-    "textParentSelector": "div.clpp-subtitles-container"
+    "parentSelector": "div.clpp-subtitles-container"
   }
 }
 ```
@@ -149,6 +158,30 @@ Example:
     "mode": "cue",
     "videoSelector": "video.top-media-element"
   }
+}
+```
+
+### Watcher Mode
+| Name               | Example         | Description                           | Method                          | 
+|--------------------|-----------------|---------------------------------------|---------------------------------|
+| `mode` *           | `"watcher"`     | Enable the Watcher mode               |                                 |
+| `checkInterval`    | `30`            | How often to check captions/subtitles |                                 |
+| `parentSelector`   | `"div.subs"`    | Check if node is a child of parent    | `parent.contains(node)`         |
+| `subtitleSelector` | `"div.subs > p` | Selector for the subtitle text        |  `node.querySelector()`         |
+
+Example:
+```
+{
+  "www.amazon.com": [
+    {
+      "checkInterval": 10,
+      "mode": "watcher",
+      "iframe": false,
+      "parentSelector": "div.webPlayer div.persistentPanel",
+      "showSubtitles": 0,
+      "subtitleSelector": "div.webPlayer div.persistentPanel > div > div > div > p > span > span"
+    }
+  ]
 }
 ```
 
