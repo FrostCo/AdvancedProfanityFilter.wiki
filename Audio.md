@@ -1,22 +1,17 @@
 ## Introduction
-**Experimental** - This feature aims to incorporate audio muting for supported video streaming websites. This feature is **only** as good as the subtitles associated with the videos, and requires them to be turned on. I encourage you to test it on a per-video basis before relying on it. It may work well on one video, and fail completely on another, even on the same site. Word misspelling, omitted words, and timing issues are all quite common with subtitles, and can cause the filter to fail to mute at the appropriate time. When the filter works, its pretty awesome, if I do say so myself, but when it fails it can be frustrating. In my personal testing, I have found it to be very helpful overall, and hopefully you will too!
+This feature aims to incorporate audio muting for supported video streaming websites. This feature is **only** as good as the subtitles associated with the videos, and requires them to be turned on. I encourage you to test it on a per-video basis before relying on it. It may work well on one video, and fail completely on another, even on the same site. Word misspelling, omitted words, and timing issues are all quite common with subtitles, and can cause the filter to fail to mute at the appropriate time. When the filter works, its pretty awesome, if I do say so myself, but when it fails it can be frustrating. In my personal testing, I have found it to be very helpful overall, and hopefully you will too!
 
 A quick way to do an initial test of a video is to identify an easy-to-find section/subtitle, temporarily add a word from it to the filter, and then refresh the page. That will ensure that the filter can work on the video, and will probably help confirm the overall timing between the subtitles and the audio will work.
 
 ## How to use
-1. Enable the feature
+1. Enable the audio muting feature
 2. Go to a supported site (see below)
 3. Turn on subtitles/closed captions
 4. Test subtitle timing (see Introduction)
 5. Enjoy!
 
 ### Supported Sites
-- [Amazon Video](https://www.amazon.com/gp/video/library)
-- [Hulu](https://www.hulu.com)
-- [Netflix](https://www.netflix.com)
-- [Plex](https://app.plex.tv)
-- [Vudu](https://www.vudu.com/)
-- [YouTube](https://www.youtube.com) (Provided & Auto-generated subtitles)
+To see the supported sites, click on the "Supported Audio Sites" button in the Audio page. On the right-hand side of the popup you can see the config used for the supported sites. If you would like to adjust the config for a particular site, feel free to use that as a starting point and save your modifications to the Custom Audio Sites box.
 
 ### Custom Audio Sites (Advanced)
 Add support for other sites! Learn more [here](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Custom-Audio-Muting-Site#custom-audio-site-structure).
