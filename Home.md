@@ -60,9 +60,19 @@ The words tab allows you to perform several actions (Some options are unavailabl
 * Words/phrases can also be added by selecting them on a web page and then choosing the `Add selection to filter` option from the context (right-click) menu. New words will use the settings found in the "Default Settings (for new word/phrases)" section.
 * Match repeated characters - Match words with repeated characters (must still be in same order).
 * Match separators - Words/phrases that contain (`'-', '_' & ' '`) inside them will be filtered.
+* 
+
+# Lists
 
 ### Whitelist
 The Word Whitelist provides a mechanism to list words/phrases that should NOT be filtered. Whitelist entries can be case sensitive (case matters). For example, if you added the word "dog" to the filter, but don't want "Dog" (capitalized) to be filtered, you could add "Dog" as a case-sensitive whitelisted word and it will no longer be filtered.
+
+### Wordlists
+_This is still in active development: Choosing which wordlist is active is global, and management is less than ideal. New updates will hopefully make this feature more usable._
+
+When enabled, Wordlists allow you to create collections of words for specific purposes. For instance, you could have a "Parent" list, where some words are not filtered, or you could create a "Muting" list which is used for audio muting. Another example could be a wordlist that excludes religious references.
+
+On this page, you can rename wordlists and set which wordlist should be used for text and audio muting.
 
 # Domains
 This tab allows you to control which domains will be filtered, or which domains to use the Advanced mode on.
@@ -138,6 +148,8 @@ The popup provides access to some quick settings:
 * **Domain Toggle** - Switch to turn the filter on/off for the current domain.
 * **Advanced Mode** - Switch Advanced Mode on/off for the current domain.
 * **Filter** - Change the filter mode. This is a global setting and affects all pages.
+* **Text Wordlist** - Change the active wordlist for Text (Only when wordlists are enabled).
+* **Audio Wordlist** - Change the active wordlist for Audio (Only when both wordlists and audio muting are enabled).
 * **Summary** - A summary will appear when words have been filtered on the current page detailing what was filtered. The words are censored, but the original word can be seen by hovering over a word.
 
 In addition to the above, there are links to the Options page and support pages.
