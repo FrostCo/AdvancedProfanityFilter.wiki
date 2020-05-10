@@ -14,7 +14,7 @@ When you can't install the extension but would still like to filter a webpage, y
 ## Setup
 1. Navigate to the Advanced Profanity Filter Option page.
 2. Download the **APF Bookmarklet File** (Click the button in the **Bookmarklet** tab).
-3. [Host the file publicly](#hosting-your-bookmarklet-file), click on a link for instructions on how to use your desired service
+3. [Host the file publicly](#hosting-your-bookmarklet-file) click on a link for instructions on how to use your desired service
    * [Google Drive](#google-drive)
    * [Dropbox](#dropbox)
    * [GitHub Gist](#github-gist)
@@ -71,7 +71,9 @@ _If you need to get the download URL manually, follow these steps:_
 #### Github Gist
 _Requires a GitHub account_
 
-_If you supply a link like `https://gist.github.com/<username>/<id>` it will be automatically converted to a download link._
+_If you supply a link like one of these it will be automatically converted to a download link:_
+- `https://gist.github.com/<username>/<gist_id>`
+- `https://gist.githubusercontent.com/<username>/<gist_id>/raw/<revision_id>/apfBookmarklet.js`
 
 1. Create a new [Gist](https://gist.github.com/)
 2. Drag the file from step 1 in the [Setup](#setup) section into the window, or click `Add file`
