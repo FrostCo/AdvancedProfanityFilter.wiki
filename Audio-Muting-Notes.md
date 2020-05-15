@@ -98,6 +98,38 @@
 }
 ```
 
+### FOX
+[www.funimation.com](https://www.funimation.com)
+##### Example
+```html
+<div class="vjs-text-track-display" aria-live="off" aria-atomic="true">
+  <div style="position: absolute; left: 0px; right: 0px; top: 0px; bottom: 0px; margin: 1.5%;">
+    <div style="text-align: center; font: 25.87px sans-serif; white-space: pre-line; position: absolute; direction: ltr; writing-mode: horizontal-tb; left: 0px; width: 1021.44px; top: 445.438px; bottom: 14px; right: 0px; height: 58px; background-color: rgba(0, 0, 0, 0);">
+      <div style="color: rgb(255, 255, 255); background-color: rgb(0, 0, 0); position: relative; left: 0px; right: 0px; top: 0px; bottom: 0px; display: inline; writing-mode: horizontal-tb; unicode-bidi: plaintext; font-family: sans-serif;">
+        The story behind it all
+        <br>
+        is long and complicated
+      </div>
+    </div>
+  </div>
+</div>
+```
+##### Config
+```json
+{
+  "www.funimation.com": {
+    "mode": "elementChild",
+    "_displaySelector": "div.vjs-text-track-display > div > div > div",
+    "_displayShow": "inline",
+    "iframe": true,
+    "parentSelector": "div.vjs-text-track-display",
+    "simpleUnmute": true,
+    "subtitleSelector": ":scope div > div",
+    "tagName": "DIV"
+  }
+}
+```
+
 ### Hulu
 [www.hulu.com](https://www.hulu.com)
 ##### Example
