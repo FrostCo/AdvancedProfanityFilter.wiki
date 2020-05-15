@@ -98,7 +98,7 @@
 }
 ```
 
-### FOX
+### Funimation
 [www.funimation.com](https://www.funimation.com)
 ##### Example
 ```html
