@@ -60,7 +60,9 @@ The words tab allows you to perform several actions (Some options are unavailabl
 * Words/phrases can also be added by selecting them on a web page and then choosing the `Add selection to filter` option from the context (right-click) menu. New words will use the settings found in the "Default Settings (for new word/phrases)" section.
 * Match repeated characters - Match words with repeated characters (must still be in same order).
 * Match separators - Words/phrases that contain (`'-', '_' & ' '`) inside them will be filtered.
-* 
+
+### Bulk Editor
+The bulk editor lets you see all your words and their options in a table format, and make multiple changes at once. This is also the easiest way to assign words to wordlists. In this view you can remove words, add words, or adjust the options for words. If you have several words you would like to add to the Filter, there is a box in the bottom-left corner that you can put one word/phrase per line to import. Once you have made your desired modifications, click the save button. A prompt will appear asking to confirm the action. When you click OK, all of words will be replaced with what is in the bulk editor. Because this is a big operation, the prompt also includes a "Backup" button, which will create a backup of your settings before any changes are made. Its recommended to have a backup, just in case. Once you have confirmed that everything looks right, and you're happy with the changes feel free to delete the backup file.
 
 # Lists
 
@@ -68,21 +70,23 @@ The words tab allows you to perform several actions (Some options are unavailabl
 The Word Whitelist provides a mechanism to list words/phrases that should NOT be filtered. Whitelist entries can be case sensitive (case matters). For example, if you added the word "dog" to the filter, but don't want "Dog" (capitalized) to be filtered, you could add "Dog" as a case-sensitive whitelisted word and it will no longer be filtered.
 
 ### Wordlists
-_This is still in active development: Choosing which wordlist is active is global, and management is less than ideal. New updates will hopefully make this feature more usable._
+Wordlists allow you to create collections of words for specific purposes. For instance, you could have a "Parent" list, where some words are not filtered, or you could create a "Muting" list which is used for audio muting. Another example could be a wordlist that excludes (or includes) religious references. Wordlists could even be used for different languages (English, Spanish, etc) if you don't want to mix them.
 
-When enabled, Wordlists allow you to create collections of words for specific purposes. For instance, you could have a "Parent" list, where some words are not filtered, or you could create a "Muting" list which is used for audio muting. Another example could be a wordlist that excludes religious references.
+On this page, you can rename wordlists and set which wordlist should be used for text and audio muting by default. You can set which wordlists are used per-domain by using the Popup window while visiting the desired page, or by going to the Domain tab in the options page.
 
-On this page, you can rename wordlists and set which wordlist should be used for text and audio muting.
+The fastest way to adjust which words are included in a wordlist is by using the Bulk Editor found in the Words tab.
+
+_Currently only 6 wordlists are supported._
 
 # Domains
-This tab allows you to control which domains will be filtered, or which domains to use the Advanced mode on.
+This tab allows you to adjust the filter's settings on specific domains.
 
 ### Domain Mode:
 - **Whitelist: _(default)_** - Filter all pages unless they are specifically added to the whitelist. 
 - **Blacklist:** - Only filter pages that are specifically added to the blacklist.
 
 ### Domains:
-Adjust the domain list for the currently selected mode. To match Google.com and all its sub-domains, simply add `google.com`. If you want to just match Gmail, you can add `mail.google.com`.
+Adjust the domain list for the currently selected mode. To match google.com and all its sub-domains, simply add `google.com`. If you want to just match Gmail, you can add `mail.google.com`.
 
 When browsing a web page, you can also toggle the filter for the current domain from the context (right-click) menu, or using the extension's Popup menu.
 
@@ -99,6 +103,11 @@ _Example:_
 ```
 
 On the page, this would look like: "some text to filter", but the extension (without advanced mode) would see `some text to fil`, and `ter`. If you were trying to filter the word `text`, it would work as expected (because "text" isn't split across elements). If you were trying to filter the word `filter`, it would fail without Advanced mode being turned on, because it doesn't match on `some text to fil`, or `ter`. This is not a common practice, and is only needed in a very small number of websites.
+
+### Wordlists
+Adjust which wordlist should be used for text and audio muting on the selected domain.
+
+_Tip: You can choose `Default`, which will set it to the default set in the Lists page._
 
 # Audio
 Mute audio during video playback when a filtered word is detected in the subtitles/captions (which must be enabled) on a supported site. The effectiveness of this feature is completely dependent on the quality and timing of the subtitles accompanying the video. For more information, please see the [Audio wiki](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Audio).
@@ -147,9 +156,9 @@ The popup provides access to some quick settings:
 
 * **Domain Toggle** - Switch to turn the filter on/off for the current domain.
 * **Advanced Mode** - Switch Advanced Mode on/off for the current domain.
-* **Filter** - Change the filter mode. This is a global setting and affects all pages.
-* **Text Wordlist** - Change the active wordlist for Text (Only when wordlists are enabled).
-* **Audio Wordlist** - Change the active wordlist for Audio (Only when both wordlists and audio muting are enabled).
+* **Filter** - Change the filter mode. **This is a global setting and affects all pages.**
+* **Text Wordlist** - Change the active wordlist for text for the current domain (Only when wordlists are enabled)
+* **Audio Wordlist** - Change the active wordlist for audio for the current domain (Only when both wordlists and audio muting are enabled, and this is an audio page).
 * **Summary** - A summary will appear when words have been filtered on the current page detailing what was filtered. The words are censored, but the original word can be seen by hovering over a word.
 
 In addition to the above, there are links to the Options page and support pages.
