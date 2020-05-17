@@ -11,6 +11,15 @@ When you can't install the extension but would still like to filter a webpage, y
 - No UI to modify settings
 - No auto-updating
 
+## Bookmarklet with Default Settings
+If you just want a quick profanity filter or are happy with the default settings, you can create a new bookmark, give it a name such as `APF`, and place the following in the URL field:
+
+```js
+javascript:(function()%7Bif(!document.querySelector(%22script.apfBookmarklet%22))%7Blet%20apfScriptEl%3Ddocument.body.appendChild(document.createElement(%22script%22))%3BapfScriptEl.type%3D%22text%2Fjavascript%22%3BapfScriptEl.src%3D%22https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Frichardfrost%2FAdvancedProfanityFilter%40master%2Fbookmarklet.js%22%3BapfScriptEl.className%3D%22apfBookmarklet%22%3B%7D%7D)()
+```
+
+Read through the [usage](#usage) section for instructions on how to use it. If you would like to use your own configuration, please read through the [setup](#setup) section.
+
 ## Setup
 1. Navigate to the Advanced Profanity Filter Option page.
 2. Download the **APF Bookmarklet File** (Click the button in the **Bookmarklet** tab).
@@ -29,6 +38,9 @@ To activate the APF Bookmarklet filter you will need to browse to the desired pa
 
 #### iOS Safari (iPod/iPhone/iPad)
 To activate the APF Bookmarklet filter, browse to the desired page, open your Bookmarks and then tap on the bookmarklet.
+
+#### Other
+This varies between browsers and devices, but typically you can just select/activate it by tapping/clicking on it. Search for "Bookmarklets on device/browser name" for more information on your particular case.
 
 ## Updates
 To update your settings or the version of the filter, you will need to repeat [Setup](#setup) steps 1-3. If you update the file from step 2 as just an update/new version you won't need to complete the steps 4-5. The APF Bookmarklet uses the same codebase as the extension, so when a new version of the extension is released it is recommended that you update your APF bookmarklet file. If you modify your settings (example: add a new word to filter) you will also need to update the bookmarklet file.
