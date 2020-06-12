@@ -17,7 +17,17 @@ To see the supported sites, click on the "Supported Audio Sites" button in the A
 Add support for other sites! Learn more [here](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Custom-Audio-Muting-Site#custom-audio-site-structure).
 
 ### Watch on TV
-The only way to use this on a TV is to connect a device with the extension installed in a supported browser, and have the video play in the browser. Casting is not supported.
+The best way to use the filter on a TV is to connect a computer/laptop with the extension installed in a supported browser, and have the video play in the browser. Direct casting/air-playing is not supported due to limitations with the protocol.
+
+Result vary based on the devices and network used, but it may be possible to mirror your browser/desktop (not the video).
+
+##### Google Cast
+1. Go to the website that has the desired video in Chrome
+2. Click on the browser options button, and then `Cast...`
+3. At the bottom of that popup, click `Sources > Cast desktop`
+4. Click on the desired device (Smart TV, Chromecast, etc)
+5. Click on the "Desktop" with the browser window you'd like to play
+6. Play the video from your laptop/computer
 
 ### Configuration
 #### Only mute audio
