@@ -1,8 +1,22 @@
-Adding support for audio muting requires being able to identify the subtitle text, as opposed to all other text on the page. Once text has been identified as a subtitle, it can be checked for any words that should be filtered, and then ultimately muted. There are currently 3 types of subtitle text that are supported:
+Adding support for audio muting requires being able to identify the caption/subtitle text, as opposed to all other text on the page. Once text has been identified as a caption/subtitle, it can be checked for any words that should be filtered, and then ultimately muted. Because each site is a little different, there are different modes that can be used:
 
-* **Element (Default):** Subtitle text is contained in HTML elements on the page
-* **Text Only:** Subtitle text is contained in a plain `#text` element on the page
-* **Video TextTrack Cues:** Subtitle text is stored inside the HTML video element
+* **Element**
+    * Text is contained in HTML elements on the page
+    * Best suited for sites with a predictable pattern of adding the next caption/subtitle text to the page
+    * Requires all captions/subtitles to be included in the same mutation
+* **ElementChild**
+    * Like Element mode, but also supports a `parentSelector` for identifying the caption/subtitle text
+* **Text Only**
+    * Caption/subtitle text is contained in a plain `#text` element on the page
+    * Requires a consistent `parentSelector` that contains the text element
+* **Video TextTrack Cues**
+    * Caption/subtitle text is stored inside the HTML video element
+    * Because this mode may have access to actual timing data, it is possible to adjust the sync with `videoCueSync`
+* **Watcher:**
+    * Watch a specific HTML element (parent) for captions/subtitles
+    * Useful when captions are not updated through a predictable way (different elements, getting replaced, etc)
+    * While a video is playing, all other filtering is disabled
+    * Less efficient, but sometimes the only way to filter some sites
 
 To add support for a new site, the first step is identifying which mode is appropriate, and then include enough detail to 
 precisely identify the subtitle text.
