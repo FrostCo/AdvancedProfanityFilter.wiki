@@ -21,20 +21,44 @@
 [www.amazon.com](https://www.amazon.com)
 ##### Example
 ```html
-<p style="width: 100%; margin: 0px;">
-  <span class="timedTextWindow" style="display: inline-block; background-color: rgba(0, 0, 0, 0); color: rgb(255, 255, 255); padding: 5px;">
-    <span class="timedTextBackground" style="display: inline-block; vertical-align: text-bottom; background-color: rgba(0, 0, 0, 0.5); padding: 5px;">
-      You don't get off my deck,<br>I'm censored crack your skull.
-    </span>
-  </span>
-</p>
+// Element Layout
+<div class="f35bt6a" style="">
+  <div class="fk87jrb"> <!-- This element persists (can use it for hiding/showing captions) -->
+    <div class="f1iwgj00" dir="auto"> <!-- This element gets replaced periodically (Don't use it for hiding/showing) -->
+      <div style="bottom: 30px; left: 0px; right: 0px; margin-left: auto; margin-right: auto; width: 80%; height: 15%; text-align: center; display: flex; align-items: flex-end; position: absolute;">
+        <p style="width: 100%; margin: 0px;">
+          <span class="fbhsa9" style="background-color: rgba(0, 0, 0, 0);">
+            <span class="fg8afi5" style="background-color: rgba(0, 0, 0, 0.5); color: rgb(255, 255, 255); font-size: 2.66667vw;">T-BAG:<br>Lincolny-linc.</span>
+          </span>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+```
+##### Notes
+```javascript
+// This element persists (can use it for hiding/showing captions)
+document.querySelector('div.webPlayerContainer div.f35bt6a')
+
+// This element persists (can use it for hiding/showing captions)
+document.querySelector('div.webPlayerContainer div.fk87jrb')
+
+// This element gets replaced periodically (Don't use it for hiding/showing)
+document.querySelector('div.webPlayerContainer div.f1iwgj00[dir="auto"]');
 ```
 ##### Config
 ```json
 {
   "www.amazon.com": {
-    "subtitleSelector": "span.timedTextBackground",
-    "tagName": "P"
+    "mode": "watcher",
+    "displayHide": "none",
+    "displaySelector": "div.webPlayerContainer div.f35bt6a",
+    "displayShow": "",
+    "iframe": false,
+    "parentSelector": "div.webPlayerContainer div p > span",
+    "subtitleSelector": "div.webPlayerContainer div span > span",
+    "videoSelector": "div.webPlayerElement video[src]"
   }
 }
 ```
