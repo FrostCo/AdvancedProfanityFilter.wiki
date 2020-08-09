@@ -11,7 +11,7 @@ In Censor mode, actions are taken to hide offensive words through masking them i
 * **Preserve First Letter** - This option will preserve the first letter of a word/phrase, but mask the other letters with a chosen placeholder (Default: `*`)
 * **Preserve Last Letter** - Like the previous option, except this will preserve the last letter of a word/phrase
 * **Censor Character** - Set the character to mask letters with. (Default: `*`)
-* **Fixed Length** - Set a fixed length for words masked by the filter. If No fixed length is selected, the word will be the original length. This may help to make it difficult to guess what the word was. (Default: `No fixed length`)
+* **Fixed Length** - Set a fixed length for words masked by the filter. If No fixed length is selected, the word will be the original length. This may help to make it difficult to guess what the word was (Default: `No fixed length`)
 
 #### Substitution Mode
 In Substitution mode, offensive words are replaced by a less offensive synonym. In this mode most of the configuration you do will be in the "Words" tab, where you can fine-tune your list of words/phrases and what you would like to replace them with.
@@ -166,7 +166,7 @@ In addition to the above, there are links to the Options page and support pages.
 # Context Menu
 The context-menu (right-click) menu also provides access to some quick settings:
 
-* **Add selection to filter** - Adds the current selection to the filter and refreshes the page. This is useful when you come across a word you would like to add to the filter _(Only available when text is selected)_
+* **Add selection to filter** - Adds the current selection to the filter and refreshes the page (useful when you come across a word you would like to add to the filter) _(Only available when text is selected)_
 * **Disable once** - Turn the filter off for the current tab once (until reload or page navigation)
 * **Toggle for tab** - Turn the filter on/off for the current tab (any domain)
 * **Toggle for domain** - Turn the filter on/off for the current domain
