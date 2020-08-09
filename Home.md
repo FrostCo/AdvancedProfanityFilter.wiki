@@ -167,6 +167,8 @@ In addition to the above, there are links to the Options page and support pages.
 The context-menu (right-click) menu also provides access to some quick settings:
 
 * **Add selection to filter** - Adds the current selection to the filter and refreshes the page. This is useful when you come across a word you would like to add to the filter. _(Only available when text is selected)_
-* **Toggle filter for domain** - Turn the filter on/off for the current domain.
-* **Toggle advanced mode for domain** - Switch the Advanced Mode on/off for the current domain.
+* **Disable once** - Turn the filter off for the current tab once (one reload).
+* **Toggle for tab** - Turn the filter on/off for the current tab (any domain).
+* **Toggle for domain** - Turn the filter on/off for the current domain.
+* **Toggle advanced for domain** - Switch the Advanced Mode on/off for the current domain.
 * **Options** - Open the options page.
