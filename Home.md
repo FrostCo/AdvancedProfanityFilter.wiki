@@ -1,4 +1,4 @@
-Welcome to AdvancedProfanityFilter, a profanity filter built for [Chrome](https://chrome.google.com/webstore/detail/advanced-profanity-filter/piajkpdbaniagacofgklljacgjhefjeh), [Firefox](https://addons.mozilla.org/firefox/addon/advanced_profanity_filter), and [Opera](https://addons.opera.com/en/extensions/details/advanced-profanity-filter/).
+Welcome to AdvancedProfanityFilter, a profanity filter built for [Chrome](https://chrome.google.com/webstore/detail/advanced-profanity-filter/piajkpdbaniagacofgklljacgjhefjeh), [Firefox](https://addons.mozilla.org/firefox/addon/advanced_profanity_filter), [Edge](https://microsoftedge.microsoft.com/addons/detail/lhnbdlbhcokmgpjenkjolnhdnkphnkam), and [Opera](https://addons.opera.com/en/extensions/details/advanced-profanity-filter/).
 
 # Settings
 
