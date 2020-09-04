@@ -82,8 +82,8 @@ _Currently only 6 wordlists are supported._
 This tab allows you to adjust the filter's settings on specific domains.
 
 ### Domain Mode:
-- **Whitelist: _(default)_** - Filter all pages unless they are specifically added to the whitelist. 
-- **Blacklist:** - Only filter pages that are specifically added to the blacklist.
+- **Whitelist: _(default)_** Filter all pages unless they are specifically added to the whitelist. 
+- **Blacklist:** Only filter pages that are specifically added to the blacklist.
 
 ### Domains:
 Adjust the domain list for the currently selected mode. To match google.com and all its sub-domains, simply add `google.com`. If you want to just match Gmail, you can add `mail.google.com`.
