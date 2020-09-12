@@ -12,6 +12,12 @@ Remember, you should only have one "Advanced Profanity Filter" enabled at a time
 2. [Load temporary Add-on](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Temporary_Installation_in_Firefox)
 3. When you are finished, remove the unpacked extension and re-enable the official version
 
+### Opera
+[Testing and Debugging](https://dev.opera.com/extensions/testing/)
+1. Disable the current version of "Advanced Profanity Filter" (if one is installed)
+2. Navigate to `opera:extensions` and click on the "Developer Mode" button
+3. Click the "Load Unpacked Extension..." and direct it to the extracted release directory 
+
 # Previous Versions
 
 **WARNING:** This is not recommended or supported. You will miss possible new features and bug fixes. Before trying this, please create an [issue](https://github.com/richardfrost/AdvancedProfanityFilter/issues) if you are having trouble. Old releases are available [here on github](https://github.com/richardfrost/AdvancedProfanityFilter/releases). They are unsigned and are meant to be loaded as unpacked extensions.
