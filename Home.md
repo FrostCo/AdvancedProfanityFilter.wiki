@@ -104,6 +104,11 @@ _Example:_
 
 On the page, this would look like: "some text to filter", but the extension (without advanced mode) would see `some text to fil`, and `ter`. If you were trying to filter the word `text`, it would work as expected (because "text" isn't split across elements). If you were trying to filter the word `filter`, it would fail without Advanced mode being turned on, because it doesn't match on `some text to fil`, or `ter`. This is not a common practice, and is only needed in a very small number of websites.
 
+### Deep Mode:
+_**WARNING**: This mode will result in lower performance._
+
+Filter additional elements on the page that are usually not processed. If you notice that words are not being filtered and Advanced mode doesn't work, try this mode. Deep mode can be especially helpful on pages that heavily utilize the Web Components/Shadow DOM.
+
 ### Wordlists
 Adjust which wordlist should be used for text and audio muting on the selected domain.
 
