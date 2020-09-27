@@ -83,7 +83,7 @@ This tab allows you to adjust the filter's settings on specific domains.
 
 ### Domain Mode:
 - **Normal: _(default)_** Filter all domains unless specifically disabled
-- **Blacklist:** Only filter pages that are specifically enabled
+- **Minimal:** Only filter pages that are specifically enabled
 
 ### Domains:
 Adjust the domain list for the currently selected mode. To match google.com and all its sub-domains, simply add `google.com`. If you want to just match Gmail, you can add `mail.google.com`.
