@@ -128,7 +128,7 @@ _Note: If the "Show number of filtered words" option is enabled, the badge will 
   - Show only filtered subtitles - Least distracting
   - Show only unfiltered subtitles
   - Hide all subtitles - This may make it difficult to know what is happening when the audio is muted
-* **Filler Audio** - Replace the silence with a filler sound. (Must use Video Volume mute method above)
+* **Filler Audio** - Replace the silence while muting with a filler sound. (Must use Video Volume mute method above)
 * **Only mute audio** - This will disable the text filter, and only perform filtering/muting on supported video sites.
 This mode will disable the text filter everywhere, and only mute audio (and filter subtitles) on supported sites.
 * **Require subtitles to be showing** - This setting is only for sites using the "cue" mode, and will only filter when subtitles are set to "showing" for the current video. If enabled, this typically means there is a manual step involved in turning on the subtitles (varies by site) to enable audio muting through the filter.
