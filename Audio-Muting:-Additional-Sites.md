@@ -7,10 +7,29 @@ Copy the following code (or just specific sites) to your Custom Sites config box
 _Don't forget to hit the "Save" button underneath the box, and then refresh the page to apply the latest settings_
 ```json
 {
+  "123movies.mom": [
+    {
+      "note": "see rule stream.opencdn.co",
+      "className": "jw-text-track-container",
+      "mode": "element",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
   "gomovies-online.me": [
     {
       "className": "jw-text-track-container",
       "mode": "element",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
+  "stream.opencdn.co": [
+    {
+      "note": "123movies.mom",
+      "className": "jw-text-track-container",
+      "mode": "element",
+      "iframe": true,
       "subtitleSelector": "div.jw-text-track-cue",
       "tagName": "DIV"
     }
@@ -30,7 +49,7 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
       "tagName": "DIV",
       "subtitleSelector": "div.jw-text-track-cue"
     }
-  ]
+  ],
 }
 
 ```
