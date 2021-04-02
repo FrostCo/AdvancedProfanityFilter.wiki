@@ -49,7 +49,7 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
       "tagName": "DIV",
       "subtitleSelector": "div.jw-text-track-cue"
     }
-  ],
+  ]
 }
 
 ```
