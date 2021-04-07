@@ -9,9 +9,9 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 {
   "123movies.mom": [
     {
-      "note": "see rule stream.opencdn.co",
       "className": "jw-text-track-container",
       "mode": "element",
+      "note": "see rule stream.opencdn.co",
       "subtitleSelector": "div.jw-text-track-cue",
       "tagName": "DIV"
     }
@@ -26,30 +26,39 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
   ],
   "stream.opencdn.co": [
     {
+      "className": "jw-text-track-container",
+      "iframe": true,
+      "mode": "element",
       "note": "123movies.mom",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
+  "vidcloud9.com": [
+    {
+      "className": "jw-text-track-container",
+      "iframe": true,
+      "mode": "element",
+      "note": "123movies.mom",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
+  "vumoo.to": [
+    {
       "className": "jw-text-track-container",
       "mode": "element",
-      "iframe": true,
       "subtitleSelector": "div.jw-text-track-cue",
       "tagName": "DIV"
     }
   ],
   "www4.tornadomovies.co": [
     {
-      "mode": "element",
       "className": "jw-text-track-container",
-      "tagName": "DIV",
-      "subtitleSelector": "div.jw-text-track-cue"
-    }
-  ],
-  "vumoo.to": [
-    {
       "mode": "element",
-      "className": "jw-text-track-container",
-      "tagName": "DIV",
-      "subtitleSelector": "div.jw-text-track-cue"
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
     }
   ]
 }
-
 ```
