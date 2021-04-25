@@ -34,6 +34,13 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
       "tagName": "DIV"
     }
   ],
+  "inv.skyn3t.in": [
+    {
+      "mode": "element",
+      "subtitleSelector": "div.vjs-text-track-cue > div",
+      "tagName": "DIV"
+    }
+  ],
   "vidcloud9.com": [
     {
       "className": "jw-text-track-container",
