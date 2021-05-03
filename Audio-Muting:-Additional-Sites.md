@@ -41,6 +41,14 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
       "tagName": "DIV"
     }
   ],
+  "www4.tornadomovies.co": [
+    {
+      "className": "jw-text-track-container",
+      "mode": "element",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
   "vidcloud9.com": [
     {
       "className": "jw-text-track-container",
@@ -59,9 +67,10 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
       "tagName": "DIV"
     }
   ],
-  "www4.tornadomovies.co": [
+  "www4.yesmovies.so": [
     {
       "className": "jw-text-track-container",
+      "iframe": true,
       "mode": "element",
       "subtitleSelector": "div.jw-text-track-cue",
       "tagName": "DIV"
