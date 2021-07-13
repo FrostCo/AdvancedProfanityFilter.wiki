@@ -157,6 +157,9 @@ At the bottom of the page there is a prompt for you to set a password to protect
 # Test
 Here you can write/paste text into the test area and see the filtered output in real time. This provides a way to test new changes without having to leave settings.
 
+# Stats
+View filtering statistics such as how many words have been filtered, and how many times audio has been muted while watching a video. You can also disable gathering statistics on this page, or choose to reset them. Statistics are only stored locally (they never leave your device), and are not included in a configuration backup.
+
 # Popup
 The popup provides access to some quick settings:
 
