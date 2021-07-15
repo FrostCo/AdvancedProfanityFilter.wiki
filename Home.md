@@ -57,6 +57,7 @@ The words tab allows you to perform several actions (Some options are unavailabl
 * Remove existing words/phrases.
 * Configure `match repeated characters` in words.
 * Set the substitution (replacement) for a word/phrase (Only when filter in `Substitution` mode).
+  * Case-sensitive: The substitution will respect the provided case (Example: `DoG`). (Note: _This supersedes the `preserveCase` option for the current word_)
 * Words/phrases can also be added by selecting them on a web page and then choosing the `Add selection to filter` option from the context (right-click) menu. New words will use the settings found in the "Default Settings (for new word/phrases)" section.
 * Match repeated characters - Match words with repeated characters (must still be in same order).
 * Match separators - Words/phrases that contain (`'-', '_' & ' '`) inside them will be filtered.
