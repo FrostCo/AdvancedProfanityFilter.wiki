@@ -24,7 +24,7 @@ In Substitution mode, offensive words are replaced by a less offensive synonym. 
 When selected, the offensive word will simply be removed completely from the page, with no indicator that it was ever there. Note that this can sometimes lead to strange sentences.
 
 #### Off Mode
-This mode disables filtering and is useful for detecting words without modifying the page. You can see the list of matching words found in the extension popup. The summary will list each found word once per page. Stats will not be captured, because words aren't being filtered. This essentially results in the filter "being disabled" and applies to every domain. If you want filtering to resume, please chose on of the above mentioned filter modes.
+This mode disables filtering and is useful for detecting words without modifying the page. You can see the list of matching words found in the extension popup. The summary will list each found word once per page. Stats will not be captured, because words aren't being filtered. This essentially results in the filter "being disabled" and applies to every domain. If you want filtering to resume, please choose one of the above mentioned filter modes.
 
 ### Global Matching Method
 The matching method will dictate how the filter matches words from the word list. By default, the `Partial Match` mode is selected. _All matching methods are case-insensitive_.
