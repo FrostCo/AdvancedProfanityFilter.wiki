@@ -164,6 +164,10 @@ Here you can write/paste text into the test area and see the filtered output in 
 # Stats
 View filtering statistics such as how many words have been filtered, and how many times audio has been muted while watching a video. You can also disable gathering statistics on this page, or choose to reset them. Statistics are only stored locally (they never leave your device), and are not included in a configuration backup.
 
+The "Remove words" feature, found under the stats table, allows the user to specify a threshold for removing words that don't get filtered often. To use the feature, provide a number and all words that have been filtered less than that number can be removed. This can be helpful to help clear words from your wordlist that may not be necessary.
+
+_TIP: Before making batch changes it's recommended to save a backup, which you can do from the prompt before confirming the action._
+
 # Popup
 The popup provides access to some quick settings:
 
