@@ -145,11 +145,14 @@ The bookmarklet allows you to run a minimal version of the filter on devices tha
 # Config
 This tab allows you to control your configuration for the filter.
 
-* **Export** - Export your current settings as a JSON object. Useful if you want to backup your settings or share them with others.
-* **Import** - Import settings as a JSON object. This is a full replace of your config, so I **strongly** recommend taking a backup (Export) before doing this. 
+* **Export** - Export your current settings. Useful if you want to backup your settings or share them with others. 
+* **Import** - Import settings. This will replace of your config, so I **strongly** recommend taking a backup (Export) before doing this. 
 * **Restore Defaults** - This restores all settings back to their defaults.
 
 _NOTE: Importing or Restoring defaults will export your current config, just in case you forgot to. You will need to copy and save it elsewhere if you want it._
+
+### Storage
+By default, the filter will try to sync your settings between devices using the browser's syncing functionality. There are limits on how much can be synced though. If you run into those limits you can turn off the syncing of large settings (such as words, and domain options). When this option is disabled, these settings will only be available to the current device. You can still export and import your settings if you'd like to as a manual way to "share" settings between devices.
 
 ### Password
 At the bottom of the page there is a prompt for you to set a password to protect the Options and Pop-up pages. This may be useful to keep others from modifying your settings for the extension. This does not prevent a user from disabling or removing the extension. This is not a secure mechanism. Your password is stored in plain-text, so do not reuse an established password.
