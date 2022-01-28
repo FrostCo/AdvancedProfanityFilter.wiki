@@ -38,13 +38,14 @@ The matching method will dictate how the filter matches words from the word list
   * Partial: `word`
 
 ### General Settings
-These settings apply to both the **Censor** and **Substitution** filter modes:
-* **Show number of filtered words** - Show a counter on the extension button with the number of filtered words on the current page.
+* **Use device theme**: Use the system's default theme (light/dark mode).
+  * You can also choose your theme by clicking the sun/moon icon in the menu.
+* **Show number of filtered words**: Show a counter on the extension button with the number of filtered words on the current page.
   * **Blue**: Normal mode
   * **Red**: Advanced mode
   * **Green**: Audio Muting mode (Shows even when no words have been filtered)
-* **Show summary of filtered words** - Show a summary of the words filtered on the current page.
-* **Show update notification** - Show a notification when the extension gets updated.
+* **Show summary of filtered words**: Show a summary of the words filtered on the current page.
+* **Show update notification**: Show a notification when the extension gets updated.
 
 ### Default Settings (for new word/phrases)
 * **Match repeated characters** - This option will match repeated characters in words. They must still appear in the same order. This should be managed per-word to help avoid false-positives.
