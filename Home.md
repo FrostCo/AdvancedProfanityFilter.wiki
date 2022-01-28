@@ -44,7 +44,6 @@ These settings apply to both the **Censor** and **Substitution** filter modes:
   * **Red**: Advanced mode
   * **Green**: Audio Muting mode (Shows even when no words have been filtered)
 * **Show summary of filtered words** - Show a summary of the words filtered on the current page.
-* **Filter word list in Options** - This option will filter the word list in the options page.
 * **Show update notification** - Show a notification when the extension gets updated.
 
 ### Default Settings (for new word/phrases)
@@ -64,6 +63,8 @@ The words tab allows you to perform several actions (Some options are unavailabl
 * Words/phrases can also be added by selecting them on a web page and then choosing the `Add selection to filter` option from the context (right-click) menu. New words will use the settings found in the "Default Settings (for new word/phrases)" section.
 * Match repeated characters - Match words with repeated characters (must still be in same order).
 * Match separators - Words/phrases that contain (`'-', '_' & ' '`) inside them will be filtered.
+
+_Note: The `Filter` checkbox next to the words dropdown controls whether the dropdown list should be filtered._
 
 ### Bulk Editor
 The bulk editor lets you see all your words and their options in a table format, and make multiple changes at once. This is also the easiest way to assign words to wordlists. In this view you can remove words, add words, or adjust the options for words. If you have several words you would like to add to the Filter, there is a box in the bottom-left corner that you can put one word/phrase per line to import. Once you have made your desired modifications, click the save button. A prompt will appear asking to confirm the action. When you click OK, all of words will be replaced with what is in the bulk editor. Because this is a big operation, the prompt also includes a "Backup" button, which will create a backup of your settings before any changes are made. Its recommended to have a backup, just in case. Once you have confirmed that everything looks right, and you're happy with the changes feel free to delete the backup file.
