@@ -64,7 +64,7 @@ _These instructions were tested with Google Chrome. You may need to alter these 
 
 # 3. Video TextTrack Mode
 While on the desired site, follow the first 2 steps here [Identify Mode](#1-identify-mode) and then paste the following code in the Developer Tools console, but replace `words to find` on the first line with 2-3 words (make sure they are on the same line) in the currently visible subtitles.
-```javascript
+```js
 textToFind = 'words to find';
 
 video = document.querySelector('video');
@@ -79,7 +79,7 @@ if (video) {
         data = {};
         data[window.location.host] = {
           mode: 'cue',
-          language: track.language
+          videoCueLanguage: track.language
         };
         console.log(`[APF] Found Video TextTrack match: "${activeCue.text}"`, track);
         console.log(`[APF] Possible config:\n${JSON.stringify(data, null, 2)}`);
