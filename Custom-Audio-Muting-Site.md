@@ -67,30 +67,36 @@ While on the desired site, follow the first 2 steps here [Identify Mode](#1-iden
 ```js
 textToFind = 'words to find';
 
-video = document.querySelector('video');
-if (video) {
-  found = false;
-  for (i = 0; i < video.textTracks.length; i++) {
-    track = video.textTracks[i];
-    for (j = 0; j < track.activeCues.length; j++) {
-      activeCue = track.activeCues[j];
-      if (activeCue.text.toLowerCase().includes(textToFind.toLowerCase())) {
-        found = true;
-        data = {};
-        data[window.location.host] = {
-          mode: 'cue',
-          videoCueLanguage: track.language
-        };
-        console.log(`[APF] Found Video TextTrack match: "${activeCue.text}"`, track);
-        console.log(`[APF] Possible config:\n${JSON.stringify(data, null, 2)}`);
+videos = document.querySelectorAll('video');
+if (videos.length) {
+  videos.forEach((video) => {
+    found = false;
+    for (i = 0; i < video.textTracks.length; i++) {
+      track = video.textTracks[i];
+      for (j = 0; j < track.activeCues.length; j++) {
+        activeCue = track.activeCues[j];
+        if (activeCue.text.toLowerCase().includes(textToFind.toLowerCase())) {
+          found = true;
+          data = {};
+          data[window.location.host] = {
+            mode: 'cue',
+            videoCueLanguage: track.language
+          };
+          console.log(`[APF] Found Video TextTrack match: "${activeCue.text}"`, video, track);
+          console.log(`[APF] Possible config:\n${JSON.stringify(data, null, 2)}`);
+          if (videos.length > 1) {
+            console.log(`['APF'] Warning, ${videos.length} video elements found. You'll likely need to add a videoSelector to the rule.`);
+          }
+        }
       }
     }
-  }
-  if (!found) {
-    console.log('[APF] No match found in the Video Text Track');
-  }
+
+    if (!found) {
+      console.log('[APF] No match found in the Video Text Track', video);
+    }
+  });
 } else {
-  console.log('[APF] No video found: Are you sure the there is a video on the page?');
+  console.log('[APF] No videos found: Are you sure the there is a video on the page?');
 }
 ```
 
