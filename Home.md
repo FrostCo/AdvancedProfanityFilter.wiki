@@ -156,6 +156,9 @@ _NOTE: Importing or Restoring defaults will export your current config, just in 
 ### Storage
 By default, the filter will try to sync your settings between devices using the browser's syncing functionality. There are limits on how much can be synced though. If you run into those limits you can turn off the syncing of large settings (such as words, and domain options). When this option is disabled, these settings will only be available to the current device. You can still export and import your settings if you'd like to as a manual way to "share" settings between devices.
 
+### Logging Level
+This setting allows you to adjust the level of logging to the console. Under normal use this shouldn't need to be adjusted at all and can be ignored. It can be helpful when troubleshooting an issue, but most of the time should be set to "Warn" or "Error".
+
 ### Password
 At the bottom of the page there is a prompt for you to set a password to protect the Options and Pop-up pages. This may be useful to keep others from modifying your settings for the extension. This does not prevent a user from disabling or removing the extension. This is not a secure mechanism. Your password is stored in plain-text, so do not reuse an established password.
 
