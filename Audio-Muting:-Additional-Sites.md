@@ -1,9 +1,9 @@
-# Additional Sites for Audio Muting
 The following config may be used for sites not officially supported by Advanced Profanity Filter.
 
 ### How to use
 Copy the following code (or just specific sites) to your Custom Sites config box: Option page > Audio tab > Custom Sites (Advanced):
 
+### Additional Sites Config
 _Don't forget to hit the "Save" button underneath the box, and then refresh the page to apply the latest settings_
 ```json
 {
