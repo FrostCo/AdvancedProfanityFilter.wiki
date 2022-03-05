@@ -3,6 +3,7 @@ This page is to keep track of alternate configs that are sometimes needed for si
 ### How to use
 Copy the following code (or just specific sites) to your Custom Sites config box: Option page > Audio tab > Custom Sites (Advanced):
 
+### Alternate Configs
 _Don't forget to hit the "Save" button underneath the box, and then refresh the page to apply the latest settings_
 ```json
 {
