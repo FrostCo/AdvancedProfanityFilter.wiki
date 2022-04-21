@@ -16,6 +16,15 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
       "tagName": "DIV"
     }
   ],
+  "9anime.se": [
+    {
+      "className": "jw-text-track-container",
+      "mode": "element",
+      "note": "see rule stream.opencdn.co",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
   "cineb.net": [
     {
       "className": "jw-text-track-container",
