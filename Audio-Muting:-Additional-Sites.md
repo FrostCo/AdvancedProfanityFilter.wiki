@@ -7,15 +7,6 @@ Copy the following code (or just specific sites) to your Custom Sites config box
 _Don't forget to hit the "Save" button underneath the box, and then refresh the page to apply the latest settings_
 ```json
 {
-  "123movies.mom": [
-    {
-      "className": "jw-text-track-container",
-      "mode": "element",
-      "note": "see rule stream.opencdn.co",
-      "subtitleSelector": "div.jw-text-track-cue",
-      "tagName": "DIV"
-    }
-  ],
   "9anime.se": [
     {
       "className": "jw-text-track-container",
@@ -51,16 +42,6 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
       "tagName": "DIV"
     }
   ],
-  "stream.opencdn.co": [
-    {
-      "className": "jw-text-track-container",
-      "iframe": true,
-      "mode": "element",
-      "note": "123movies.mom",
-      "subtitleSelector": "div.jw-text-track-cue",
-      "tagName": "DIV"
-    }
-  ],
   "sflix.to": [
     {
       "className": "jw-text-track-container",
@@ -85,16 +66,6 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
       "tagName": "DIV"
     }
   ],
-  "vidcloud9.com": [
-    {
-      "className": "jw-text-track-container",
-      "iframe": true,
-      "mode": "element",
-      "note": "123movies.mom",
-      "subtitleSelector": "div.jw-text-track-cue",
-      "tagName": "DIV"
-    }
-  ],
   "vumoo.to": [
     {
       "className": "jw-text-track-container",
@@ -108,6 +79,106 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
       "className": "jw-text-track-container",
       "iframe": true,
       "mode": "element",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ]
+}
+```
+
+#### Site: 123movies.mom
+```json
+{
+  "123movies.mom": [
+    {
+      "className": "jw-text-track-container",
+      "mode": "element",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
+  "stream.opencdn.co": [
+    {
+      "className": "jw-text-track-container",
+      "iframe": true,
+      "mode": "element",
+      "note": "123movies.mom",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
+  "vidcloud9.com": [
+    {
+      "className": "jw-text-track-container",
+      "iframe": true,
+      "mode": "element",
+      "note": "123movies.mom",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ]
+}
+```
+
+#### Site: watchcurb.com
+```json
+{
+  "www.2embed.ru": [
+    {
+      "className": "jw-text-track-container",
+      "iframe": true,
+      "mode": "element",
+      "note": "watchcurb.com - Vidcloud",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
+  "megaxfer.ru": [
+    {
+      "className": "jw-text-track-container",
+      "iframe": true,
+      "mode": "element",
+      "note": "watchcurb.com - Hydrax",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
+  "mixdrop.co": [
+    {
+      "className": "jw-text-track-container",
+      "iframe": true,
+      "mode": "element",
+      "note": "watchcurb.com - MixDrop",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
+  "rabbitstream.net": [
+    {
+      "className": "jw-text-track-container",
+      "iframe": true,
+      "mode": "element",
+      "note": "watchcurb.com",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
+  "streamlare.com": [
+    {
+      "className": "jw-text-track-container",
+      "iframe": true,
+      "mode": "element",
+      "note": "watchcurb.com - Streamlare",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
+  "voe.sx": [
+    {
+      "className": "jw-text-track-container",
+      "iframe": true,
+      "mode": "element",
+      "note": "watchcurb.com - Voe",
       "subtitleSelector": "div.jw-text-track-cue",
       "tagName": "DIV"
     }
