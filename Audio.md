@@ -14,7 +14,7 @@ A quick way to do an initial test of a video is to identify an easy-to-find sect
 To see the supported sites, click on the "Supported Audio Sites" button in the Audio page. On the right-hand side of the popup you can see the config used for the supported sites. If you would like to adjust the config for a particular site, feel free to use that as a starting point and save your modifications to the Custom Audio Sites box.
 
 ### Custom Audio Sites (Advanced)
-Add support for other sites! Learn more [here](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Custom-Audio-Muting-Site#custom-audio-site-structure).
+Add support for other sites! Learn more [here](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Audio-Muting:-Adding-a-Custom-Site).
 
 ### Watch on TV
 The best way to use the filter on a TV is to connect a computer/laptop with the extension installed in a supported browser, and have the video play in the browser. Direct casting/air-playing is not supported due to limitations with the protocol.
