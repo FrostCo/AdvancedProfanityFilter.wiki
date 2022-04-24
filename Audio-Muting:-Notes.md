@@ -283,6 +283,34 @@ document.querySelector('div.webPlayerContainer div.f1iwgj00[dir="auto"]');
 }
 ```
 
+### Sling TV
+[watch.sling.com](https://watch.sling.com/)
+##### Example
+```html
+<div class="bmpui-container-wrapper">
+  <div id="bmpui-id-42" class="bmpui-subtitle-region-container bmpui-subtitle-position-default">
+    <div class="bmpui-container-wrapper">
+      <span id="bmpui-id-41" class="bmpui-ui-subtitle-label" style="left: 6.25%; top: 93.3333%; font-size: 79.7333px; letter-spacing: 65.7994px;">
+        and but we were trying to get
+      </span>
+    </div>
+  </div>
+</div>
+```
+##### Config
+```json
+{
+  "watch.sling.com": [
+    {
+      "className": "bmpui-subtitle-region-container",
+      "mode": "element",
+      "subtitleSelector": "DIV.bmpui-container-wrapper > SPAN.bmpui-ui-subtitle-label",
+      "tagName": "DIV"
+    }
+  ]
+}
+```
+
 ### Stan
 [play.stan.com.au](https://play.stan.com.au)
 ##### Example
