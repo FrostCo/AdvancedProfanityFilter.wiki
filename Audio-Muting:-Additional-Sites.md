@@ -185,3 +185,15 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
   ]
 }
 ```
+
+# Safari (iOS)
+```json
+{
+  "rapid-cloud.ru": {
+    "mode": "cue",
+    "note": "9anime.se (Issue #402)"
+    "videoCueSync": -0.4,
+    "videoCueLanguage": ""
+  }
+}
+```
