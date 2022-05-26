@@ -42,6 +42,16 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
       "tagName": "DIV"
     }
   ],
+  "rapid-cloud.ru": [
+    {
+      "className": "jw-text-track-container",
+      "iframe": true,
+      "mode": "element",
+      "note": "For zoro.to",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
   "sflix.to": [
     {
       "className": "jw-text-track-container",
