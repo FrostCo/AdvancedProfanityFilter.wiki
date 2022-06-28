@@ -130,6 +130,31 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 }
 ```
 
+#### Site: fmoviesgo.to
+```json
+{
+  "mzzcloud.life": [
+    {
+      "className": "jw-text-track-container",
+      "mode": "element",
+      "note": "fmoviesgo.to - UpCloud",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
+  "rabbitstream.net": [
+    {
+      "className": "jw-text-track-container",
+      "iframe": true,
+      "mode": "element",
+      "note": "fmoviesgo.to - Vidcloud",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ]
+}
+```
+
 #### Site: watchcurb.com
 ```json
 {
