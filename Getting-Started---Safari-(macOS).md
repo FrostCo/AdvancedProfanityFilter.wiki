@@ -1,4 +1,4 @@
-# Getting started
+# Installation
 1. Open the "App Store" and search for "Advanced Profanity Filter"
 2. Purchase/install the Advanced Profanity Filter app
   ![Install From Store](https://user-images.githubusercontent.com/1507205/191406449-1dce90ce-a597-4527-823d-78436c2b356c.png)
