@@ -10,13 +10,13 @@
   ![Screen Shot 2022-09-20 at 8 53 11 PM](https://user-images.githubusercontent.com/1507205/191406934-0cedaa30-5498-4eff-8e2d-5a2f3935b6a1.png)
 6. You can then click on "Preferences" to open the Advanced Profanity Filter Option's page
 
-# Audio muting (Options page > Audio tab)
+# Audio Muting (Options Page > Audio Tab)
 1. Enable "Mute audio muting on supported video sites"
   ![Audio Tab](https://user-images.githubusercontent.com/1507205/191407027-0d759f7b-58e9-428e-8288-e930e8ac3bd4.png)
 2. Click on the "Supported Sites Status" button to see a list of supported sites
 
 **IMPORTANT**: For the muting to work, you'll need to make sure that the video includes captions/subtitles and that they are on
 
-### Additional audio options
+### Additional Audio Options
 - Captions/Subtitles: Control which captions/subtitles will be visible (not supported on all sites)
 - Only mute audio: Disable the normal text filtering for the extension (useful if you only want to use for audio muting)
