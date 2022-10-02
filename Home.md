@@ -91,6 +91,10 @@ This tab allows you to adjust the filter's settings on specific domains.
 - **Normal: _(default)_** Filter all domains unless specifically disabled
 - **Minimal:** Only filter pages that are specifically enabled
 
+### Frame Mode:
+- **Filter all frames _(default)_**: Filter all frames, unless disabled for a specific domain
+- **Don't filter all frames**: Only filter frames when enabled for a specific domain
+
 ### Domains:
 Adjust the domain list for the currently selected mode. To match google.com and all its sub-domains, simply add `google.com`. If you want to just match Gmail, you can add `mail.google.com`.
 
