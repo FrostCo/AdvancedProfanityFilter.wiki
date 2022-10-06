@@ -185,7 +185,7 @@ _TIP: Before making batch changes it's recommended to save a backup, which you c
 # Popup
 The popup provides access to some quick details and settings:
 
-* **Audio Status** - Shows either "Watching for captions" or "Muting active" depending on the current tab's status. _(Only available on supported pages)_
+* **Audio Status** - Shows either "Watching for captions" or "Muting active" depending on the current tab's status. _(Only available on supported audio pages)_
 * **Domain Toggle** - Switch to turn the filter on/off for the current domain.
 * **Audio Muting Status** - Status line for pages which support audio muting.
 * **Advanced Mode** - Switch Advanced Mode on/off for the current domain.
