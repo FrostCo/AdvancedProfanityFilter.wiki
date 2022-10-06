@@ -40,10 +40,11 @@ The matching method will dictate how the filter matches words from the word list
 ### General Settings
 * **Use device theme**: Use the system's default theme (light/dark mode).
   * You can also choose your theme by clicking the sun/moon icon in the menu.
-* **Show number of filtered words**: Show a counter on the extension button with the number of filtered words on the current page.
-  * **Blue**: Normal mode
-  * **Red**: Advanced mode
-  * **Green**: Audio Muting mode (Shows even when no words have been filtered)
+* **Show number of filtered words**: Show a counter on the extension button with the number of filtered words on the current page. It also serves as a status for the current tab:
+  * 🟦 Blue: Normal mode _(only visible when there has been at least 1 word filtered on the current tab)_
+  * 🟥 Red: Advanced/Deep mode enabled
+  * 🟪 Purple: Audio supported on page, actively watching for supported captions/subtitles
+  * 🟩 Green: Audio supported on page, supported captions have been found
 * **Show summary of filtered words**: Show a summary of the words filtered on the current page.
 * **Show update notification**: Show a notification when the extension gets updated.
 
@@ -182,9 +183,11 @@ The "Remove words" feature, found under the stats table, allows the user to spec
 _TIP: Before making batch changes it's recommended to save a backup, which you can do from the prompt before confirming the action._
 
 # Popup
-The popup provides access to some quick settings:
+The popup provides access to some quick details and settings:
 
+* **Audio Status** - Shows either "Watching for captions" or "Muting active" depending on the current tab's status. _(Only available on supported pages)_
 * **Domain Toggle** - Switch to turn the filter on/off for the current domain.
+* **Audio Muting Status** - Status line for pages which support audio muting.
 * **Advanced Mode** - Switch Advanced Mode on/off for the current domain.
 * **Filter** - Change the filter mode. **This is a global setting and affects all pages.**
 * **Text Wordlist** - Change the active wordlist for text for the current domain (Only when wordlists are enabled)
@@ -201,4 +204,5 @@ The context-menu (right-click) menu also provides access to some quick settings:
 * **Toggle for tab** - Turn the filter on/off for the current tab (any domain)
 * **Toggle for domain** - Turn the filter on/off for the current domain
 * **Toggle advanced for domain** - Switch the Advanced Mode on/off for the current domain
+* **Toggle frames for domain** - Switch filtering frames on/off for the current domain
 * **Options** - Open the options page
