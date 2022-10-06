@@ -142,6 +142,7 @@ _Note: If the "Show number of filtered words" option is enabled, the badge will 
 * **Only mute audio** - This will disable the text filter, and only perform filtering/muting on supported video sites.
 This mode will disable the text filter everywhere, and only mute audio (and filter subtitles) on supported sites.
 * **Require subtitles to be showing** - This setting is only for sites using the "cue" mode, and will only filter when subtitles are set to "showing" for the current video. If enabled, this typically means there is a manual step involved in turning on the subtitles (varies by site) to enable audio muting through the filter.
+* **Mute pre-censored captions on YouTube** - YouTube sometimes pre-censors profanity in auto-generated captions and replaces them with `[ _ ]`. When enabled, this option will attempt to mute those words. _(The default on)_
 * **YouTube Minimum Muting** - Set a minimum amount of time (in seconds) that the filter will mute matched words in a YouTube video using auto-generated subtitles. _(The default is 0)_
 * **Custom Sites** - Add support for [Custom Audio Muting Sites](https://github.com/richardfrost/AdvancedProfanityFilter/wiki/Audio#custom-audio-sites-advanced).
 
