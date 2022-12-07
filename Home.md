@@ -74,7 +74,7 @@ The bulk editor lets you see all your words and their options in a table format,
 # Lists
 
 ### Allowlist
-The Word Allowlist provides a mechanism to list words/phrases that should NOT be filtered. Allowlist entries can be case sensitive (case matters). For example, if you added the word "dog" to the filter, but don't want "Dog" (capitalized) to be filtered, you could add "Dog" as a case-sensitive allowlisted word and it will no longer be filtered.
+The Word Allowlist provides a mechanism to list words/phrases that should NOT be filtered. Allowlist entries can be case sensitive (case matters). For example, if you added the word "dog" to the filter, but don't want "Dog" (capitalized) to be filtered, you could add "Dog" to the case-sensitive allowlist and it will no longer be filtered.
 
 ### Wordlists
 Wordlists allow you to create collections of words for specific purposes. For instance, you could have a "Parent" list, where some words are not filtered, or you could create a "Muting" list which is used for audio muting. Another example could be a wordlist that excludes (or includes) religious references. Wordlists could even be used for different languages (English, Spanish, etc) if you don't want to mix them.
