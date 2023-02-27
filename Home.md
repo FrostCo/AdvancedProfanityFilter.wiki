@@ -1,11 +1,11 @@
 Welcome to Advanced Profanity Filter (APF), a profanity filter built for [Chrome](https://chrome.google.com/webstore/detail/advanced-profanity-filter/piajkpdbaniagacofgklljacgjhefjeh), [Firefox](https://addons.mozilla.org/firefox/addon/advanced_profanity_filter), [Safari](https://apps.apple.com/app/advanced-profanity-filter/id1593810102), [Edge](https://microsoftedge.microsoft.com/addons/detail/lhnbdlbhcokmgpjenkjolnhdnkphnkam), and [Opera](https://addons.opera.com/en/extensions/details/advanced-profanity-filter/).
 
-# Settings
+# ⚙️ Settings
 
-### Filter Settings
+### 🧹 Filter Settings
 There are three modes for the filter to operate in, each with different sub-settings to fine-tune your experience.
 
-#### Censor Mode
+#### 🫧 Censor Mode
 In Censor mode, actions are taken to hide offensive words through masking them in some fashion. Here is a run down of options and an explanation of each.
 
 * **Preserve First Letter** - This option will preserve the first letter of a word/phrase, but mask the other letters with a chosen placeholder (Default: `*`)
@@ -13,7 +13,7 @@ In Censor mode, actions are taken to hide offensive words through masking them i
 * **Censor Character** - Set the character to mask letters with. (Default: `*`)
 * **Fixed Length** - Set a fixed length for words masked by the filter. If No fixed length is selected, the word will be the original length. This may help to make it difficult to guess what the word was (Default: `No fixed length`)
 
-#### Substitution Mode
+#### 🧼 Substitution Mode
 In Substitution mode, offensive words are replaced by a less offensive synonym. In this mode most of the configuration you do will be in the "Words" tab, where you can fine-tune your list of words/phrases and what you would like to replace them with.
 
 * **Preserve case** - Preserve the original case of the filtered word. (Default: `Enabled`).
@@ -21,13 +21,13 @@ In Substitution mode, offensive words are replaced by a less offensive synonym. 
 * **Default Substitution** - This will be used as the substitution for words that don't have a set substitution.
     - __TIP__: If you would like to cycle through multiple substitution words randomly separate them with `;;`.
 
-#### Remove Mode
+#### 🔥 Remove Mode
 When selected, the offensive word will simply be removed completely from the page, with no indicator that it was ever there. Note that this can sometimes lead to strange sentences.
 
-#### Off Mode
+#### ❌ Off Mode
 This mode disables filtering and is useful for detecting words without modifying the page. You can see the list of matching words found in the extension popup. The summary will list each found word once per page. Stats will not be captured, because words aren't being filtered. This essentially results in the filter "being disabled" and applies to every domain. If you want filtering to resume, please choose one of the above mentioned filter modes.
 
-### Global Matching Method
+### 📦 Global Matching Method
 The matching method will dictate how the filter matches words from the word list. By default, the `Partial Match` mode is selected. _All matching methods are case-insensitive_.
 
 * **Exact Match** - Requires a full match, which means it only matches words as defined in the word list.  
@@ -38,7 +38,7 @@ The matching method will dictate how the filter matches words from the word list
   * Exact: `\bword\b`
   * Partial: `word`
 
-### General Settings
+### 🔧 General Settings
 * **Use device theme**: Use the system's default theme (light/dark mode).
   * You can also choose your theme by clicking the sun/moon icon in the menu.
 * **Show number of filtered words**: Show a counter on the extension button with the number of filtered words on the current page. It also serves as a status for the current tab:
@@ -49,12 +49,12 @@ The matching method will dictate how the filter matches words from the word list
 * **Show summary of filtered words**: Show a summary of the words filtered on the current page.
 * **Show update notification**: Show a notification when the extension gets updated.
 
-### Default Settings (for new word/phrases)
+### 📌 Default Settings (for new word/phrases)
 * **Match repeated characters** - This option will match repeated characters in words. They must still appear in the same order. This should be managed per-word to help avoid false-positives.
 * **Match separators** - Control the default setting used with new words for matching separators (`'-', '_' & ' '`). When enabled, words/phrases that contain those characters inside them will still be filtered. This should be managed per-word to help avoid false-positives.
 * **Match Method** - When new words are added they will automatically be assigned this match method.
 
-# Words
+# 🗒️ Words
 The words tab allows you to perform several actions (Some options are unavailable based on other settings):
 
 * Add new words/phrases.
@@ -70,15 +70,15 @@ The words tab allows you to perform several actions (Some options are unavailabl
 
 _Note: The `Filter` checkbox next to the words dropdown controls whether the dropdown list should be filtered._
 
-### Bulk Editor
+### 🏋️ Bulk Editor
 The bulk editor lets you see all your words and their options in a table format, and make multiple changes at once. This is also the easiest way to assign words to wordlists. In this view you can remove words, add words, or adjust the options for words. If you have several words you would like to add to the Filter, there is a box in the bottom-left corner that you can put one word/phrase per line to import. Once you have made your desired modifications, click the save button. A prompt will appear asking to confirm the action. When you click OK, all of words will be replaced with what is in the bulk editor. Because this is a big operation, the prompt also includes a "Backup" button, which will create a backup of your settings before any changes are made. Its recommended to have a backup, just in case. Once you have confirmed that everything looks right, and you're happy with the changes feel free to delete the backup file.
 
-# Lists
+# 🗒️ Lists
 
-### Allowlist
+### ✅ Allowlist
 The Word Allowlist provides a mechanism to list words/phrases that should NOT be filtered. Allowlist entries can be case sensitive (case matters). For example, if you added the word "dog" to the filter, but don't want "Dog" (capitalized) to be filtered, you could add "Dog" to the case-sensitive allowlist and it will no longer be filtered.
 
-### Wordlists
+### 📃 Wordlists
 Wordlists allow you to create collections of words for specific purposes. For instance, you could have a "Parent" list, where some words are not filtered, or you could create a "Muting" list which is used for audio muting. Another example could be a wordlist that excludes (or includes) religious references. Wordlists could even be used for different languages (English, Spanish, etc) if you don't want to mix them.
 
 On this page, you can rename wordlists and set which wordlist should be used for text and audio muting by default. You can set which wordlists are used per-domain by using the Popup window while visiting the desired page, or by going to the Domain tab in the options page.
@@ -87,25 +87,25 @@ The fastest way to adjust which words are included in a wordlist is by using the
 
 _Currently only 6 wordlists are supported._
 
-# Domains
+# 🌎 Domains
 This tab allows you to adjust the filter's settings on specific domains.
 
-### Domain Mode:
+### 🎯 Domain Mode:
 - **Normal: _(default)_** Filter all domains unless specifically disabled
 - **Minimal:** Only filter pages that are specifically enabled
 
-### Frame Mode:
+### 🪟 Frame Mode:
 - **Filter all frames _(default)_**: Filter all frames, unless disabled for a specific domain
 - **Don't filter all frames**: Only filter frames when enabled for a specific domain
 
-### Domains:
+### 🌐 Domains:
 Adjust the domain list for the currently selected mode. To match google.com and all its sub-domains, simply add `google.com`. If you want to just match Gmail, you can add `mail.google.com`.
 
 When browsing a web page, you can also toggle the filter for the current domain from the context (right-click) menu, or using the extension's Popup menu.
 
 _Note: Do not include the protocol (ex. `http://`), or anything after the domain name._
 
-### Advanced Mode:
+### 🧪 Advanced Mode:
 _**WARNING**: This mode will result in lower performance._
 
 Handle matching text that is split between multiple elements on the page. This is not usually necessary.
@@ -117,17 +117,17 @@ _Example:_
 
 On the page, this would look like: "some text to filter", but the extension (without advanced mode) would see `some text to fil`, and `ter`. If you were trying to filter the word `text`, it would work as expected (because "text" isn't split across elements). If you were trying to filter the word `filter`, it would fail without Advanced mode being turned on, because it doesn't match on `some text to fil`, or `ter`. This is not a common practice, and is only needed in a very small number of websites.
 
-### Deep Mode:
+### 🔬 Deep Mode:
 _**WARNING**: This mode will result in lower performance._
 
 Filter additional elements on the page that are usually not processed. If you notice that words are not being filtered and Advanced mode doesn't work, try this mode. Deep mode can be especially helpful on pages that heavily utilize the Web Components/Shadow DOM.
 
-### Wordlists
+### 🗒️ Wordlists
 Adjust which wordlist should be used for text and audio muting on the selected domain.
 
 _Tip: You can choose `Default`, which will set it to the default set in the Lists page._
 
-# Audio
+# 🔇 Audio
 Mute audio during video playback when a filtered word is detected in the subtitles/captions (which must be enabled) on a supported site. The effectiveness of this feature is completely dependent on the quality and timing of the subtitles accompanying the video. For more information, please see the [Audio wiki](https://github.com/FrostCo/AdvancedProfanityFilter/wiki/Audio).
 
 _Note: If the "Show number of filtered words" option is enabled, the badge will be green when audio muting is enabled on a supported site._
@@ -149,7 +149,7 @@ This mode will disable the text filter everywhere, and only mute audio (and filt
 * **YouTube Minimum Muting** - Set a minimum amount of time (in seconds) that the filter will mute matched words in a YouTube video using auto-generated subtitles. _(The default is 0)_
 * **Custom Sites** - Add support for [Custom Audio Muting Sites](https://github.com/FrostCo/AdvancedProfanityFilter/wiki/Audio#custom-audio-sites-advanced).
 
-# Bookmarklet
+# 🔖 Bookmarklet
 When you can't install the extension but would still like to filter a webpage, your best option is to use the Advanced Profanity Filter (APF) Bookmarklet.
 
 **Pros:**
@@ -162,22 +162,22 @@ When you can't install the extension but would still like to filter a webpage, y
 - No UI to modify settings
 - No auto-updating
 
-### Creating a Bookmarklet
+### 🔨 Creating a Bookmarklet
 1. Navigate to the Advanced Profanity Filter Option page and open the "Bookmarklet" tab
 2. Choose whether you'd like to use your configuration, or APF defaults
 3. Save the APF Bookmarklet to your browser (Found at the bottom of the Bookmarklet's option tab, named **APF**). This can be done by dragging it to your browser's Bookmark bar or by right-clicking and copying the link destination and saving that to a bookmark.
     * If you have browser bookmark syncing enabled this may copy to your desired device/browser automatically.
     * Alternatively, you can copy the bookmarklet link and add it to your desired device/browser as a bookmark. If you don't know how to do that check the documentation for your browser.
 
-#### Updating your Bookmarklet
+#### 🛠️ Updating your Bookmarklet
 Your bookmarklet will not automatically update or stay in sync with your settings. So, if you add a new word to filter or some other change, you may want to revisit the previous steps and replace your bookmarklet. Your bookmarklet will also not get code updates, so you may want to periodically update it, or just update it if you run into trouble.
 
-### Usage
+### ℹ️ Usage
 - **Android Google Chrome Mobile:** To activate the APF Bookmarklet filter you will need to browse to the desired page and then from the Omnibox (address bar) start typing your bookmark's name (example: `APF`) and then select it. Using the bookmark manager on Chrome Mobile doesn't allow bookmarklets to run.
 - **iOS Safari (iPod/iPhone/iPad):** To activate the APF Bookmarklet filter, browse to the desired page, open your Bookmarks and then tap on the bookmarklet.
 - **Other:** This varies between browsers and devices, but typically you can just select/activate it by tapping/clicking on it. Search for "Bookmarklets on device/browser name" for more information on your particular case.
 
-# Config
+# 🗃️ Config
 This tab allows you to control your configuration for the filter.
 
 * **Export** - Export your current settings. Useful if you want to backup your settings or share them with others. 
@@ -186,30 +186,30 @@ This tab allows you to control your configuration for the filter.
 
 _NOTE: Importing or Restoring defaults will export your current config, just in case you forgot to. You will need to copy and save it elsewhere if you want it._
 
-### Storage
+### 🗄️ Storage
 By default, the filter will try to sync your settings between devices using the browser's syncing functionality. There are limits on how much can be synced though. If you run into those limits you can turn off the syncing of large settings (such as words, and domain options). When this option is disabled, these settings will only be available to the current device. You can still export and import your settings if you'd like to as a manual way to "share" settings between devices.
 
-### Logging Level
+### 📢 Logging Level
 This setting allows you to adjust the level of logging to the console. Under normal use this shouldn't need to be adjusted at all and can be ignored. When set to "Error", only errors will be logged, and when set to "Warn", both warnings and errors will be logged. To get all the logs, set it to "Debug", but that should only be used temporarily, usually when directed by the developer. The "Info" and "Debug" logging levels can be helpful when troubleshooting an issue, but for regular use should be set to either "Warn" or "Error".
 
-### Password
+### 🔒 Password
 At the bottom of the page there is a prompt for you to set a password to protect the Options and Pop-up pages. This may be useful to keep others from modifying your settings for the extension. This does not prevent a user from disabling or removing the extension. This is not a secure mechanism. Your password is stored in plain-text, so do not reuse an established password.
 
 * To set a password: Enter the desired password in the box and click `Set`. You will now be prompted for the password when opening the Options page.
 * To remove a password: Leave the password box blank and click `Remove`.
 * If you forget your password, please contact me for information on how to recover it.
 
-# Test
+# ⚗️ Test
 Here you can write/paste text into the test area and see the filtered output in real time. This provides a way to test new changes without having to leave settings.
 
-# Stats
+# 🔢 Stats
 View filtering statistics such as how many words have been filtered, and how many times audio has been muted while watching a video. You can also disable gathering statistics on this page, or choose to reset them. Statistics are only stored locally (they never leave your device), and are not included in a configuration backup.
 
 The "Remove words" feature, found under the stats table, allows the user to specify a threshold for removing words that don't get filtered often. To use the feature, provide a number and all words that have been filtered less than that number can be removed. This can be helpful to help clear words from your wordlist that may not be necessary.
 
 _TIP: Before making batch changes it's recommended to save a backup, which you can do from the prompt before confirming the action._
 
-# Popup
+# 🎈 Popup
 The popup provides access to some quick details and settings:
 
 * **Audio Status** - Shows either "Watching for captions" or "Muting active" depending on the current tab's status. _(Only available on supported audio pages)_
@@ -223,7 +223,7 @@ The popup provides access to some quick details and settings:
 
 In addition to the above, there are links to the Options page and support pages.
 
-# Context Menu
+# 📃 Context Menu
 The context-menu (right-click) menu also provides access to some quick settings:
 
 * **Add selection to filter** - Adds the current selection to the filter and refreshes the page (useful when you come across a word you would like to add to the filter) _(Only available when text is selected)_
