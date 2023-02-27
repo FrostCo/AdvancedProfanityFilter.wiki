@@ -90,22 +90,22 @@ _Currently only 6 wordlists are supported._
 # 🌎 Domains
 This tab allows you to adjust the filter's settings on specific domains.
 
-### 🎯 Domain Mode:
+### 🎯 Domain Mode
 - **Normal: _(default)_** Filter all domains unless specifically disabled
 - **Minimal:** Only filter pages that are specifically enabled
 
-### 🪟 Frame Mode:
+### 🪟 Frame Mode
 - **Filter all frames _(default)_**: Filter all frames, unless disabled for a specific domain
 - **Don't filter all frames**: Only filter frames when enabled for a specific domain
 
-### 🌐 Domains:
+### 🌐 Domains
 Adjust the domain list for the currently selected mode. To match google.com and all its sub-domains, simply add `google.com`. If you want to just match Gmail, you can add `mail.google.com`.
 
 When browsing a web page, you can also toggle the filter for the current domain from the context (right-click) menu, or using the extension's Popup menu.
 
 _Note: Do not include the protocol (ex. `http://`), or anything after the domain name._
 
-### 🧪 Advanced Mode:
+### 🧪 Advanced Mode
 _**WARNING**: This mode will result in lower performance._
 
 Handle matching text that is split between multiple elements on the page. This is not usually necessary.
@@ -117,7 +117,7 @@ _Example:_
 
 On the page, this would look like: "some text to filter", but the extension (without advanced mode) would see `some text to fil`, and `ter`. If you were trying to filter the word `text`, it would work as expected (because "text" isn't split across elements). If you were trying to filter the word `filter`, it would fail without Advanced mode being turned on, because it doesn't match on `some text to fil`, or `ter`. This is not a common practice, and is only needed in a very small number of websites.
 
-### 🔬 Deep Mode:
+### 🔬 Deep Mode
 _**WARNING**: This mode will result in lower performance._
 
 Filter additional elements on the page that are usually not processed. If you notice that words are not being filtered and Advanced mode doesn't work, try this mode. Deep mode can be especially helpful on pages that heavily utilize the Web Components/Shadow DOM.
