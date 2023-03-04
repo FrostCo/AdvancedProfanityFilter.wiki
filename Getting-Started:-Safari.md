@@ -32,8 +32,8 @@
 5. **Recommended** In the permissions section, click "Always Allow on Every Website..."
 6. Congratulations, its all setup and ready to use!
 
-## 🔇Audio Muting (Options Page > Audio Tab)
-1. Enable "Mute audio muting on supported video sites"
+## 🔇Audio Muting
+1. Enable "Mute audio muting on supported video sites" (Options Page > Audio Tab)
 2. Click on the "Supported Sites Status" button to see a list of supported sites
 
 **IMPORTANT**: For the muting to work, you'll need to make sure that the video includes captions/subtitles and that they are on
