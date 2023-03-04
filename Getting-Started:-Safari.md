@@ -1,4 +1,5 @@
-# Installation
+# 💻 macOS
+##  Setup
 1. Open the "App Store" and search for "Advanced Profanity Filter"
 2. Purchase/install the Advanced Profanity Filter app
   ![Install From Store](https://user-images.githubusercontent.com/1507205/191406449-1dce90ce-a597-4527-823d-78436c2b356c.png)
@@ -10,7 +11,7 @@
   ![Screen Shot 2022-09-20 at 8 53 11 PM](https://user-images.githubusercontent.com/1507205/191406934-0cedaa30-5498-4eff-8e2d-5a2f3935b6a1.png)
 6. You can then click on "Preferences" to open the Advanced Profanity Filter Option's page
 
-# Audio Muting (Options Page > Audio Tab)
+## 🔇Audio Muting (Options Page > Audio Tab)
 1. Enable "Mute audio muting on supported video sites"
   ![Audio Tab](https://user-images.githubusercontent.com/1507205/191407027-0d759f7b-58e9-428e-8288-e930e8ac3bd4.png)
 2. Click on the "Supported Sites Status" button to see a list of supported sites
