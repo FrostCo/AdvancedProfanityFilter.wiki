@@ -9,7 +9,7 @@
 5. **Recommended** In the permissions section, click "Always Allow on Every Website..."
   ![Allow on Every Website](https://user-images.githubusercontent.com/1507205/191406819-3fc40173-9ccb-4e21-8fd3-a3336f88b697.png)
   ![Screen Shot 2022-09-20 at 8 53 11 PM](https://user-images.githubusercontent.com/1507205/191406934-0cedaa30-5498-4eff-8e2d-5a2f3935b6a1.png)
-6. Congratulations, its all setup and ready to use!
+6. Congratulations, its all setup and ready to use! If you'd like to learn more about the app [start here](https://github.com/FrostCo/AdvancedProfanityFilter/wiki).
 
 ## 🔇Audio Muting
 1. Enable "Mute audio muting on supported video sites" (Options Page > Audio Tab)
@@ -30,7 +30,7 @@
 4. Find "Advanced Profanity Filter" in the list and select it, then turn it on
 5. **Recommended** In the "Permissions" section, choose "Always Allow on Every Website..."
   ![iPhone Extension Settings](https://user-images.githubusercontent.com/1507205/224249856-a6e00698-ab18-4982-9fc6-917f7082b814.png)
-6. Congratulations, its all setup and ready to use!
+6. Congratulations, its all setup and ready to use! If you'd like to learn more about the app [start here](https://github.com/FrostCo/AdvancedProfanityFilter/wiki).
 
 ## 🔇Audio Muting
 1. Enable "Mute audio muting on supported video sites" (Options Page > Audio Tab)
