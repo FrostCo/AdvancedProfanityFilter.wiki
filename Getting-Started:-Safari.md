@@ -1,6 +1,6 @@
 # 💻 macOS
 ## 🔧 Setup
-1. Open the "App Store" and search for "Advanced Profanity Filter"
+1. Open the "App Store" and search for `Advanced Profanity Filter`
 2. Purchase/install the Advanced Profanity Filter app
   ![Install From Store](https://user-images.githubusercontent.com/1507205/191406449-1dce90ce-a597-4527-823d-78436c2b356c.png)
 3. Open the Advanced Profanity Filter app (Using Finder, Launch Pad, etc.)
@@ -24,12 +24,12 @@
 
 # 📱 iOS (iPhone/iPad)
 ## 🔧 Setup
-1. Open the "App Store" and search for "Advanced Profanity Filter"
+1. Open the "App Store" and search for `Advanced Profanity Filter`
 2. Purchase/install the Advanced Profanity Filter app
-3. Open the Advanced Profanity Filter app
-
-4. Click the button that says "Quit and Open Safari Extensions Preferences..." and make sure its enabled
-5. **Recommended** In the permissions section, click "Always Allow on Every Website..."
+3. Open up the "Settings" App and select "Safari" > "Extensions"
+4. Find "Advanced Profanity Filter" in the list and select it, then turn it on
+5. **Recommended** In the "Permissions" section, choose "Always Allow on Every Website..."
+  ![iPhone Extension Settings](https://user-images.githubusercontent.com/1507205/224249856-a6e00698-ab18-4982-9fc6-917f7082b814.png)
 6. Congratulations, its all setup and ready to use!
 
 ## 🔇Audio Muting
