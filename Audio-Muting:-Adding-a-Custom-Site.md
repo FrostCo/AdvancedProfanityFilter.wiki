@@ -35,21 +35,20 @@ _These instructions were tested with Google Chrome. You may need to alter these 
 # 2. Element/Text Mode
 1. Click on the "Sources" tab in the Developer Tools. On the left panel click on "Content scripts" (You might have to click on the ">>" menu to see it), then expand "Advanced Profanity Filter" and then click on `webFilter.js`.
 
-![DevTools - Content Script Sources](https://user-images.githubusercontent.com/1507205/62095992-6218ff80-b23f-11e9-8f4e-ea3bd743b7da.PNG)
+    ![DevTools - Content Script Sources](https://user-images.githubusercontent.com/1507205/228120445-054c514c-441c-42c3-bbdf-efac37f23965.png)
 
-2. Search (CTRL+F) for this function defintion `checkMutationForProfanity`, or specifically this line:
-    * ```checkMutationForProfanity(mutation) {```
-3. **Right click** on the line number (left side of the pane) and select `Add conditional breakpoint` immediately below the check for forbidden nodes :
-    * ```if (!_page.default.isForbiddenNode(node)) {```
+2. Search (CTRL+F) for this function defintion `processAddedNode(e)`, or specifically this line:
+    * ```processAddedNode(e) {```
+3. **Right click** on the line (left side of the pane) and select `Add conditional breakpoint`
     * _Note: If you left click it will instantly add the breakpoint. You can then right-click it and select edit to add the condition._
 4. Use the following condition but replace `'word'` with a visible word in the subtitle (keep the single quotes!):
   * ```js
-    node.textContent.toLowerCase().includes('word');
+    e.textContent.toLowerCase().includes('word');
     ```
-![DevTools - Conditional Breakpoint](https://user-images.githubusercontent.com/1507205/62095994-65ac8680-b23f-11e9-9582-8a7af69ff7d1.PNG)
+    ![DevTools - Conditional Breakpoint](https://user-images.githubusercontent.com/1507205/228120661-be732d76-25ba-44c9-8a0e-9818151f4ae8.png)
 
-5. You will then need to put the video back a few seconds (before the subtitle in question is visible), and the let it play. When the breakpoint is hit, type `node` and press enter in the JavaScript console, and then right click on the element and select "Copy element" (or expand it and take a screenshot).
-![DevTools - Element Output](https://user-images.githubusercontent.com/1507205/62096035-8d035380-b23f-11e9-8343-782e9f94d857.PNG)
+5. You will then need to put the video back a few seconds (before the subtitle in question is visible), and the let it play. When the breakpoint is hit, type `e` and press enter in the JavaScript console, and then right click on the element and select "Copy element" (or expand it and take a screenshot).
+    ![DevTools - Element Output](https://user-images.githubusercontent.com/1507205/228121456-e47b7bf5-2e7f-4043-a1ba-bbe6e7cb68d6.png)
 
 6. If the node element is just `#text`, then you will need to find its closest parent element that can be targeted, and then use the [Text-Only mode](#text-only-mode), something like this:
 ```json
