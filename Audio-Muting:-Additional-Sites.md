@@ -155,6 +155,39 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 }
 ```
 
+#### Site: hdtoday.cc
+```json
+{
+  "dokicloud.one": [
+    {
+      "className": "jw-text-track-container",
+      "mode": "element",
+      "note": "hdtoday.cc - UpCloud",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
+  "mixdrop.co": [
+    {
+      "mode": "element",
+      "note": "hdtoday.cc - MixDrop",
+      "subtitleSelector": "div.vjs-text-track-cue > div",
+      "tagName": "DIV"
+    }
+  ],
+  "rabbitstream.net": [
+    {
+      "className": "jw-text-track-container",
+      "iframe": true,
+      "mode": "element",
+      "note": "hdtoday.cc - Vidcloud",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ]
+}
+```
+
 #### Site: losmovies.ru
 ```json
 {
