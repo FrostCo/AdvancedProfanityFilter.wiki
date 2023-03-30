@@ -155,7 +155,7 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 }
 ```
 
-#### Site: hdtoday.cc
+#### Site: hdtoday.cc,myflixer.pw
 ```json
 {
   "dokicloud.one": [
