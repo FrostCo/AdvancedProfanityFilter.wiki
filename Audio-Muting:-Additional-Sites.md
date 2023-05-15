@@ -297,6 +297,7 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
   ]
 }
 ```
+
 ### Site: primewire.id
 ```json
 {
@@ -351,6 +352,30 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 }
 ```
 
+#### Site: solarmovies.pe
+```json
+{
+  "rabbitstream.net": [
+    {
+      "className": "jw-text-track-container",
+      "iframe": true,
+      "mode": "element",
+      "note": "solarmovie.pe - Vidcloud",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
+  "dokicloud.one": [
+    {
+      "className": "jw-text-track-container",
+      "mode": "element",
+      "note": "solarmovie.pe - UpCloud",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ]
+}
+```
 
 #### Site: watchcurb.com
 ```json
