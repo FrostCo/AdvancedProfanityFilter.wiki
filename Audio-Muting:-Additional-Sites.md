@@ -130,6 +130,31 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 }
 ```
 
+#### Site: bflix.gg
+```json
+{
+  "rabbitstream.net": [
+    {
+      "className": "jw-text-track-container",
+      "iframe": true,
+      "mode": "element",
+      "note": "bflix.gg - Vidcloud",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
+  "dokicloud.one": [
+    {
+      "className": "jw-text-track-container",
+      "mode": "element",
+      "note": "bflix.gg - UpCloud",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ]
+}
+```
+
 #### Site: fmoviesgo.to
 ```json
 {
