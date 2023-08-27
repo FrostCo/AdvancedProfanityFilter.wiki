@@ -155,6 +155,39 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 }
 ```
 
+#### Site: fmovies.to
+```json
+{
+  "filemoon.sx": [
+    {
+      "className": "jw-text-track-container",
+      "mode": "element",
+      "note": "fmovies.to - Filemoon",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
+  "mcloud.to": [
+    {
+      "className": "jw-text-track-container",
+      "mode": "element",
+      "note": "fmovies.to - MyStream",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
+  "vidstream.pro": [
+    {
+      "className": "jw-text-track-container",
+      "mode": "element",
+      "note": "fmovies.to - Vidstream",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ]
+}
+```
+
 #### Site: fmoviesgo.to
 ```json
 {
