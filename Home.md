@@ -187,6 +187,9 @@ This tab allows you to control your configuration for the filter.
 
 _NOTE: Importing or Restoring defaults will export your current config, just in case you forgot to. You will need to copy and save it elsewhere if you want it._
 
+### 📝 Inline editor
+The inline editor allows you to view your config in its plain-text JSON format. This includes all your settings, including the list of the words you are filtering. When selected/open, this config does not update to reflect any changes made in other areas of the extension's Options pages. To get the current config if you opened it and then made changes, simply un-check the "Inline editor" and then select it again. As the name implies, you can also edit your config directly here, or paste a previously saved config. Just remember it needs to be valid JSON to be saved. Editing configuration directly is a more advanced feature and most people won't need to do it. To import (overwrite) your config with the inline editor, simply click the "Import" button. Before the import, you'll be reminded to take a backup of your current config just in case.
+
 ### 🗄️ Storage
 By default, the filter will try to sync your settings between devices using the browser's syncing functionality. There are limits on how much can be synced though. If you run into those limits you can turn off the syncing of large settings (such as words, and domain options). When this option is disabled, these settings will only be available to the current device. You can still export and import your settings if you'd like to as a manual way to "share" settings between devices.
 
