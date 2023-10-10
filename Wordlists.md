@@ -10,4 +10,4 @@
 4. If you'd like to choose a specific wordlist to use for a site, follow these steps:
     1. Go to the desired site and click on the extension icon to open up the popup menu
     2. Choose the Audio wordlist to activate (it will be remembered for that site)
-    2. ![Popup audio wordlist](https://github.com/FrostCo/AdvancedProfanityFilter/assets/1507205/e52b132d-dd61-4cd1-b2f6-4cc9c95129fb)
+    - ![Popup audio wordlist](https://github.com/FrostCo/AdvancedProfanityFilter/assets/1507205/e52b132d-dd61-4cd1-b2f6-4cc9c95129fb)
