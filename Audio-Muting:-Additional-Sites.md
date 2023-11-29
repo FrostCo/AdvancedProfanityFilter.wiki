@@ -130,6 +130,32 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 }
 ```
 
+#### Site: animesuge.to
+```json
+{
+  "mcloud.bz": [
+    {
+      "className": "jw-text-track-container",
+      "iframe": true,
+      "mode": "element",
+      "note": "animesuge.to - MyCloud",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
+  "vidplay.lol": [
+    {
+      "className": "jw-text-track-container",
+      "iframe": true,
+      "mode": "element",
+      "note": "animesuge.to - Vidplay",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ]
+}
+```
+
 #### Site: bflix.gg
 ```json
 {
@@ -155,7 +181,26 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 }
 ```
 
+#### Site: flixhd.cc
+```json
+{
+  "rabbitstream.net": [
+    {
+      "className": "jw-text-track-container",
+      "iframe": true,
+      "mode": "element",
+      "note": "flixhd.cc - UpCloud & VidCloud",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ]
+}
+```
+
 #### Site: fmovies.to
+- https://fmovies.to/movie/the-flash2-mjkwv/1-1 (Vidstream, MyCloud)
+- https://fmovies.to/tv/who-is-erin-carter-30j26/1-1 (Filemoon)
+
 ```json
 {
   "filemoon.sx": [
