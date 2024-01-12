@@ -198,11 +198,30 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 ```
 
 #### Site: fmovies.to
+#### Site: fmoviesz.to
 - https://fmovies.to/movie/the-flash2-mjkwv/1-1 (Vidstream, MyCloud)
 - https://fmovies.to/tv/who-is-erin-carter-30j26/1-1 (Filemoon)
 
 ```json
 {
+  "fmovies.to": [
+    {
+      "className": "jw-text-track-container",
+      "mode": "element",
+      "note": "fmovies.to",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
+  "fmoviesz.to": [
+    {
+      "className": "jw-text-track-container",
+      "mode": "element",
+      "note": "fmoviesz.to",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
   "filemoon.sx": [
     {
       "className": "jw-text-track-container",
@@ -212,7 +231,16 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
       "tagName": "DIV"
     }
   ],
-  "mcloud.to": [
+  "mycloud.bz": [
+    {
+      "className": "jw-text-track-container",
+      "mode": "element",
+      "note": "fmovies.to - MyCloud",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
+  "mycloud.to": [
     {
       "className": "jw-text-track-container",
       "mode": "element",
