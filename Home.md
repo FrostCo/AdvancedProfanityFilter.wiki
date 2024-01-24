@@ -27,17 +27,6 @@ When selected, the offensive word will simply be removed completely from the pag
 #### ❌ Off Mode
 This mode disables filtering and is useful for detecting words without modifying the page. You can see the list of matching words found in the extension popup. The summary will list each found word once per page. Stats will not be captured, because words aren't being filtered. This essentially results in the filter "being disabled" and applies to every domain. If you want filtering to resume, please choose one of the above mentioned filter modes.
 
-### 📦 Global Matching Method
-The matching method will dictate how the filter matches words from the word list. By default, the `Partial Match` mode is selected. _All matching methods are case-insensitive_.
-
-* **Exact Match** - Requires a full match, which means it only matches words as defined in the word list.  
-* **Partial Match** - Will match part of a word, so if a word defined in the list is part of a word, it will be filtered.
-* **Whole Match** - Like the partial match, except this mode will apply to the entire word, not just the part of the word that matches.
-* **Per-Word Match** - This allows you to specify one of the above match methods for each word, which gives you a lot more power to customize the filter for your needs.
-* **Regex (Regular Expression) Match** - This is an advanced method that only can be applied per word. It is a blank slate for creating a regular expression and will not be auto-escaped like the other methods. All entries will be `gi`. Here are examples of how to re-create a the exact and partial match methods for the word `word`:
-  * Exact: `\bword\b`
-  * Partial: `word`
-
 ### 🔧 General Settings
 * **Use device theme**: Use the system's default theme (light/dark mode).
   * You can also choose your theme by clicking the sun/moon icon in the menu.
@@ -52,7 +41,7 @@ The matching method will dictate how the filter matches words from the word list
 ### 📌 Default Settings (for new word/phrases)
 * **Match repeated characters** - This option will match repeated characters in words. They must still appear in the same order. This should be managed per-word to help avoid false-positives.
 * **Match separators** - Control the default setting used with new words for matching separators (`'-', '_' & ' '`). When enabled, words/phrases that contain those characters inside them will still be filtered. This should be managed per-word to help avoid false-positives.
-* **Match Method** - When new words are added they will automatically be assigned this match method.
+* **Match Method** - When new words are added they will automatically be assigned this match method. See Word Match Methods for a description of each option.
 
 # 🗒️ Words
 The words tab allows you to perform several actions (Some options are unavailable based on other settings):
@@ -60,6 +49,7 @@ The words tab allows you to perform several actions (Some options are unavailabl
 * Add new words/phrases.
 * Modify existing words/phrases.
 * Remove existing words/phrases.
+* Set the `Match Method` for a word/phrase.
 * Configure `match repeated characters` in words.
 * Set the substitution (replacement) for a word/phrase (Only when filter in `Substitution` mode).
   * _TIP:_ If you want to cycle through multiple substitution words, separate them with `;;`.
@@ -69,6 +59,16 @@ The words tab allows you to perform several actions (Some options are unavailabl
 * Match separators - Words/phrases that contain (`'-', '_' & ' '`) inside them will be filtered.
 
 _Note: The `Filter` checkbox next to the words dropdown controls whether the dropdown list should be filtered._
+
+### 🔎 Match Methods
+Controls how the filter finds a word/phrase. _All matching methods are case-insensitive_.
+
+* **Exact** - Requires a full match, which means it only matches words as defined in the word list.
+* **Partial** - Will match part of a word, so if a word defined in the list is part of a word, it will be filtered.
+* **Whole** - Similar to the partial match method, except this mode will apply to the entire word, not just the part of the word that matches.
+* **Regex (Regular Expression)** - This is an advanced method that offers more flexibility. It is a blank slate for creating a regular expression and will not be auto-escaped like the other methods. All entries will have the `g`lobal and `i`nsensitive modifiers applied. Here are examples of how to re-create the exact and partial match methods for the word `word`:
+  * Exact: `\bword\b`
+  * Partial: `word`
 
 ### 🏋️ Bulk Editor
 The bulk editor lets you see all your words and their options in a table format, and make multiple changes at once. This is also the easiest way to assign words to wordlists. In this view you can remove words, add words, or adjust the options for words. If you have several words you would like to add to the Filter, there is a box in the bottom-left corner that you can put one word/phrase per line to import. Once you have made your desired modifications, click the save button. A prompt will appear asking to confirm the action. When you click OK, all of words will be replaced with what is in the bulk editor. Because this is a big operation, the prompt also includes a "Backup" button, which will create a backup of your settings before any changes are made. Its recommended to have a backup, just in case. Once you have confirmed that everything looks right, and you're happy with the changes feel free to delete the backup file.
