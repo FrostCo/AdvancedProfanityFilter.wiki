@@ -20,7 +20,7 @@ There are a few special options availabe for managed configuration/policy use:
 - `_managed`: Choose level of restriction for managed config
   - `0`: None - _No managed storage, not applicable/useful when using manged storage_
   - `1`: Defaults - _Provide default values but allow everything to be changed_ **(WIP)**
-  - `2`: Partial - _lock values for porvided keys, others can be changed_ **(WIP)**
+  - `2`: Partial - _lock values for provided keys, others can be changed_ **(WIP)**
   - `3`: All - _Lock all values to provided keys or defaults, no changes allowed_
 - `_openOptionsOnInstall`: Control whether the extension's Options page should be opened on installation
   - `true`: Open the extension's Options page on installation (default)
