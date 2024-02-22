@@ -148,6 +148,7 @@ This mode will disable the text filter everywhere, and only mute audio (and filt
 * **Unmute delay** - Global/default (applies to all sites) unmute delay value (in seconds). This delays when the audio is unmuted after a filtered word. Useful when the captions are not lining up quite right and you want to mute the audio longer to increase the success of muting during a filtered word.
 * **Mute pre-censored captions on YouTube** - YouTube sometimes pre-censors profanity in auto-generated captions and replaces them with `[ _ ]`. When enabled, this option will attempt to mute those words. _(The default on)_
 * **YouTube Minimum Muting** - Set a minimum amount of time (in seconds) that the filter will mute matched words in a YouTube video using auto-generated subtitles. _(The default is 0)_
+* **YouTube Maximum Muting** - Similar to Minimum muting, but this will only allow a single mute to last this long in seconds. Most commonly used when YouTube auto-generated subtitles have a break between words, like the end of a conversation, and the last word is a filtered word. When that happens the last word may stay there for several seconds (or longer) until the next word is spoken.
 * **Custom Sites** - Add support for [Custom Audio Muting Sites](https://github.com/FrostCo/AdvancedProfanityFilter/wiki/Audio#custom-audio-sites-advanced).
 
 # 🔖 Bookmarklet
