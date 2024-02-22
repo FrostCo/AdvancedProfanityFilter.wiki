@@ -223,6 +223,41 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 }
 ```
 
+#### Site: flixwave.to
+```json
+{
+  "filemoon.sx": [
+    {
+      "className": "jw-text-track-container",
+      "mode": "element",
+      "note": "Flixwave - Filemoon",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
+  "mcloud.bz": [
+    {
+      "className": "jw-text-track-container",
+      "iframe": true,
+      "mode": "element",
+      "note": "Flixwave - MyCloud",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
+  "vidplay.online": [
+    {
+      "className": "jw-text-track-container",
+      "iframe": true,
+      "mode": "element",
+      "note": "Flixwave - Vidplay",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ]
+}
+```
+
 #### Site: fmovies.to
 #### Site: fmoviesz.to
 - https://fmovies.to/movie/the-flash2-mjkwv/1-1 (Vidstream, MyCloud)
