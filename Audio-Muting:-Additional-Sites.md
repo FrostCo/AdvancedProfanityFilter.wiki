@@ -1,10 +1,17 @@
+# Additional Sites
+
 The following config may be used for sites not officially supported by Advanced Profanity Filter.
 
-### How to use
+## How to use
+
 Copy the following code (or just specific sites) to your Custom Sites config box: Option page > Audio tab > Custom Sites (Advanced):
 
-### Additional Sites Config
-_Don't forget to hit the "Save" button underneath the box, and then refresh the page to apply the latest settings_
+## Additional Sites Config
+
+**Tip:** _Don't forget to hit the "Save" button underneath the box, and then refresh the page to apply the latest settings_
+
+### Various Sites
+
 ```json
 {
   "9anime.se": [
@@ -96,7 +103,8 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 }
 ```
 
-#### Site: 123movies.mom
+### Site: 123movies.mom
+
 ```json
 {
   "123movies.mom": [
@@ -130,7 +138,8 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 }
 ```
 
-#### Site: 9anime.pe
+### Site: 9anime.pe
+
 ```json
 {
   "9anime.pe": [
@@ -156,7 +165,8 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 }
 ```
 
-#### Site: animesuge.to
+### Site: animesuge.to
+
 ```json
 {
   "mcloud.bz": [
@@ -182,7 +192,8 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 }
 ```
 
-#### Site: bflix.gg
+### Site: bflix.gg
+
 ```json
 {
   "rabbitstream.net": [
@@ -207,7 +218,8 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 }
 ```
 
-#### Site: flixhd.cc
+### Site: flixhd.cc
+
 ```json
 {
   "rabbitstream.net": [
@@ -223,7 +235,8 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 }
 ```
 
-#### Site: flixwave.to
+### Site: flixwave.to
+
 ```json
 {
   "filemoon.sx": [
@@ -258,10 +271,10 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 }
 ```
 
-#### Site: fmovies.to
-#### Site: fmoviesz.to
-- https://fmovies.to/movie/the-flash2-mjkwv/1-1 (Vidstream, MyCloud)
-- https://fmovies.to/tv/who-is-erin-carter-30j26/1-1 (Filemoon)
+### Site: fmovies.to, fmoviesz.to
+
+- [fmovies.to - Vidstream, MyCloud](https://fmovies.to/movie/the-flash2-mjkwv/1-1)
+- [fmovies.ts - Filemoon](https://fmovies.to/tv/who-is-erin-carter-30j26/1-1)
 
 ```json
 {
@@ -322,7 +335,8 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 }
 ```
 
-#### Site: fmoviesgo.to
+### Site: fmoviesgo.to
+
 ```json
 {
   "mzzcloud.life": [
@@ -347,7 +361,8 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 }
 ```
 
-#### Site: hdtoday.cc,myflixer.pw
+### Site: hdtoday.cc,myflixer.pw
+
 ```json
 {
   "dokicloud.one": [
@@ -380,7 +395,23 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 }
 ```
 
-#### Site: losmovies.ru
+### Site: lookmovie2.to
+
+```json
+{
+  "lookmovie2.to": [
+    {
+      "mode": "element",
+      "note": "lookmovie2.to",
+      "subtitleSelector": "div.vjs-text-track-cue > div",
+      "tagName": "DIV"
+    }
+  ]
+}
+```
+
+### Site: losmovies.ru
+
 ```json
 {
   "filemoon.sx": [
@@ -434,7 +465,8 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 }
 ```
 
-#### Site: moviestowatch.tv
+### Site: moviestowatch.tv
+
 ```json
 {
   "mixdrop.co": [
@@ -491,6 +523,7 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 ```
 
 ### Site: primewire.id
+
 ```json
 {
   "filemoon.sx": [
@@ -544,7 +577,8 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 }
 ```
 
-#### Site: soap2day.rs
+### Site: soap2day.rs
+
 ```json
 {
   "rabbitstream.net": [
@@ -560,7 +594,8 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 }
 ```
 
-#### Site: solarmovies.pe
+### Site: solarmovies.pe
+
 ```json
 {
   "rabbitstream.net": [
@@ -585,7 +620,8 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 }
 ```
 
-#### Site: watchcurb.com
+### Site: watchcurb.com
+
 ```json
 {
   "www.2embed.ru": [
@@ -651,7 +687,8 @@ _Don't forget to hit the "Save" button underneath the box, and then refresh the 
 }
 ```
 
-# Safari (iOS)
+## Safari (iOS)
+
 ```json
 {
   "rapid-cloud.ru": {
