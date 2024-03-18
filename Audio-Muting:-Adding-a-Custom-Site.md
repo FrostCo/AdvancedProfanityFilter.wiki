@@ -47,6 +47,9 @@ _These instructions were tested with Google Chrome. You may need to alter these 
     ![DevTools - Conditional Breakpoint](https://github.com/FrostCo/AdvancedProfanityFilter/assets/1507205/2845497e-b909-4eb3-b7da-01370aa9342e)
 
 5. You will then need to put the video back a few seconds (before the subtitle in question is visible), and the let it play. When the breakpoint is hit, type `e` and press enter in the JavaScript console, and then right click on the element and select "Copy element" (or expand it and take a screenshot).
+
+    _Tip: If the JavaScript console isn't visible, press the `ESC` key once or twice. If it still doesn't appear you can use the `Console` tab at the top of the window._
+
     ![DevTools - Element Output](https://user-images.githubusercontent.com/1507205/228121456-e47b7bf5-2e7f-4043-a1ba-bbe6e7cb68d6.png)
 
 
