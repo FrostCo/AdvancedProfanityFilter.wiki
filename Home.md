@@ -226,7 +226,13 @@ The popup provides access to some quick details and settings:
 * **Audio Wordlist** - Change the active wordlist for audio for the current domain (Only when both wordlists and audio muting are enabled, and this is an audio page).
 * **Summary** - A summary will appear when words have been filtered on the current page detailing what was filtered. The words are censored, but the original word can be seen by hovering over a word.
 * If the Popup is disabled, look at the bottom of the Popup to see why.
-
+    * `Popup disabled by browser`: Your browser doesn't allow extensions to run on the current page
+    * `Popup disabled by password`: A password has been set which locks all settings (Options page > Config tab)
+    * `Popup disabled by only mute audio`: "Only mute audio" is selected (Options page > Audio tab)
+    * `Popup disabled for tab`: The current tab was disabled using the context menu, click the switch to enable it
+    * `Popup disabled by domain mode`: Your domain mode is set to minimal (Options page > Domain tab)
+    * `Popup disabled for domain`: The filter has been disabled for this domain, click the switch to enable it
+ 
 In addition to the above, there are links to the Options page and support pages.
 
 # 📃 Context Menu
