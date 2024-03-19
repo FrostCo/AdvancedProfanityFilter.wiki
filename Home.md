@@ -225,7 +225,7 @@ The popup provides access to some quick details and settings:
 * **Text Wordlist** - Change the active wordlist for text for the current domain (Only when wordlists are enabled)
 * **Audio Wordlist** - Change the active wordlist for audio for the current domain (Only when both wordlists and audio muting are enabled, and this is an audio page).
 * **Summary** - A summary will appear when words have been filtered on the current page detailing what was filtered. The words are censored, but the original word can be seen by hovering over a word.
-* If the Popup is disabled, look at the bottom of the Popup to see why it was disabled.
+* If the Popup is disabled, look at the bottom of the Popup to see why.
 
 In addition to the above, there are links to the Options page and support pages.
 
