@@ -399,7 +399,7 @@ Copy the following code (or just specific sites) to your Custom Sites config box
 
 ```json
 {
-  "lookmovie2.to": [
+  "www.lookmovie2.to": [
     {
       "mode": "element",
       "note": "lookmovie2.to",
