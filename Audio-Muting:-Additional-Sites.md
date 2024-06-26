@@ -577,6 +577,51 @@ Copy the following code (or just specific sites) to your Custom Sites config box
 }
 ```
 
+### Site: primewire.pe
+
+```json
+{
+  "primewire.pe": [
+    {
+      "className": "jw-text-track-container",
+      "mode": "element",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
+  "1azayf9w.xyz": [
+    {
+      "className": "jw-text-track-container",
+      "iframe": true,
+      "mode": "element",
+      "note": "Primewire - Filemoon",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
+  "megaf.cc": [
+    {
+      "className": "jw-text-track-container",
+      "iframe": true,
+      "mode": "element",
+      "note": "Primewire - MegaCloud",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ],
+  "vid2faf.site": [
+    {
+      "className": "jw-text-track-container",
+      "iframe": true,
+      "mode": "element",
+      "note": "Primewire - F2Cloud",
+      "subtitleSelector": "div.jw-text-track-cue",
+      "tagName": "DIV"
+    }
+  ]
+}
+```
+
 ### Site: soap2day.rs
 
 ```json
