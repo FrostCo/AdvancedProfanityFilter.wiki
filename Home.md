@@ -141,6 +141,10 @@ _Note: If the "Show number of filtered words" option is enabled, the badge will 
   - Show only filtered subtitles - Least distracting
   - Show only unfiltered subtitles
   - Hide all subtitles - This may make it difficult to know what is happening when the audio is muted
+* **Playback filtering options button** - Pick where you’d like the Playback filtering options button to appear on supported video sites. This opens an on-page panel for adjusting settings while a video is playing.
+  - APF caption styling (saved): Adjust the on-screen caption look (size, position, colors, background, etc.). Changes are saved for the current site.
+  - Muting + sync (session-only): Temporarily adjust muting options (like YouTube auto-captions min/max, or unmute delay) and cue sync during the current playback session. These changes are not saved.
+  - Off: Hides the on-page button and panel entirely.
 * **Filler Audio** - Replace the silence while muting with a filler sound. (Must use "Video volume" mute method)
 * **Only mute audio** - This will disable the text filter, and only perform filtering/muting on supported video sites.
 This mode will disable the text filter everywhere, and only mute audio (and filter subtitles) on supported sites.
